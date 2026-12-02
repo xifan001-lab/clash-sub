@@ -1,0 +1,301 @@
+﻿节点名,协议,地区,第1轮(ms),第2轮(ms),第3轮(ms),平均延迟(ms),丢包率,纯净度评分,综合风险,IP类型,出口IP,来源,是否基线,是否入选
+001 | 87ms | 纯净7 | 🇹🇼TW TW个人 | [NoMoreWalls#218] 🇹🇼TW_1/1.1,anytls,TW - Taiwan - Beidou,89,84,87,86.7,0.0%,7.0,低风险 (6.63),TW个人(住宅),61.224.83.80,yy1588133_pool,否,是
+002 | 87ms | 纯净7 | 🇹🇼TW TW个人 | 新2278 / TW / 新增 🇹🇼 台湾/@ripao,anytls,TW - Taiwan - Beidou,94,86,82,87.3,0.0%,7.0,低风险 (6.65),TW个人(住宅),61.224.83.80,local_bak_tw_pool,否,是
+003 | 223ms | 纯净2 | 🇭🇰HK 个人 | 🇭🇰_HK_香港_IPV4 (2),anytls,HK - Tuen Mun,231,199,239,223.0,0.0%,2.0,低风险 (5.86),个人(住宅),219.79.192.101,local_ermaozi,否,是
+004 | 243ms | 纯净3 | 🇻🇳VN 个人 | 001 / 768ms / 个人 P3 / seed2,socks5,VN - Hanoi - Hanoi,145,441,142,242.7,0.0%,3.0,低风险 (6.95),个人(住宅),221.133.22.195,baseline_xifansub100,是,是
+005 | 175ms | 纯净6 | 🇭🇰HK 个人 | 203.86.122.227:3128,http,HK - Sham Shui Po,298,120,107,175.0,0.0%,6.0,低风险 (7.7),个人(住宅),203.86.122.227,thespeedx_http,否,是
+006 | 280ms | 纯净4 | 🇺🇸US 个人 | 028 / 288ms / 个人 seed2,http,US - Illinois - Skokie,256,264,320,280.0,0.0%,4.0,低风险 (8.4),个人(住宅),12.202.180.115,local_bak_tw_pool,否,是
+007 | 317ms | 纯净3 | 🇨🇿CZ 个人 | 新3772 / XX / 新增 🇨🇿CZ_1/2.7MB,http,CZ - Prague - Prague,307,318,327,317.3,0.0%,3.0,低风险 (8.45),个人(住宅),77.78.66.162,local_bak_tw_pool,否,是
+008 | 279ms | 纯净6 | 🇨🇦CA 个人 | 039 / 380ms / 个人 seed14,http,CA - Ontario - Toronto,282,288,267,279.0,0.0%,6.0,低风险 (9.78),个人(住宅),96.45.193.42,local_bak_tw_pool,否,是
+009 | 214ms | 纯净9 | 🇭🇰HK 个人 | 🇭🇰_HK_香港_IPV4,anytls,HK - Tuen Mun,218,207,216,213.7,0.0%,9.0,低风险 (10.57),个人(住宅),116.49.184.83,local_ermaozi,否,是
+010 | 274ms | 纯净8 | 🇨🇦CA 个人 | 新3456 / XX / 新增 🇨🇦CA_31/686K,http,CA - Ontario - Toronto,271,265,285,273.7,0.0%,8.0,低风险 (11.07),个人(住宅),206.223.183.37,local_bak_tw_pool,否,是
+011 | 280ms | 纯净11 | 🇨🇦CA 个人 | 036 / 376ms / 个人 seed16,http,CA - Ontario - Toronto,285,267,288,280.0,0.0%,11.0,低风险 (13.3),个人(住宅),206.223.183.227,local_bak_tw_pool,否,是
+012 | 284ms | 纯净11 | 🇨🇦CA 个人 | 035 / 375ms / 个人 seed10,http,CA - Ontario - Toronto,292,272,287,283.7,0.0%,11.0,低风险 (13.37),个人(住宅),206.223.183.205,local_bak_tw_pool,否,是
+013 | 482ms | 纯净6 | 🇦🇺AU 个人 | 044 / 2578ms / 机房 P41 / AU -,socks5,AU - Queensland - Brisbane,479,479,489,482.3,0.0%,6.0,低风险 (13.85),个人(住宅),210.185.75.178,baseline_xifansub100,是,是
+014 | 505ms | 纯净10 | 🇨🇦CA 个人 | 新2997 / XX / 新增 🇨🇦CA_22/586K,http,CA - Ontario - Toronto,265,974,276,505.0,0.0%,10.0,低风险 (17.1),个人(住宅),206.223.183.218,local_bak_tw_pool,否,是
+015 | 500ms | 纯净12 | 🇨🇦CA 个人 | 新3731 / XX / 新增 🇨🇦CA_28/643K,http,CA - Ontario - Toronto,292,935,274,500.3,0.0%,12.0,低风险 (18.41),个人(住宅),206.223.183.194,local_bak_tw_pool,否,是
+016 | 374ms | 纯净22 | 🇺🇸US 个人 | 🇺🇸US_7/1.1MB/s,http,US - Virginia - Ashburn,363,408,350,373.7,0.0%,22.0,低风险 (22.87),个人(住宅),142.111.53.131,local_ermaozi,否,是
+017 | 316ms | 纯净8 | 🇯🇵JP 机房 | 023 / 2358ms / 机房 P8 / seed3,socks5,JP - Tokyo - Tokyo,324,309,316,316.3,0.0%,8.0,低风险 (11.93),机房,103.248.150.238,baseline_xifansub100,是,是
+018 | 396ms | 纯净12 | 🇫🇷FR 机房 | 024 / 2543ms / 机房 P12 / seed,socks5,FR - Île-de-France - Paris,369,531,287,395.7,0.0%,12.0,低风险 (16.31),机房,144.56.22.78,baseline_xifansub100,是,是
+019 | 318ms | 纯净18 | 🇺🇸US 机房 | 🇺🇸_US_美国_IPV4 (5),hysteria,US - California - San Jose,299,304,352,318.3,0.0%,18.0,低风险 (18.97),机房,137.175.82.40,local_ermaozi,否,是
+020 | 284ms | 纯净20 | 🇹🇭TH 机房 | 025 / 1771ms / 机房 P20 / TH -,socks5,TH - Bangkok - Bangkok,278,283,291,284.0,0.0%,20.0,低风险 (19.68),机房,102.129.139.224,baseline_xifansub100,是,是
+021 | 326ms | 纯净20 | 🇯🇵JP 机房 | 026 / 2193ms / 机房 P20 / seed,socks5,JP - Tokyo - Tokyo,340,314,323,325.7,0.0%,20.0,低风险 (20.51),机房,103.248.150.50,baseline_xifansub100,是,是
+022 | 223ms | 纯净23 | 🇺🇸US 机房 | 新3324 / XX / 新增 🇺🇸US_472/232,http,US - California - San Jose,213,244,212,223.0,0.0%,23.0,低风险 (20.56),机房,198.2.214.3,local_bak_tw_pool,否,是
+023 | 243ms | 纯净23 | 🇺🇸US 机房 | 028 / 1279ms / 机房 P23 / seed,http,US - California - San Jose,216,248,264,242.7,0.0%,23.0,低风险 (20.95),机房,198.2.214.3,baseline_xifansub100,是,是
+024 | 243ms | 纯净23 | 🇺🇸US 机房 | 030 / 1317ms / 机房 P23 / seed,http,US - California - San Jose,261,209,259,243.0,0.0%,23.0,低风险 (20.96),机房,198.2.214.3,baseline_xifansub100,是,是
+025 | 243ms | 纯净23 | 🇺🇸US 机房 | 036 / 2415ms / 机房 P23 / seed,http,US - California - San Jose,213,257,260,243.3,0.0%,23.0,低风险 (20.97),机房,198.2.214.3,baseline_xifansub100,是,是
+026 | 246ms | 纯净23 | 🇺🇸US 机房 | 034 / 1659ms / 机房 P23 / 🇺🇸US,http,US - California - San Jose,232,256,249,245.7,0.0%,23.0,低风险 (21.01),机房,198.2.214.3,baseline_xifansub100,是,是
+027 | 248ms | 纯净23 | 🇺🇸US 机房 | 033 / 1596ms / 机房 P23 / seed,http,US - California - San Jose,259,235,249,247.7,0.0%,23.0,低风险 (21.05),机房,198.2.214.3,baseline_xifansub100,是,是
+028 | 250ms | 纯净23 | 🇺🇸US 机房 | 新3185 / XX / 新增 🇺🇸US_349/330,http,US - California - San Jose,244,254,251,249.7,0.0%,23.0,低风险 (21.09),机房,198.2.214.3,local_bak_tw_pool,否,是
+029 | 250ms | 纯净23 | 🇺🇸US 机房 | 032 / 1429ms / 机房 P23 / seed,http,US - California - San Jose,239,257,255,250.3,0.0%,23.0,低风险 (21.11),机房,198.2.214.3,baseline_xifansub100,是,是
+030 | 257ms | 纯净23 | 🇺🇸US 机房 | 029 / 1296ms / 机房 P23 / seed,http,US - California - San Jose,251,264,256,257.0,0.0%,23.0,低风险 (21.24),机房,198.2.214.3,baseline_xifansub100,是,是
+031 | 263ms | 纯净23 | 🇺🇸US 机房 | 035 / 2411ms / 机房 P23 / seed,http,US - California - San Jose,262,244,282,262.7,0.0%,23.0,低风险 (21.35),机房,198.2.214.3,baseline_xifansub100,是,是
+032 | 264ms | 纯净23 | 🇺🇸US 机房 | 031 / 1388ms / 机房 P23 / seed,http,US - California - San Jose,256,248,289,264.3,0.0%,23.0,低风险 (21.39),机房,198.2.214.3,baseline_xifansub100,是,是
+033 | 275ms | 纯净23 | 🇺🇸US 机房 | 037 / 2969ms / 机房 P23 / seed,http,US - California - San Jose,270,274,280,274.7,0.0%,23.0,低风险 (21.59),机房,198.2.214.3,baseline_xifansub100,是,是
+034 | 264ms | 纯净24 | 🇩🇪DE 机房 | 🇩🇪 德国 / DEU,vless,DE - Hesse - Frankfurt am Main,224,261,306,263.7,0.0%,24.0,低风险 (22.07),机房,179.254.166.8,local_ermaozi,否,是
+035 | 306ms | 纯净25 | 🇲🇽MX 机房 | 新3344 / XX / 新增 🇲🇽MX_11/629K,socks5,MX - Mexico City - Mexico City,307,305,307,306.3,0.0%,25.0,低风险 (23.63),机房,94.194.165.131,local_bak_tw_pool,否,是
+036 | 351ms | 纯净24 | 🇲🇽MX 机房 | 038 / 2755ms / 机房 P24 / seed,socks5,MX - Querétaro - Santiago de Querétaro,367,381,304,350.7,0.0%,24.0,低风险 (23.81),机房,144.225.47.8,baseline_xifansub100,是,是
+037 | 410ms | 纯净23 | 🇺🇸US 机房 | 027 / 1218ms / 机房 P23 / seed,http,US - California - San Jose,755,235,239,409.7,0.0%,23.0,低风险 (24.29),机房,198.2.214.3,baseline_xifansub100,是,是
+038 | 332ms | 纯净31 | 🇮🇱IL 个人 | 新3707 / XX / 新增 🇮🇱IL_2/1.2MB,http,IL - Southern District - Ashdod,316,326,353,331.7,0.0%,31.0,中风险 (28.33),个人(住宅),62.90.77.18,local_bak_tw_pool,否,是
+039 | 335ms | 纯净31 | 🇮🇱IL 个人 | IL - zhuhai.uk,http,IL - Southern District - Ashdod,355,308,341,334.7,0.0%,31.0,中风险 (28.39),个人(住宅),62.90.77.18,local_zhuhaiuk,否,是
+040 | 339ms | 纯净31 | 🇮🇱IL 个人 | 002 / 1936ms / 个人 P31 / seed,http,IL - Southern District - Ashdod,346,349,321,338.7,0.0%,31.0,中风险 (28.47),个人(住宅),62.90.77.18,baseline_xifansub100,是,是
+041 | 345ms | 纯净47 | 🇺🇸US 个人 | 003 / 2326ms / 个人 P47 / seed,http,US - South Carolina - West Columbia,330,322,383,345.0,0.0%,47.0,中风险 (39.8),个人(住宅),98.101.229.210,baseline_xifansub100,是,是
+042 | 130ms | 纯净26 | 🇮🇩ID 机房 | 103.159.96.117:3128,http,ID - East Java - Mojokerto,134,130,127,130.3,0.0%,26.0,中风险 (20.81),机房,165.99.154.97,proxifly_http_raw,否,是
+043 | 289ms | 纯净27 | 🇫🇮FI 机房 | 🇩🇪 德国 / DEU 6,vless,FI - Uusimaa - Helsinki,284,295,287,288.7,0.0%,27.0,中风险 (24.67),机房,196.196.204.135,local_free_airport,否,是
+044 | 315ms | 纯净29 | 🇲🇽MX 机房 | [NoMoreWalls#249] 🇲🇽MX_5/2.1,socks5,MX - Mexico City - Mexico City,305,304,337,315.3,0.0%,29.0,中风险 (26.61),机房,94.194.165.32,yy1588133_pool,否,是
+045 | 430ms | 纯净28 | 🇺🇸US 机房 | 039 / 2535ms / 机房 P28 / 爱尔兰+,vless,US - New Jersey - Englewood Cliffs,448,424,418,430.0,0.0%,28.0,中风险 (28.2),机房,216.219.92.98,baseline_xifansub100,是,是
+046 | 303ms | 纯净32 | 🇲🇽MX 机房 | 040 / 2410ms / 机房 P32 / seed,socks5,MX - Mexico City - Mexico City,301,303,304,302.7,0.0%,32.0,中风险 (28.45),机房,94.194.165.96,baseline_xifansub100,是,是
+047 | 484ms | 纯净27 | 🇺🇸US 机房 | 🇺🇸US_3/1.1MB/s,socks5,US - New Jersey - Harrison,900,309,243,484.0,0.0%,27.0,中风险 (28.58),机房,66.253.2.69,local_ermaozi,否,是
+048 | 276ms | 纯净33 | 🇺🇸US 机房 | 032 / 362ms / 个人 seed13,http,US - Maryland - Montgomery Village,296,264,268,276.0,0.0%,33.0,中风险 (28.62),机房,23.161.192.58,local_bak_tw_pool,否,是
+049 | 256ms | 纯净36 | 🇺🇸US 机房 | 新2129 / TW / 新增 🇹🇼_TW_台湾->🇺🇸,anytls,US - California - Los Angeles,243,215,309,255.7,0.0%,36.0,中风险 (30.31),机房,186.241.66.95,local_bak_tw_pool,否,是
+050 | 581ms | 纯净29 | 🇨🇭CH 机房 | 🇨🇭CH_9/816KB/s/M003-260806 [,vless,CH - Ticino - Lugano,719,453,570,580.7,0.0%,29.0,中风险 (31.91),机房,94.26.35.216,barabama_node,否,是
+051 | 169ms | 纯净43 | 🇹🇭TH 机房 | 046 / 1720ms / 机房 P43 / TH -,socks5,TH - Bangkok - Bangkok,172,161,174,169.0,0.0%,43.0,中风险 (33.48),机房,82.47.152.113,baseline_xifansub100,是,是
+052 | 250ms | 纯净41 | 🇳🇱NL 机房 | 新2650 / XX / 新增 🇳🇱NL_82/1.3M,http,NL - North Holland - Amsterdam,248,252,249,249.7,0.0%,41.0,中风险 (33.69),机房,103.97.88.154,local_bak_tw_pool,否,是
+053 | 266ms | 纯净41 | 🇳🇱NL 机房 | 043 / 1479ms / 机房 P41 / seed,http,NL - North Holland - Amsterdam,295,261,241,265.7,0.0%,41.0,中风险 (34.01),机房,103.97.88.154,baseline_xifansub100,是,是
+054 | 352ms | 纯净39 | 🇳🇱NL 机房 | 041 / 1333ms / 机房 P39 / 巴西 0,vless,NL - North Holland - Amsterdam,362,341,354,352.3,0.0%,39.0,中风险 (34.35),机房,5.129.233.45,baseline_xifansub100,是,是
+055 | 93ms | 纯净47 | 🇯🇵JP 机房 | JP - zhuhai.uk 02,vless,JP - Tokyo - Tokyo,100,95,83,92.7,0.0%,47.0,中风险 (34.75),机房,212.135.214.2,local_zhuhaiuk,否,是
+056 | 292ms | 纯净43 | 🇳🇱NL 机房 | 🇫🇷 法国 / FRA,vless,NL - Limburg - Kerkrade,269,306,302,292.3,0.0%,43.0,中风险 (35.95),机房,13.141.37.66,local_ermaozi,否,是
+057 | 383ms | 纯净42 | 🇺🇸US 机房 | 045 / 1595ms / 机房 P42 / seed,http,US - California - Los Angeles,206,746,198,383.3,0.0%,42.0,中风险 (37.07),机房,138.199.35.215,baseline_xifansub100,是,是
+058 | 391ms | 纯净42 | 🇺🇸US 机房 | 🇺🇸 SOCKS5 104.222.242.132:20,socks5,US - California - Los Angeles,213,746,215,391.3,0.0%,42.0,中风险 (37.23),机房,69.87.200.101,thordata_clash,否,是
+059 | 359ms | 纯净43 | 🇮🇹IT 机房 | 047 / 3168ms / 机房 P43 / 🇮🇹 意,vless,IT - Lombardy - Milan,368,375,334,359.0,0.0%,43.0,中风险 (37.28),机房,202.165.67.45,baseline_xifansub100,是,是
+060 | 333ms | 纯净44 | 🇺🇸US 机房 | 048 / 1902ms / 机房 P44 / seed,socks5,US - New York - New York City,417,284,299,333.3,0.0%,44.0,中风险 (37.47),机房,216.132.114.27,baseline_xifansub100,是,是
+061 | 219ms | 纯净48 | 🇺🇸US 机房 | 054 / 1481ms / 机房 P48 / US -,http,US - California - Los Angeles,223,214,219,218.7,0.0%,48.0,中风险 (37.97),机房,138.199.35.219,baseline_xifansub100,是,是
+062 | 256ms | 纯净47 | 🇳🇱NL 机房 | 053 / 2121ms / 机房 P47 / 🇳🇱NL,http,NL - North Holland - Amsterdam,250,250,268,256.0,0.0%,47.0,中风险 (38.02),机房,185.246.153.28,baseline_xifansub100,是,是
+063 | 273ms | 纯净47 | 🇳🇱NL 机房 | 051 / 1490ms / 机房 P47 / ❓Oth,http,NL - North Holland - Amsterdam,300,255,264,273.0,0.0%,47.0,中风险 (38.36),机房,185.140.209.235,baseline_xifansub100,是,是
+064 | 291ms | 纯净47 | 🇳🇱NL 机房 | 新2988 / XX / 新增 🇳🇱NL_124/114,http,NL - North Holland - Amsterdam,292,290,291,291.0,0.0%,47.0,中风险 (38.72),机房,185.140.209.235,local_bak_tw_pool,否,是
+065 | 304ms | 纯净47 | 🇩🇪DE 机房 | 052 / 1626ms / 机房 P47 / DK_s,http,DE - Hesse - Frankfurt am Main,310,297,306,304.3,0.0%,47.0,中风险 (38.99),机房,158.173.154.1,baseline_xifansub100,是,是
+066 | 551ms | 纯净40 | 🇹🇭TH 机房 | 042 / 2046ms / 机房 P40 / TH -,socks5,TH - Bangkok - Bangkok,885,638,131,551.3,0.0%,40.0,中风险 (39.03),机房,87.84.49.206,baseline_xifansub100,是,是
+067 | 354ms | 纯净46 | 🇲🇽MX 机房 | 050 / 2797ms / 机房 P46 / seed,socks5,MX - Querétaro - Santiago de Querétaro,343,368,352,354.3,0.0%,46.0,中风险 (39.29),机房,144.225.47.158,baseline_xifansub100,是,是
+068 | 287ms | 纯净48 | 🇩🇪DE 机房 | 055 / 1946ms / 机房 P48 / seed,http,DE - Hesse - Frankfurt am Main,294,287,279,286.7,0.0%,48.0,中风险 (39.33),机房,158.173.154.5,baseline_xifansub100,是,是
+069 | 283ms | 纯净49 | 🇳🇱NL 机房 | 060 / 1612ms / 机房 P50 / seed,http,NL - North Holland - Amsterdam,271,273,304,282.7,0.0%,49.0,中风险 (39.95),机房,84.17.47.150,baseline_xifansub100,是,是
+070 | 255ms | 纯净50 | 🇫🇷FR 机房 | 059 / 1578ms / 机房 P50 / 🇫🇷FR,http,FR - Île-de-France - Paris,232,275,258,255.0,0.0%,50.0,中风险 (40.1),机房,103.82.101.43,baseline_xifansub100,是,是
+071 | 256ms | 纯净50 | 🇫🇷FR 机房 | 新3777 / XX / 新增 🇫🇷FR_3/1.6MB,http,FR - Île-de-France - Paris,240,271,258,256.3,0.0%,50.0,中风险 (40.13),机房,103.82.101.44,local_bak_tw_pool,否,是
+072 | 299ms | 纯净49 | 🇳🇱NL 机房 | 056 / 1494ms / 机房 P49 / seed,http,NL - North Holland - Amsterdam,328,超时,270,299.0,33.3%,49.0,中风险 (40.28),机房,185.246.153.42,baseline_xifansub100,是,是
+073 | 307ms | 纯净49 | 🇳🇱NL 机房 | 057 / 1657ms / 机房 P49 / NL_s,http,NL - North Holland - Amsterdam,276,326,319,307.0,0.0%,49.0,中风险 (40.44),机房,84.17.47.147,baseline_xifansub100,是,是
+074 | 423ms | 纯净46 | 🇺🇸US 机房 | 049 / 1595ms / 机房 P46 / US -,http,US - California - Los Angeles,219,808,241,422.7,0.0%,46.0,中风险 (40.65),机房,138.199.35.218,baseline_xifansub100,是,是
+075 | 289ms | 纯净50 | 🇳🇱NL 机房 | 058 / 1499ms / 机房 P50 / seed,http,NL - North Holland - Amsterdam,281,278,309,289.3,0.0%,50.0,中风险 (40.79),机房,84.17.47.148,baseline_xifansub100,是,是
+076 | 399ms | 纯净48 | 🇮🇷IR 机房 | 🇮🇷 HTTP 158.58.187.50:3128 M,http,IR - Fars - Pāsārgād,411,417,369,399.0,0.0%,48.0,中风险 (41.58),机房,158.58.187.50,thordata_clash,否,是
+077 | 200ms | 纯净51 | 🇺🇸US 机房 | 061 / 1529ms / 机房 P51 / seed,http,US - California - Los Angeles,191,210,200,200.3,0.0%,51.0,高风险 (39.71),机房,138.199.35.208,baseline_xifansub100,是,是
+078 | 273ms | 纯净53 | 🇩🇪DE 机房 | 062 / 1962ms / 机房 P53 / ❓Oth,http,DE - Hesse - Frankfurt am Main,271,273,275,273.0,0.0%,53.0,高风险 (42.56),机房,158.173.154.3,baseline_xifansub100,是,是
+079 | 280ms | 纯净54 | 🇷🇴RO 机房 | 064 / 1523ms / 机房 P54 / seed,http,RO - Bucharest - Bucharest,285,288,267,280.0,0.0%,54.0,高风险 (43.4),机房,193.176.84.40,baseline_xifansub100,是,是
+080 | 303ms | 纯净54 | 🇷🇴RO 机房 | 063 / 1418ms / 机房 P54 / 🇷🇴RO,http,RO - Bucharest - Bucharest,316,303,289,302.7,0.0%,54.0,高风险 (43.85),机房,193.176.84.38,baseline_xifansub100,是,是
+081 | 203ms | 纯净57 | 🇺🇸US 机房 | 071 / 2021ms / 机房 P57 / 🇺🇸US,http,US - California - Los Angeles,217,194,199,203.3,0.0%,57.0,高风险 (43.97),机房,138.199.35.220,baseline_xifansub100,是,是
+082 | 293ms | 纯净56 | 🇷🇴RO 机房 | 065 / 1944ms / 机房 P55 / ❓Oth,http,RO - Bucharest - Bucharest,264,309,307,293.3,0.0%,56.0,高风险 (45.07),机房,193.176.84.34,baseline_xifansub100,是,是
+083 | 293ms | 纯净56 | 🇷🇴RO 机房 | 066 / 1279ms / 机房 P56 / seed,http,RO - Bucharest - Bucharest,281,317,282,293.3,0.0%,56.0,高风险 (45.07),机房,193.176.84.32,baseline_xifansub100,是,是
+084 | 280ms | 纯净57 | 🇷🇴RO 机房 | 069 / 1727ms / 机房 P57 / 🇷🇴RO,http,RO - Bucharest - Bucharest,248,312,279,279.7,0.0%,57.0,高风险 (45.49),机房,193.176.84.33,baseline_xifansub100,是,是
+085 | 289ms | 纯净57 | 🇷🇴RO 机房 | 070 / 1814ms / 机房 P57 / 🇷🇴RO,http,RO - Bucharest - Bucharest,288,301,278,289.0,0.0%,57.0,高风险 (45.68),机房,193.176.84.35,baseline_xifansub100,是,是
+086 | 297ms | 纯净57 | 🇳🇱NL 机房 | 067 / 1568ms / 机房 P57 / NL -,http,NL - North Holland - Amsterdam,294,280,316,296.7,0.0%,57.0,高风险 (45.83),机房,84.17.47.146,baseline_xifansub100,是,是
+087 | 314ms | 纯净57 | 🇷🇴RO 机房 | 072 / 2697ms / 机房 P57 / 🇷🇴RO,http,RO - Bucharest - Bucharest,310,317,315,314.0,0.0%,57.0,高风险 (46.18),机房,193.176.84.19,baseline_xifansub100,是,是
+088 | 316ms | 纯净57 | 🇷🇴RO 机房 | 068 / 1694ms / 机房 P57 / seed,http,RO - Bucharest - Bucharest,323,311,315,316.3,0.0%,57.0,高风险 (46.23),机房,193.176.84.39,baseline_xifansub100,是,是
+089 | 291ms | 纯净59 | 🇷🇴RO 机房 | 073 / 1564ms / 机房 P59 / 🇷🇴RO,http,RO - Bucharest - Bucharest,316,277,280,291.0,0.0%,59.0,高风险 (47.12),机房,193.176.84.27,baseline_xifansub100,是,是
+090 | 222ms | 纯净61 | 🇺🇸US 机房 | 078 / 1499ms / 机房 P61 / 🇺🇸US,http,US - California - Los Angeles,240,202,224,222.0,0.0%,61.0,高风险 (47.14),机房,138.199.35.210,baseline_xifansub100,是,是
+091 | 299ms | 纯净59 | 🇩🇪DE 机房 | 🇩🇪[openproxylist.com] vless-,vless,DE - Hesse - Frankfurt am Main,295,307,296,299.3,0.0%,59.0,高风险 (47.29),机房,185.125.50.21,openproxylist,否,是
+092 | 275ms | 纯净60 | 🇷🇴RO 机房 | 075 / 1583ms / 机房 P60 / 🇷🇴RO,http,RO - Bucharest - Bucharest,251,295,280,275.3,0.0%,60.0,高风险 (47.51),机房,193.176.84.16,baseline_xifansub100,是,是
+093 | 281ms | 纯净60 | 🇷🇴RO 机房 | 076 / 1613ms / 机房 P60 / 🇷🇴RO,http,RO - Bucharest - Bucharest,290,280,274,281.3,0.0%,60.0,高风险 (47.63),机房,193.176.84.25,baseline_xifansub100,是,是
+094 | 222ms | 纯净62 | 🇺🇸US 机房 | 084 / 2725ms / 机房 P62 / 🇺🇸US,http,US - California - Los Angeles,260,195,212,222.3,0.0%,62.0,高风险 (47.85),机房,138.199.35.204,baseline_xifansub100,是,是
+095 | 299ms | 纯净60 | 🇷🇴RO 机房 | 074 / 1447ms / 机房 P60 / 🇷🇴RO,http,RO - Bucharest - Bucharest,277,302,319,299.3,0.0%,60.0,高风险 (47.99),机房,193.176.84.22,baseline_xifansub100,是,是
+096 | 301ms | 纯净60 | 🇷🇴RO 机房 | 077 / 1780ms / 机房 P60 / 🇷🇴RO,http,RO - Bucharest - Bucharest,284,309,309,300.7,0.0%,60.0,高风险 (48.01),机房,193.176.84.37,baseline_xifansub100,是,是
+097 | 336ms | 纯净59 | 🇵🇭PH 机房 | 122.52.171.26:3128,http,PH - Central Visayas - Lapu-Lapu City,321,304,382,335.7,0.0%,59.0,高风险 (48.01),机房,122.52.171.26,thespeedx_http,否,是
+098 | 273ms | 纯净61 | 🇷🇴RO 机房 | 080 / 1689ms / 机房 P61 / RO_s,http,RO - Bucharest - Bucharest,267,277,275,273.0,0.0%,61.0,高风险 (48.16),机房,193.176.84.24,baseline_xifansub100,是,是
+099 | 292ms | 纯净61 | 🇷🇴RO 机房 | 079 / 1559ms / 机房 P61 / 🇷🇴RO,http,RO - Bucharest - Bucharest,260,302,315,292.3,0.0%,61.0,高风险 (48.55),机房,193.176.84.17,baseline_xifansub100,是,是
+100 | 317ms | 纯净61 | 🇷🇴RO 机房 | 081 / 1696ms / 机房 P61 / 🇷🇴RO,http,RO - Bucharest - Bucharest,314,316,321,317.0,0.0%,61.0,高风险 (49.04),机房,193.176.84.30,baseline_xifansub100,是,是
+082 | 1460ms | 机房 P62 | ❓Other_46/527KB/s/P002-260618 [4807a0b46f49],http,RO - Bucharest - Bucharest,318,271,284,291.0,0.0%,62.0,高风险 (49.22),机房,193.176.84.23,baseline_xifansub100,是,否
+083 | 1613ms | 机房 P62 | NL_speednode_0017,http,NL - North Holland - Amsterdam,281,310,361,317.3,0.0%,62.0,高风险 (49.75),机房,84.17.47.125,baseline_xifansub100,是,否
+086 | 1305ms | 机房 P64 | 🇪🇪 爱沙尼亚 / EST 2,vless,EE - Harjumaa - Tallinn,240,278,239,252.3,0.0%,64.0,高风险 (49.85),机房,217.60.100.210,baseline_xifansub100,是,否
+085 | 1647ms | 机房 P63 | ❓Other_49/287KB/s/R002-260618 [b13737a97166],http,RO - Bucharest - Bucharest,306,318,331,318.3,0.0%,63.0,高风险 (50.47),机房,193.176.84.18,baseline_xifansub100,是,否
+088 | 1283ms | 机房 P66 | ❓Other_3/208KB/s/R002-260618 [430dc52727da],http,US - California - Los Angeles,213,227,207,215.7,0.0%,66.0,高风险 (50.51),机房,138.199.35.198,baseline_xifansub100,是,否
+087 | 1554ms | 机房 P65 | 🇷🇴RO_16/482KB/s/P002-260618 [b44ee04840a2],http,RO - Bucharest - Bucharest,250,295,280,275.0,0.0%,65.0,高风险 (51.0),机房,193.176.84.20,baseline_xifansub100,是,否
+089 | 1418ms | 机房 P66 | ❓Other_66/400KB/s/R002-260618 [16766d4073c8],http,RO - Bucharest - Bucharest,266,315,353,311.3,0.0%,66.0,高风险 (52.43),机房,193.176.84.26,baseline_xifansub100,是,否
+090 | 1530ms | 机房 P67 | NL_speednode_0019,http,NL - North Holland - Amsterdam,263,304,328,298.3,0.0%,67.0,高风险 (52.87),机房,84.17.47.149,baseline_xifansub100,是,否
+091 | 1639ms | 机房 P68 | 🇷🇴RO_2/1.5MB/s/P002-260618 [91954fddc357],http,RO - Bucharest - Bucharest,273,306,306,295.0,0.0%,68.0,高风险 (53.5),机房,193.176.84.36,baseline_xifansub100,是,否
+新3216 / XX / 新增 🇲🇰MK_1/1.1MB/s/P002-260618 [7608dc065a9b,http,MK - Grad Skopje - Skopje,290,251,246,262.3,0.0%,70.0,高风险 (54.25),个人(住宅),185.225.28.59,local_bak_tw_pool,否,否
+新2714 / XX / 新增 🇨🇾CY_1/691KB/s/K001-260618 [1bc95998283b,http,CY - Nicosia - Nicosia,336,342,331,336.3,0.0%,68.0,高风险 (54.33),个人(住宅),213.207.130.39,local_bak_tw_pool,否,否
+094 | 1886ms | 机房 P72 | 🇺🇸US_63/519KB/s/R002-260618 [ffc0819f735f],http,US - California - Los Angeles,221,226,231,226.0,0.0%,72.0,高风险 (54.92),机房,138.199.35.195,baseline_xifansub100,是,否
+092 | 1830ms | 机房 P69 | 🇺🇸US_4/777KB/s/P002-260618 [342fedcdd2a9],http,US - California - Los Angeles,795,223,236,418.0,0.0%,69.0,高风险 (56.66),机房,138.199.35.217,baseline_xifansub100,是,否
+095 | 1778ms | 机房 P75 | 🇺🇸US_12/212KB/s/R002-260618 [e0f37ee6b8b8],http,US - California - Los Angeles,192,221,241,218.0,0.0%,75.0,高风险 (56.86),机房,138.199.35.205,baseline_xifansub100,是,否
+ID  103.86.117.27:8080,http,ID - East Java - Sumenep,131,133,123,129.0,0.0%,82.0,极高风险 (59.98),个人(住宅),103.86.117.27,monosans_json,否,否
+009 | 997ms | 个人 P83 | seed15,http,ID - East Java - Sumenep,94,114,107,105.0,0.0%,83.0,极高风险 (60.2),个人(住宅),103.86.116.118,baseline_xifansub100,是,否
+新3066 / XX / 新增 🇸🇬SG_42/224KB/s/R002-260618 [5d050ba112e,http,SG - Singapore,84,89,250,141.0,0.0%,82.0,极高风险 (60.22),机房,167.172.76.176,local_bak_tw_pool,否,否
+008 | 980ms | 个人 P83 | seed16,http,ID - East Java - Sumenep,114,112,104,110.0,0.0%,83.0,极高风险 (60.3),个人(住宅),103.86.116.118,baseline_xifansub100,是,否
+005 | 1905ms | 个人 P75 | seed10,http,US - Kansas - Phillipsburg,417,306,345,356.0,0.0%,76.0,极高风险 (60.32),个人(住宅),24.225.10.210,baseline_xifansub100,是,否
+096 | 1614ms | 机房 P80 | 🇺🇸US_83/229KB/s/R002-260618 [7999de0c275c],http,US - California - Los Angeles,241,216,204,220.3,0.0%,80.0,极高风险 (60.41),机房,138.199.35.201,baseline_xifansub100,是,否
+新3474 / XX / 新增 🇭🇰HK_75/305KB/s/P002-260618 [a3de6319102,http,HK - Hong Kong,162,149,145,152.0,0.0%,82.0,极高风险 (60.44),机房,119.28.24.235,local_bak_tw_pool,否,否
+🇯🇵 日本 | JPN,vless,JP - Tokyo - Tokyo,92,89,85,88.7,0.0%,86.0,极高风险 (61.97),机房,212.135.214.5,local_ermaozi,否,否
+ID  103.176.97.221:8082,http,ID - West Java - Bekasi,123,283,282,229.3,0.0%,82.0,极高风险 (61.99),个人(住宅),103.176.97.221,monosans_json,否,否
+099 | 2241ms | 机房 P82 | seed49,socks5,TH - Bangkok - Bangkok,275,275,291,280.3,0.0%,82.0,极高风险 (63.01),机房,151.246.108.69,baseline_xifansub100,是,否
+007 | 2478ms | 个人 P82 | seed13,http,US - North Carolina - Greensboro,275,258,318,283.7,0.0%,82.0,极高风险 (63.07),个人(住宅),173.42.49.102,baseline_xifansub100,是,否
+100 | 1273ms | 机房 P84 | 🇳🇱NL_67/421KB/s/P002-260618 [64363aa77890],http,NL - North Holland - Amsterdam,215,212,222,216.3,0.0%,84.0,极高风险 (63.13),机房,5.255.118.82,baseline_xifansub100,是,否
+🇭🇰HK_2|4.4MB/s,vmess,HK - Hong Kong,49,44,37,43.3,0.0%,89.0,极高风险 (63.17),机房,45.149.92.7,local_ermaozi,否,否
+010 | 1432ms | 个人 P83 | seed17,http,DE - State of Berlin - Berlin,245,279,241,255.0,0.0%,83.0,极高风险 (63.2),个人(住宅),87.106.223.158,baseline_xifansub100,是,否
+新3077 / XX / 新增 🇨🇾CY_2/924KB/s [5ebe56d899e9],http,CY - Nicosia - Nicosia,315,340,326,327.0,0.0%,81.0,极高风险 (63.24),个人(住宅),46.199.75.109,local_bak_tw_pool,否,否
+030 | 326ms | 个人 seed22,http,US - Illinois - Chicago,288,308,286,294.0,0.0%,82.0,极高风险 (63.28),机房,121.127.34.92,local_bak_tw_pool,否,否
+097 | 1576ms | 机房 P82 | 🇩🇪DE_16/901KB/s [eafd2408d13f],http,DE - Hesse - Frankfurt am Main,306,274,315,298.3,0.0%,82.0,极高风险 (63.37),机房,158.173.154.2,baseline_xifansub100,是,否
+006 | 1462ms | 个人 P82 | seed11,http,FR - Île-de-France - Paris,320,313,271,301.3,0.0%,82.0,极高风险 (63.43),个人(住宅),31.32.19.111,baseline_xifansub100,是,否
+004 | 2604ms | 个人 P71 | ❓Other_97/262KB/s/R002-260618 [283ae2207232],http,US - Tennessee - Memphis,1015,超时,359,687.0,33.3%,71.0,高风险 (63.44),个人(住宅),50.76.211.250,baseline_xifansub100,是,否
+098 | 1646ms | 机房 P82 | seed75,http,RO - Bucharest - Bucharest,311,282,325,306.0,0.0%,82.0,极高风险 (63.52),机房,193.176.84.29,baseline_xifansub100,是,否
+新3868 / XX / 新增 🇹🇭TH_4/581KB/s/R002-260618 [f10b406ce373,socks5,TH - Bangkok - Bangkok,163,163,199,175.0,0.0%,86.0,极高风险 (63.7),机房,109.66.136.6,local_bak_tw_pool,否,否
+新2732 / XX / 新增 🇻🇳VN_4/498KB/s/R002-260618 [1ed94f8d82c9,socks5,VN - Hanoi - Hanoi,125,133,117,125.0,0.0%,88.0,极高风险 (64.1),机房,103.184.113.190,local_bak_tw_pool,否,否
+新3143 / XX / 新增 🇹🇭TH_13/525KB/s/K001-260618 [6a15e2bcb6c,socks5,TH - Bangkok - Bangkok,132,134,113,126.3,0.0%,88.0,极高风险 (64.13),机房,103.14.164.202,local_bak_tw_pool,否,否
+SG - zhuhai.uk,socks5,SG - Singapore,230,228,240,232.7,0.0%,85.0,极高风险 (64.15),机房,66.80.2.252,local_zhuhaiuk,否,否
+011 | 1488ms | 个人 P84 | seed18,http,DE - North Rhine-Westphalia - Düsseldorf,283,262,258,267.7,0.0%,84.0,极高风险 (64.15),个人(住宅),176.94.74.21,baseline_xifansub100,是,否
+107.167.191.95:8443,http,TW - Taiwan - Taipei,67,68,67,67.3,0.0%,90.0,极高风险 (64.35),机房,107.167.191.95,proxifly_tw_all,否,否
+012 | 1709ms | 个人 P84 | seed19,http,FR - Pays de la Loire - La Bazoge,250,303,284,279.0,0.0%,84.0,极高风险 (64.38),个人(住宅),80.15.99.54,baseline_xifansub100,是,否
+031 | 344ms | 个人 seed30,http,MX - Querétaro - Santiago de Querétaro,278,286,276,280.0,0.0%,84.0,极高风险 (64.4),机房,45.134.9.41,local_bak_tw_pool,否,否
+013 | 1409ms | 个人 P85 | seed22,http,NL - North Holland - Amsterdam,253,260,308,273.7,0.0%,85.0,极高风险 (64.97),个人(住宅),51.159.225.197,baseline_xifansub100,是,否
+024 | 242ms | 个人 seed9,http,US - Texas - Dallas,269,304,273,282.0,0.0%,85.0,极高风险 (65.14),个人(住宅),38.247.141.135,local_bak_tw_pool,否,否
+014 | 1688ms | 个人 P85 | seed23,http,US - Texas - Dallas,278,305,275,286.0,0.0%,85.0,极高风险 (65.22),个人(住宅),38.247.141.135,baseline_xifansub100,是,否
+新3278 / XX / 新增 🇫🇷FR_45/1.8MB/s/R002-260618 [804be636e16,http,FR - Grand Est - Bar-le-Duc,294,332,339,321.7,0.0%,84.0,极高风险 (65.23),个人(住宅),83.172.143.53,local_bak_tw_pool,否,否
+新2895 / XX / 新增 🇺🇸US_162/486KB/s/R002-260618 [3dbb27238f,http,US - South Carolina - Hilton Head Island,294,382,321,332.3,0.0%,84.0,极高风险 (65.45),个人(住宅),207.5.30.9,local_bak_tw_pool,否,否
+新2938 / XX / 新增 🇹🇭TH_12/561KB/s/R002-260618 [464d3086d02,socks5,TH - Bangkok - Bangkok,155,165,170,163.3,0.0%,89.0,极高风险 (65.57),机房,168.222.8.119,local_bak_tw_pool,否,否
+新3162 / XX / 新增 🇻🇳VN_7/481KB/s/R002-260618 [6d6a890a0e15,socks5,VN - Hanoi - Hanoi,112,119,159,130.0,0.0%,90.0,极高风险 (65.6),机房,103.184.113.236,local_bak_tw_pool,否,否
+新3305 / XX / 新增 🇹🇭TH_2/578KB/s/R002-260618 [849ebc43c563,socks5,TH - Bangkok - Bangkok,150,175,178,167.7,0.0%,89.0,极高风险 (65.65),机房,192.204.15.135,local_bak_tw_pool,否,否
+015 | 1713ms | 个人 P86 | seed26,http,US - Kansas - Hiawatha,276,269,超时,272.5,33.3%,86.0,极高风险 (65.65),个人(住宅),162.244.227.36,baseline_xifansub100,是,否
+新3718 / XX / 新增 🇲🇽MX_6/720KB/s/R002-260618 [d602f1d4ef03,socks5,MX - Mexico City - Mexico City,286,275,279,280.0,0.0%,86.0,极高风险 (65.8),机房,72.57.228.30,local_bak_tw_pool,否,否
+新3056 / XX / 新增 🇷🇺RU_4/561KB/s/R002-260618 [5aeebd4fdf60,http,RU - Moscow Oblast - Khimki,319,276,249,281.3,0.0%,86.0,极高风险 (65.83),个人(住宅),178.219.43.226,local_bak_tw_pool,否,否
+新2762 / XX / 新增 🇹🇭TH_1/562KB/s/R002-260618 [24a27d0b1350,socks5,TH - Bangkok - Bangkok,286,282,283,283.7,0.0%,86.0,极高风险 (65.87),机房,151.246.109.86,local_bak_tw_pool,否,否
+新3877 / XX / 新增 🇷🇺RU_1/1015KB/s/R002-260618 [f22af1963c3,http,RU - Moscow Oblast - Khimki,279,286,296,287.0,0.0%,86.0,极高风险 (65.94),个人(住宅),178.219.43.226,local_bak_tw_pool,否,否
+🇳🇱 荷兰 | NLD 2,vless,NL - North Holland - Amsterdam,498,249,219,322.0,0.0%,85.0,极高风险 (65.94),机房,89.124.124.37,local_ermaozi,否,否
+🇳🇱 荷兰 | NLD 3,vless,NL - North Holland - Amsterdam,249,195,571,338.3,0.0%,85.0,极高风险 (66.27),机房,144.124.237.177,local_free_airport,否,否
+vless-2078012703,vless,NL - North Holland - Amsterdam,250,246,215,237.0,0.0%,88.0,极高风险 (66.34),机房,89.124.95.95,au1rxx_clash,否,否
+新2937 / XX / 新增 🇹🇭TH_3/471KB/s/R002-260618 [464b3437191d,socks5,TH - Bangkok - Bangkok,138,189,195,174.0,0.0%,90.0,极高风险 (66.48),机房,192.204.15.192,local_bak_tw_pool,否,否
+新3316 / XX / 新增 🇹🇭TH_6/413KB/s/R002-260618 [875ea96a51cf,socks5,TH - Bangkok - Bangkok,177,182,174,177.7,0.0%,90.0,极高风险 (66.55),机房,82.47.152.151,local_bak_tw_pool,否,否
+新3783 / XX / 新增 🇹🇭TH_21/441KB/s/R002-260618 [dfd6508a04d,socks5,TH - Bangkok - Bangkok,216,174,260,216.7,0.0%,89.0,极高风险 (66.63),机房,192.204.15.138,local_bak_tw_pool,否,否
+新3447 / XX / 新增 🇻🇳VN_5/560KB/s/K001-260618 [9e2ce5d41a59,http,VN - Hanoi - Hanoi,126,114,122,120.7,0.0%,92.0,极高风险 (66.81),机房,14.225.71.128,local_bak_tw_pool,否,否
+南非(mibei77.com 米贝节点分享),vless,CH - Zurich - Zürich,357,342,402,367.0,0.0%,85.0,极高风险 (66.84),机房,193.228.128.230,barabama_node,否,否
+新3027 / XX / 新增 🇰🇷KR_38/130KB/s/R002-260618 [569dc8994b2,socks5,KR - Gyeongsangbuk-do - Gyeongju,129,121,132,127.3,0.0%,92.0,极高风险 (66.95),个人(住宅),59.24.42.101,local_bak_tw_pool,否,否
+新3019 / XX / 新增 🇻🇳VN_2/579KB/s/K001-260618 [5583ed6b6cdf,http,VN - Hanoi - Hanoi,139,144,119,134.0,0.0%,92.0,极高风险 (67.08),机房,14.225.71.128,local_bak_tw_pool,否,否
+🇺🇸 SOCKS5 104.222.245.104:20000 F,socks5,US - California - Los Angeles,192,204,217,204.3,0.0%,90.0,极高风险 (67.09),机房,104.221.130.90,thordata_clash,否,否
+82.47.154.48:42000,socks5,TH - Bangkok - Bangkok,152,185,180,172.3,0.0%,91.0,极高风险 (67.15),机房,82.47.154.48,monosans_all,否,否
+040 | 398ms | 个人 🇺🇸US_88/227KB/s/R002-260618 [535e13772931],http,US - California - San Jose,265,276,301,280.7,0.0%,88.0,极高风险 (67.21),机房,38.28.193.1,local_bak_tw_pool,否,否
+新4032 / GB / 新增 TH - zhuhai.uk 04,socks5,TH - Bangkok - Bangkok,149,189,201,179.7,0.0%,91.0,极高风险 (67.29),机房,82.47.152.44,local_bak_tw_pool,否,否
+新3220 / XX / 新增 🇹🇭TH_24/363KB/s/R002-260618 [76d92b58a2f,socks5,TH - Bangkok - Bangkok,152,204,186,180.7,0.0%,91.0,极高风险 (67.31),机房,168.222.8.4,local_bak_tw_pool,否,否
+新2839 / XX / 新增 🇹🇭TH_23/592KB/s/R002-260618 [331e4c5a222,socks5,TH - Bangkok - Bangkok,215,185,255,218.3,0.0%,90.0,极高风险 (67.37),机房,109.66.136.242,local_bak_tw_pool,否,否
+新2944 / XX / 新增 🇺🇸US_272/323KB/s/R002-260618 [4832540fa4,http,US - California - San Jose,289,249,331,289.7,0.0%,88.0,极高风险 (67.39),机房,38.28.193.1,local_bak_tw_pool,否,否
+新3284 / XX / 新增 🇱🇻LV_4/1.9MB/s/R002-260618 [818b03a8a270,http,LV - Riga - Riga,290,313,300,301.0,0.0%,88.0,极高风险 (67.62),机房,185.219.159.16,local_bak_tw_pool,否,否
+新3478 / XX / 新增 🇺🇸US_393/324KB/s/R002-260618 [a4d3572ae2,http,US - California - San Jose,287,305,312,301.3,0.0%,88.0,极高风险 (67.63),机房,38.28.193.1,local_bak_tw_pool,否,否
+新3170 / XX / 新增 🇹🇭TH_8/505KB/s/R002-260618 [6e854ea98e74,socks5,TH - Bangkok - Bangkok,138,116,141,131.7,0.0%,93.0,极高风险 (67.73),机房,103.14.164.30,local_bak_tw_pool,否,否
+017 | 1792ms | 个人 P88 | 🇳🇱NL_46/92KB/s/R002-260618 [bcf20a2004d6],http,NL - North Holland - Amsterdam,313,302,305,306.7,0.0%,88.0,极高风险 (67.73),个人(住宅),51.159.225.196,baseline_xifansub100,是,否
+新3085 / XX / 新增 🇮🇩ID_6/609KB/s/S001-260618 [60c87f168b5f,socks5,ID - Jakarta - Jakarta,241,239,252,244.0,0.0%,90.0,极高风险 (67.88),机房,202.155.99.212,local_bak_tw_pool,否,否
+新3173 / XX / 新增 🇮🇩ID_7/648KB/s/R002-260618 [6f5e9265b2e4,socks5,ID - Jakarta - Jakarta,242,254,243,246.3,0.0%,90.0,极高风险 (67.93),机房,202.155.99.32,local_bak_tw_pool,否,否
+新3831 / XX / 新增 🇫🇷FR_25/1.7MB/s/R002-260618 [e9b65e97ef6,http,FR - Hauts-de-France - Valenciennes,223,205,208,212.0,0.0%,91.0,极高风险 (67.94),机房,80.124.109.22,local_bak_tw_pool,否,否
+191.7.129.133:62000,socks5,BR - São Paulo - São Paulo,383,503,407,431.0,0.0%,85.0,极高风险 (68.12),个人(住宅),191.7.129.133,monosans_all,否,否
+018 | 1966ms | 个人 P88 | seed29,http,FR - Auvergne-Rhône-Alpes - Albertville,434,283,268,328.3,0.0%,88.0,极高风险 (68.17),个人(住宅),83.206.1.225,baseline_xifansub100,是,否
+新2789 / XX / 新增 🇱🇻LV_1/1.6MB/s/R002-260618 [2933de132b5e,http,LV - Riga - Riga,301,311,292,301.3,0.0%,89.0,极高风险 (68.33),机房,185.219.159.15,local_bak_tw_pool,否,否
+新2583 / XX / 新增 🇮🇹IT_7/742KB/s/R002-260618 [0471ef3599d4,http,IT - Tuscany - Pisa,258,251,304,271.0,0.0%,90.0,极高风险 (68.42),个人(住宅),109.116.41.154,local_bak_tw_pool,否,否
+DE  185.217.108.19:1080,socks5,DE - Hesse - Frankfurt am Main,176,174,166,172.0,0.0%,93.0,极高风险 (68.54),机房,185.217.108.19,monosans_json,否,否
+021 | 1145ms | 个人 P94 | seed21,socks5,KR - Gyeonggi-do - Suwon,135,118,160,137.7,0.0%,94.0,极高风险 (68.55),个人(住宅),59.11.209.162,baseline_xifansub100,是,否
+019 | 1712ms | 个人 P89 | seed30,http,NL - North Holland - Amsterdam,318,314,312,314.7,0.0%,89.0,极高风险 (68.59),个人(住宅),51.158.243.91,baseline_xifansub100,是,否
+新3571 / XX / 新增 🇹🇭TH_25/464KB/s/R002-260618 [b78c1c59295,socks5,TH - Bangkok - Bangkok,154,146,230,176.7,0.0%,93.0,极高风险 (68.63),机房,109.66.136.234,local_bak_tw_pool,否,否
+新2799 / XX / 新增 🇲🇽MX_9/664KB/s/K001-260618 [2b33d64efd58,socks5,MX - Mexico City - Mexico City,281,282,282,281.7,0.0%,90.0,极高风险 (68.63),机房,72.57.228.87,local_bak_tw_pool,否,否
+新3163 / XX / 新增 🇮🇩ID_4/559KB/s/R002-260618 [6d6be7d79ea1,http,ID - Jakarta - Jakarta,107,105,125,112.3,0.0%,95.0,极高风险 (68.75),机房,109.176.17.6,local_bak_tw_pool,否,否
+新2730 / XX / 新增 🇮🇩ID_1/684KB/s/R002-260618 [1e85b67c9f00,http,ID - Jakarta - Jakarta,116,106,133,118.3,0.0%,95.0,极高风险 (68.87),机房,109.176.17.6,local_bak_tw_pool,否,否
+020 | 2057ms | 个人 P90 | seed7,socks5,ID - Jakarta - Jakarta,269,394,277,313.3,0.0%,90.0,极高风险 (69.27),个人(住宅),203.84.138.59,baseline_xifansub100,是,否
+🇪🇨EC_1|1.6MB/s,http,EC - Pichincha - Quito,412,388,356,385.3,0.0%,88.0,极高风险 (69.31),机房,38.165.231.75,local_ermaozi,否,否
+新3413 / XX / 新增 🇹🇭TH_5/597KB/s/R002-260618 [97523c93a778,socks5,TH - Bangkok - Bangkok,184,365,194,247.7,0.0%,92.0,极高风险 (69.35),机房,109.66.136.42,local_bak_tw_pool,否,否
+新2638 / XX / 新增 🇹🇭TH_7/573KB/s/R002-260618 [0e1f17200b32,socks5,TH - Bangkok - Bangkok,270,287,302,286.3,0.0%,91.0,极高风险 (69.43),机房,151.246.109.158,local_bak_tw_pool,否,否
+新3238 / XX / 新增 🇲🇽MX_7/614KB/s/R002-260618 [7a1e93a0ef85,socks5,MX - Mexico City - Mexico City,332,305,336,324.3,0.0%,90.0,极高风险 (69.49),机房,94.194.164.203,local_bak_tw_pool,否,否
+25 | 1970ms | LT - zhuhai.uk,http,LT - Vilnius - Vilnius,241,246,290,259.0,0.0%,92.0,极高风险 (69.58),机房,89.124.11.9,local_merged_verified,否,否
+新3225 / XX / 新增 🇱🇹LT_13/2.4MB/s/K001-260618 [7854b50da17,http,LT - Vilnius - Vilnius,287,278,246,270.3,0.0%,92.0,极高风险 (69.81),机房,89.124.11.9,local_bak_tw_pool,否,否
+016 | 3117ms | 个人 P86 | seed27,http,US - North Carolina - Charlotte,280,265,911,485.3,0.0%,86.0,极高风险 (69.91),个人(住宅),24.142.229.178,baseline_xifansub100,是,否
+新3331 / XX / 新增 🇱🇹LT_7/1.6MB/s/K001-260618 [897aab3ca454,http,LT - Vilnius - Vilnius,280,271,285,278.7,0.0%,92.0,极高风险 (69.97),机房,89.124.11.9,local_bak_tw_pool,否,否
+🇳🇱 荷兰 | NLD 5,vless,NL - North Holland - Amsterdam,288,282,227,265.7,0.0%,93.0,极高风险 (70.41),机房,144.124.226.52,local_free_airport,否,否
+🇳🇱 荷兰 | NLD 4,vless,NL - North Holland - Amsterdam,254,249,211,238.0,0.0%,94.0,极高风险 (70.56),机房,144.124.235.57,local_free_airport,否,否
+新2911 / XX / 新增 🇺🇸US_457/552KB/s/R002-260618 [413eefe66d,http,US - Virginia - Fairfax,359,351,364,358.0,0.0%,91.0,极高风险 (70.86),个人(住宅),184.188.139.2,local_bak_tw_pool,否,否
+新3776 / XX / 新增 🇺🇸US_458/554KB/s [df06e1bbe9ca],http,US - South Carolina - North Myrtle Beach,325,327,1021,557.7,0.0%,86.0,极高风险 (71.35),个人(住宅),66.153.187.90,local_bak_tw_pool,否,否
+新3828 / XX / 新增 🇱🇻LV_2/2.2MB/s/K001-260618 [e8d4b41ce864,http,LV - Riga - Riga,303,286,936,508.3,0.0%,88.0,极高风险 (71.77),机房,185.219.159.16,local_bak_tw_pool,否,否
+新3520 / XX / 新增 🇹🇭TH_16/426KB/s/R002-260618 [adb3477e888,socks5,TH - Bangkok - Bangkok,142,181,185,169.3,0.0%,98.0,极高风险 (71.99),机房,168.222.8.66,local_bak_tw_pool,否,否
+新3518 / XX / 新增 🇹🇭TH_10/575KB/s/R002-260618 [ad775af2aef,socks5,TH - Bangkok - Bangkok,463,288,492,414.3,0.0%,92.0,极高风险 (72.69),机房,87.84.49.140,local_bak_tw_pool,否,否
+🇳🇱 荷兰 | NLD 2,vless,NL - North Holland - Amsterdam,249,246,233,242.7,0.0%,98.0,极高风险 (73.45),机房,89.124.121.53,local_free_airport,否,否
+RU  193.124.33.31:2052,http,RU - Moscow - Moscow,331,331,426,362.7,0.0%,95.0,极高风险 (73.75),机房,193.124.33.31,monosans_json,否,否
+新3884 / XX / 新增 🇲🇽MX_10/301KB/s/R002-260618 [f364ec71364,socks5,MX - Mexico City - Mexico City,348,302,303,317.7,0.0%,97.0,极高风险 (74.25),机房,94.194.166.52,local_bak_tw_pool,否,否
+🇭🇰 HTTP 176.111.37.5:39811 F,http,SE - Stockholm - Stockholm,255,288,297,280.0,0.0%,99.0,极高风险 (74.9),机房,176.111.37.5,thordata_clash,否,否
+新3337 / XX / 新增 🇮🇹IT_14/555KB/s/R002-260618 [8a6287be3f6,http,IT - Lombardy - Vigevano,359,884,789,677.3,0.0%,88.0,极高风险 (75.15),机房,91.243.118.217,local_bak_tw_pool,否,否
+新2974 / XX / 新增 🇹🇭TH_11/566KB/s/R002-260618 [4d7f4c48ed2,socks5,TH - Bangkok - Bangkok,946,498,170,538.0,0.0%,92.0,极高风险 (75.16),机房,87.84.49.245,local_bak_tw_pool,否,否
+195.158.8.123:3128,http,UZ - Tashkent - Tashkent,382,384,488,418.0,0.0%,97.0,极高风险 (76.26),个人(住宅),195.158.8.123,thespeedx_http,否,否
+95.31.115.101:9150,socks5,T1 - North Holland - Amsterdam,396,390,392,392.7,0.0%,98.0,极高风险 (76.45),机房,192.42.116.95,proxifly_socks5_raw,否,否
+新3667 / XX / 新增 🇨🇲CM_1/241KB/s [cacb9db09d0e],http,CM - North - Garoua,647,637,629,637.7,0.0%,92.0,极高风险 (77.15),个人(住宅),102.244.78.57,local_bak_tw_pool,否,否
+022 | 1423ms | 个人 P94 | KR - zhuhai.uk 02,socks5,KR - Gyeonggi-do - Haegok,659,531,超时,595.0,33.3%,94.0,极高风险 (77.7),个人(住宅),121.169.46.116,baseline_xifansub100,是,否
+NL  111.119.162.248:10950,http,NL - North Holland - Amsterdam,355,1029,316,566.7,0.0%,98.0,极高风险 (79.93),机房,193.29.139.147,monosans_json,否,否
+130.33.157.174:3128,http,JP,81,77,80,79.3,0.0%,N/A,IPPure 与 IP 源均不可用,机房,130.33.157.174,proxifly_http_raw,否,否
+180.34.95.17:8080,http,日本 - 大阪府 - 大阪府,94,90,86,90.0,0.0%,N/A,无评分,个人(住宅),180.34.95.17,thespeedx_http,否,否
+4.144.146.21:80,http,新加坡 - 新加坡 - 新加坡,97,77,107,93.7,0.0%,N/A,无评分,机房,20.44.210.140,thespeedx_http,否,否
+新2833 / XX / 新增 🇯🇵JP_7/95KB/s/R002-260618 [3184e83a7534],http,JP - Tokyo - Tokyo,88,108,89,95.0,0.0%,N/A,无评分,个人(住宅),2602:f864:222:a001:be24:11ff:fe90:c048,local_bak_tw_pool,否,否
+新2958 / XX / 新增 🇯🇵JP_15/225KB/s/K001-260618 [4a732b04dd5,http,JP - Tokyo - Tokyo,116,81,106,101.0,0.0%,N/A,无评分,个人(住宅),2602:f864:222:a001:be24:11ff:fee4:b90a,local_bak_tw_pool,否,否
+20.235.56.94:8080,http,印度 - 泰米尔纳德邦 - 钦奈,102,106,111,106.3,0.0%,N/A,无评分,机房,20.235.56.94,thespeedx_http,否,否
+59.15.44.65:3128,http,韩国 - 首尔 - 首尔,117,122,124,121.0,0.0%,N/A,无评分,个人(住宅),59.15.44.65,thespeedx_http,否,否
+VN  14.177.151.158:3128,http,越南 - 河内 - 河内,126,128,137,130.3,0.0%,N/A,无评分,个人(住宅),14.177.151.158,monosans_json,否,否
+新3212 / XX / 新增 🇸🇬SG_56/324KB/s/R002-260618 [7592b0b196e,http,新加坡 - 新加坡 - 新加坡,79,72,243,131.3,0.0%,N/A,无评分,机房,128.199.121.61,local_bak_tw_pool,否,否
+[NoMoreWalls#247] 🇸🇬SG_2|2.3MB/s,http,新加坡 - 新加坡 - 新加坡,76,86,240,134.0,0.0%,N/A,无评分,机房,159.223.41.216,yy1588133_pool,否,否
+vless-2081093855,vless,?,139,145,149,144.3,0.0%,N/A,IPPure 与 IP 源均不可用,机房,,au1rxx_clash,否,否
+38.211.24.66:8080,http,印度尼西亚 - 西爪哇省 - 锡加龙塘,128,118,269,171.7,0.0%,N/A,无评分,个人(住宅),38.211.24.66,proxifly_http_raw,否,否
+vless-2081093857,vless,?,150,153,254,185.7,0.0%,N/A,IPPure 与 IP 源均不可用,机房,,au1rxx_clash,否,否
+🇫🇷FR_18|96KB/s|M003-260806 [4c74ac568abc],vless,德国 - 黑森州 - 法兰克福,179,197,201,192.3,0.0%,N/A,无评分,机房,92.5.85.78,barabama_node,否,否
+新3781 / XX / 新增 🇫🇷FR_188/1.2MB/s/M003-260806 [dfc1ccbd61,vless,CA,241,237,236,238.0,0.0%,N/A,IPPure 与 IP 源均不可用,机房,172.67.141.182,local_bak_tw_pool,否,否
+新3471 / XX / 新增 🇭🇰HK_83/176KB/s/R002-260618 [a1babb84b3e,http,HK - Hong Kong,259,234,236,243.0,0.0%,N/A,无评分,个人(住宅),2403:27c0:c03:1::71,local_bak_tw_pool,否,否
+🆔ar14n24b 🔒 VL-TCP- ❔ XX 193ms,vless,?,254,230,246,243.3,0.0%,N/A,IPPure 与 IP 源均不可用,机房,153.52.84.241,aliilapro,否,否
+[NoMoreWalls#256] 🇮🇹IT_10|1.6MB/s,vless,IT,248,274,267,263.0,0.0%,N/A,IPPure 与 IP 源均不可用,机房,4.232.64.201,yy1588133_pool,否,否
+新3550 / XX / 新增 🇫🇷FR_17/4.4MB/s/P002-260618 [b3d4aadd9f8,http,FR - New Aquitaine - Saint-Geours-de-Maremne,304,242,258,268.0,0.0%,N/A,无评分,个人(住宅),2a01:e0a:1018:8c90:be24:11ff:fe98:e8b1,local_bak_tw_pool,否,否
+026 | 265ms | 个人 seed6,http,US,282,267,266,271.7,0.0%,N/A,IPPure 与 IP 源均不可用,个人(住宅),12.221.146.147,local_bak_tw_pool,否,否
+US - zhuhai.uk 07,http,US - North Carolina - Durham,278,277,280,278.3,0.0%,N/A,无评分,个人(住宅),2607:fc50:1:ff02::2,local_zhuhaiuk,否,否
+新2947 / XX / 新增 🇷🇺RU_3/1.6MB/s/R002-260618 [48eeca537cae,http,RU - Moscow - Moscow,281,302,272,285.0,0.0%,N/A,无评分,个人(住宅),2a00:b700::5:6b,local_bak_tw_pool,否,否
+新3404 / XX / 新增 🇫🇷FR_32/4.6MB/s/K001-260618 [9609525282d,http,FR - New Aquitaine - Saint-Geours-de-Maremne,303,295,268,288.7,0.0%,N/A,无评分,个人(住宅),2a01:e0a:1018:8c90:be24:11ff:fe98:e8b1,local_bak_tw_pool,否,否
+新3587 / XX / 新增 🇫🇷FR_5/2.2MB/s/R002-260618 [bb26c3f0d560,http,FR - New Aquitaine - Saint-Geours-de-Maremne,268,304,300,290.7,0.0%,N/A,无评分,个人(住宅),2a01:e0a:1018:8c90:be24:11ff:fe98:e8b1,local_bak_tw_pool,否,否
+SG  111.119.162.248:10977,http,PK,318,272,283,291.0,0.0%,N/A,IPPure 与 IP 源均不可用,个人(住宅),111.119.162.248,monosans_json,否,否
+178.92.120.194:5000,http,印度 - 马哈拉施特拉邦 - 孟买,304,280,290,291.3,0.0%,N/A,无评分,个人(住宅),178.92.120.194,thespeedx_http,否,否
+[NoMoreWalls#229] 🇺🇸US_14|1.9MB/s,http,US - California - Santa Clara,295,287,302,294.7,0.0%,N/A,无评分,个人(住宅),2605:7280:8::333,yy1588133_pool,否,否
+160.251.171.151:8080,http,JP,298,294,296,296.0,0.0%,N/A,IPPure 与 IP 源均不可用,个人(住宅),160.251.171.151,proxifly_http_raw,否,否
+MY  111.119.162.248:10933,socks5,马来西亚 - 吉隆坡 - 吉隆坡,308,331,273,304.0,0.0%,N/A,无评分,个人(住宅),47.250.100.4,monosans_json,否,否
+HK  111.119.162.248:10949,socks5,PK,314,294,305,304.3,0.0%,N/A,IPPure 与 IP 源均不可用,个人(住宅),111.119.162.248,monosans_json,否,否
+SG  111.119.162.248:10929,http,新加坡 - 新加坡 - 新加坡,340,285,290,305.0,0.0%,N/A,无评分,个人(住宅),8.219.29.193,monosans_json,否,否
+178.92.120.194:5000,socks5,印度 - 马哈拉施特拉邦 - 孟买,297,309,312,306.0,0.0%,N/A,无评分,个人(住宅),178.92.120.194,thespeedx_socks5,否,否
+163.44.126.97:3128,http,JP - Tokyo - Tokyo,299,315,309,307.7,0.0%,N/A,无评分,个人(住宅),2400:8500:2002:3324:163:44:126:97,proxifly_http_raw,否,否
+HK  111.119.162.248:10931,http,中国 - 香港 - 香港,314,300,318,310.7,0.0%,N/A,无评分,个人(住宅),47.243.1.32,monosans_json,否,否
+HK  111.119.162.248:10949,http,中国 - 香港 - 香港,298,317,319,311.3,0.0%,N/A,无评分,个人(住宅),47.243.1.32,monosans_json,否,否
+HU  89.43.134.41:8080,http,叙利亚 - 阿勒颇省 - 阿勒颇,318,307,312,312.3,0.0%,N/A,无评分,个人(住宅),89.43.134.41,monosans_json,否,否
+SG  111.119.162.248:10930,http,新加坡 - 新加坡 - 新加坡,277,288,380,315.0,0.0%,N/A,无评分,个人(住宅),47.236.210.224,monosans_json,否,否
+🇺🇸_US_美国_IPV4 (2),hysteria,US,259,355,337,317.0,0.0%,N/A,IPPure 与 IP 源均不可用,个人(住宅),137.175.82.42,local_ermaozi,否,否
+NL  111.119.162.248:10963,http,PK,316,339,300,318.3,0.0%,N/A,IPPure 与 IP 源均不可用,个人(住宅),111.119.162.248,monosans_json,否,否
+111.119.162.248:10982,socks5,PK,334,319,312,321.7,0.0%,N/A,IPPure 与 IP 源均不可用,个人(住宅),111.119.162.248,proxyscrape_v4_all,否,否
+NL  111.119.162.248:10950,socks5,PK,358,315,300,324.3,0.0%,N/A,IPPure 与 IP 源均不可用,个人(住宅),111.119.162.248,monosans_json,否,否
+41.65.103.168:8080,http,EG,331,323,327,327.0,0.0%,N/A,IPPure 与 IP 源均不可用,个人(住宅),41.65.103.168,thespeedx_http,否,否
+84.46.249.66:3128,http,FR,241,377,366,328.0,0.0%,N/A,IPPure 与 IP 源均不可用,个人(住宅),84.46.249.66,proxifly_http_raw,否,否
+CO  8.243.69.144:999,http,哥伦比亚 - 安蒂奥基亚省 - 梅德林,322,333,331,328.7,0.0%,N/A,无评分,个人(住宅),8.243.167.245,monosans_json,否,否
+新3937 / XX / 新增 🇷🇺RU_2/1.6MB/s/K001-260618 [fc9e59fe3115,http,RU - Moscow - Moscow,364,318,317,333.0,0.0%,N/A,无评分,个人(住宅),2a00:b700::5:6b,local_bak_tw_pool,否,否
+新3156 / XX / 新增 🇯🇵JP_24/428KB/s/P002-260618 [6c3b615333c,http,JP - Tokyo - Tokyo,323,203,501,342.3,0.0%,N/A,无评分,个人(住宅),2406:8c00:0:3408:133:18:200:207,local_bak_tw_pool,否,否
+JP  111.119.162.248:10935,socks5,PK,366,338,323,342.3,0.0%,N/A,IPPure 与 IP 源均不可用,个人(住宅),111.119.162.248,monosans_json,否,否
+JP  111.119.162.248:10944,http,PK,319,347,367,344.3,0.0%,N/A,IPPure 与 IP 源均不可用,个人(住宅),111.119.162.248,monosans_json,否,否
+111.119.162.248:10977,socks5,PK,304,265,480,349.7,0.0%,N/A,IPPure 与 IP 源均不可用,个人(住宅),111.119.162.248,proxyscrape_v4_all,否,否
+JP  111.119.162.248:10943,http,PK,367,341,348,352.0,0.0%,N/A,IPPure 与 IP 源均不可用,个人(住宅),111.119.162.248,monosans_json,否,否
+197.164.101.13:1976,http,EG,347,396,327,356.7,0.0%,N/A,IPPure 与 IP 源均不可用,个人(住宅),197.164.101.13,proxifly_http_raw,否,否
+JP  111.119.162.248:10944,socks5,PK,343,372,385,366.7,0.0%,N/A,IPPure 与 IP 源均不可用,个人(住宅),111.119.162.248,monosans_json,否,否
+SG  111.119.162.248:10979,http,PK,530,280,300,370.0,0.0%,N/A,IPPure 与 IP 源均不可用,个人(住宅),111.119.162.248,monosans_json,否,否
+JP  111.119.162.248:10936,http,PK,360,325,428,371.0,0.0%,N/A,IPPure 与 IP 源均不可用,个人(住宅),111.119.162.248,monosans_json,否,否
+JP  111.119.162.248:10957,http,PK,338,427,353,372.7,0.0%,N/A,IPPure 与 IP 源均不可用,个人(住宅),111.119.162.248,monosans_json,否,否
+45.155.226.177:3128,http,中国 - 香港,349,437,333,373.0,0.0%,N/A,无评分,个人(住宅),45.155.226.177,thespeedx_http,否,否
+NL  111.119.162.248:10960,http,PK,308,494,327,376.3,0.0%,N/A,IPPure 与 IP 源均不可用,个人(住宅),111.119.162.248,monosans_json,否,否
+JP  111.119.162.248:10935,http,PK,347,427,375,383.0,0.0%,N/A,IPPure 与 IP 源均不可用,个人(住宅),111.119.162.248,monosans_json,否,否
+MY  111.119.162.248:10933,http,PK,310,406,441,385.7,0.0%,N/A,IPPure 与 IP 源均不可用,个人(住宅),111.119.162.248,monosans_json,否,否
+🇩🇪 德国 | DEU #7,vless,DE - Hesse - Frankfurt am Main,376,409,384,389.7,0.0%,N/A,无评分,机房,2a14:a087:3:83::2,local_ermaozi,否,否
+🇩🇪 德国 | DEU 2,vless,DE - Hesse - Frankfurt am Main,428,340,406,391.3,0.0%,N/A,无评分,机房,2a14:a087:3:83::2,local_free_airport,否,否
+IQ  185.166.24.221:1981,http,IQ,384,402,390,392.0,0.0%,N/A,IPPure 与 IP 源均不可用,个人(住宅),185.166.24.221,monosans_json,否,否
+ZA  111.119.162.248:10961,http,PK,377,438,405,406.7,0.0%,N/A,IPPure 与 IP 源均不可用,个人(住宅),111.119.162.248,monosans_json,否,否
+HK  111.119.162.248:10932,http,PK,316,599,337,417.3,0.0%,N/A,IPPure 与 IP 源均不可用,个人(住宅),111.119.162.248,monosans_json,否,否
+🇺🇸_US_美国_IPV4 (6),hysteria,US,391,403,479,424.3,0.0%,N/A,IPPure 与 IP 源均不可用,个人(住宅),38.6.222.132,local_ermaozi,否,否
+US  111.119.162.248:10942,socks5,PK,448,428,435,437.0,0.0%,N/A,IPPure 与 IP 源均不可用,个人(住宅),111.119.162.248,monosans_json,否,否
+111.92.88.27:3128,http,IN,403,453,456,437.3,0.0%,N/A,IPPure 与 IP 源均不可用,个人(住宅),111.92.88.27,proxifly_http_raw,否,否
+IR  81.12.70.99:8080,http,伊朗 - 德黑兰省 - 德黑兰,388,480,449,439.0,0.0%,N/A,无评分,个人(住宅),81.12.70.99,monosans_json,否,否
+US  111.119.162.248:10928,socks5,PK,448,433,438,439.7,0.0%,N/A,IPPure 与 IP 源均不可用,个人(住宅),111.119.162.248,monosans_json,否,否
+[freeSub#011] D🔴🇯🇵hos[🤖💬🧩📺]_dokng.com_6a281404,vless,JP - Tokyo - Tokyo,445,432,471,449.3,0.0%,N/A,无评分,机房,2401:3bc0:800:36::9,yy1588133_pool,否,否
+SG  111.119.162.248:10930,socks5,PK,763,305,284,450.7,0.0%,N/A,IPPure 与 IP 源均不可用,个人(住宅),111.119.162.248,monosans_json,否,否
+US  111.119.162.248:10925,socks5,PK,428,439,488,451.7,0.0%,N/A,IPPure 与 IP 源均不可用,个人(住宅),111.119.162.248,monosans_json,否,否
+US  111.119.162.248:10958,http,PK,448,444,465,452.3,0.0%,N/A,IPPure 与 IP 源均不可用,个人(住宅),111.119.162.248,monosans_json,否,否
+US  111.119.162.248:10925,http,PK,475,435,447,452.3,0.0%,N/A,IPPure 与 IP 源均不可用,个人(住宅),111.119.162.248,monosans_json,否,否
+US  111.119.162.248:10946,http,PK,437,488,449,458.0,0.0%,N/A,IPPure 与 IP 源均不可用,个人(住宅),111.119.162.248,monosans_json,否,否
+GB  111.119.162.248:10938,http,英国 - 英格兰 - 伦敦,386,556,432,458.0,0.0%,N/A,无评分,个人(住宅),8.208.75.96,monosans_json,否,否
+US  111.119.162.248:10926,http,美国 - 弗吉尼亚州 - 弗吉尼亚海滩,442,525,430,465.7,0.0%,N/A,无评分,个人(住宅),47.252.0.200,monosans_json,否,否
+HK  111.119.162.248:10932,socks5,中国 - 香港 - 香港,642,519,316,492.3,0.0%,N/A,无评分,个人(住宅),47.243.1.32,monosans_json,否,否
+US  111.119.162.248:10926,socks5,美国 - 弗吉尼亚州 - 弗吉尼亚海滩,445,592,444,493.7,0.0%,N/A,无评分,个人(住宅),47.252.0.200,monosans_json,否,否
+111.119.162.248:10936,socks5,日本 - 东京都 - 东京都,368,347,832,515.7,0.0%,N/A,无评分,个人(住宅),8.216.119.64,proxyscrape_v4_all,否,否
+🇺🇸_US_美国_IPV4 (7),hysteria,US,451,438,851,580.0,0.0%,N/A,IPPure 与 IP 源均不可用,个人(住宅),38.6.222.131,local_ermaozi,否,否
+111.119.162.248:10938,socks5,英国 - 英格兰 - 伦敦,558,452,783,597.7,0.0%,N/A,无评分,个人(住宅),8.208.75.96,proxyscrape_v4_all,否,否
+HK  111.119.162.248:10931,socks5,中国 - 香港 - 香港,341,1142,322,601.7,0.0%,N/A,无评分,个人(住宅),47.243.1.32,monosans_json,否,否
