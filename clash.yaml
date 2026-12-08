@@ -1,12 +1,12 @@
 # ============================================================
-#  四源扩充实测订阅  ·  100 个节点（IP 纯净度检测 + 1 轮延迟实测）
-#  生成时间: 2026-12-08 00:27:15 (+08:00)
-#  个人节点（住宅 IP）: 51 个，其中 TW 个人节点: 1 个
-#  机房节点: 49 个
-#  纯净度分布: <=25 低风险 42 个（IPPure实测IPv4 19 个 + IPv6出口 23 个）| 26~50 中风险 57 个 | >50 顺延 1 个（范围 0 ~ 51）
-#  延迟范围: 95 ~ 1107 ms（1 轮实测）
-#  协议: http×80, socks5×9, vless×5, anytls×2, hysteria×2, hysteria2×1, ss×1
-#  纯净度检测: clash-node-purity-test（IPPure + IPing + IPInfo）
+#  免费节点订阅  ·  100 个节点（IP 纯净度检测 + 3 轮延迟实测）
+#  生成时间: 2026-12-08 17:52 (+08:00)
+#  个人节点（住宅 IP）: 48 个，其中 TW 个人节点: 4 个
+#  机房节点: 52 个
+#  纯净度 <= 25 低风险: 48 个；纯净度范围 8 ~ 78（越低越干净）
+#  延迟范围: 244 ~ 4790 ms（3 轮实测，>=2 轮通过方可入选）
+#  协议: anytls×4, http×75, hysteria2×2, socks5×4, ss×1, vless×14
+#  纯净度检测: clash-node-purity-test 口径 + ip-api 出口 IP 风险评分（proxy/hosting/mobile）
 #  安全提醒: 公开免费节点不可信，请勿用于网银/支付/公司系统等敏感场景。
 # ============================================================
 mixed-port: 7890
@@ -17,25 +17,39 @@ ipv6: true
 unified-delay: true
 external-controller: 127.0.0.1:9090
 proxies:
-- name: 001 | 901ms | 纯净38 | 🇹🇼TW TW个人 | TW - zhuhai.uk
-  type: http
-  server: by-us-fmt-5-edge-0.bringyour.com
-  port: 7125
-  username: 06H4KPD7D5EQ3JLIGNE35NG57R9JSI98S42IG0BMCQQFLJJJL9C7HPT974
-  password: x
+- type: anytls
+  name: 001 | 244ms | TW 个人 P8 | 🇹🇼_TW_台湾_IPV4
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
+  port: 443
+  password: 0324fbc29561
   tls: true
+  servername: px.ads.linkedin.com
+  sni: px.ads.linkedin.com
   skip-cert-verify: true
+  client-fingerprint: chrome
   udp: true
-- name: 002 | 194ms | 纯净3 | 🇻🇳VN 个人 | 005 / 679ms / 个人 P3 / seed6
-  type: socks5
-  server: 221.133.22.195
-  port: 62000
-  username: KUs4xRXd
-  password: 480w0Yy4
+- client-fingerprint: chrome
+  name: 002 | 342ms | TW 个人 P8 | 🇹🇼 🇨🇳 台湾 | TWN
+  password: 0324fbc29561
+  port: 443
+  server: a54ge.df6h451rh.xin
+  skip-cert-verify: true
+  sni: docs.microsoft.com
+  type: anytls
+  udp: true
+- name: 003 | 604ms | TW 个人 P8 | 🇹🇼TW_3|2.6MB/s
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 1443
+  server: twmoon1-cdn-route.couldflare-cdn.com
+  skip-cert-verify: false
+  sni: twmoon1-cdn-route.couldflare-cdn.com
+  tls: true
+  type: http
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
   udp: true
 - type: anytls
-  name: 003 | 122ms | 纯净8 | 🇭🇰HK 个人 | 🇭🇰_HK_香港_IPV4 (2)
-  server: ibsdsf.df6h451rh.xin
+  name: 004 | 820ms | TW 个人 P8 | 🇹🇼_TW_台湾_IPV4 (2)
+  server: rtifgjdr.df6h451rh.xin
   port: 443
   password: 2902c46c8493
   tls: true
@@ -43,718 +57,57 @@ proxies:
   sni: docs.microsoft.com
   skip-cert-verify: true
   udp: true
-- name: 004 | 415ms | 纯净5 | 🇮🇹IT 个人 | 93.63.43.131:443
-  type: http
-  server: 93.63.43.131
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 005 | 673ms | 纯净4 | 🇺🇸US 个人 | 166.141.149.232:9443
-  type: http
-  server: 166.141.149.232
-  port: 9443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 006 | 687ms | 纯净18 | 🇮🇱IL 个人 | 62.90.77.30:443
-  type: http
-  server: 62.90.77.30
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 007 | 287ms | 纯净10 | 🇺🇸US 机房 | 138.108.28.48:443
-  type: http
-  server: 138.108.28.48
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 008 | 481ms | 纯净6 | 🇿🇦ZA 机房 | 196.21.187.115:443
-  type: http
-  server: 196.21.187.115
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 009 | 135ms | 纯净16 | 🇯🇵JP 机房 | 027 / 2258ms / 机房 P16 / seed
-  password: EGJDy5Kg
-  port: 42000
-  server: 103.248.150.50
-  skip-cert-verify: true
-  type: socks5
-  username: paZFN3JA
-  udp: true
-- name: 010 | 152ms | 纯净19 | 🇯🇵JP 机房 | [AutoMerge#049] 🇯🇵JP_3/2.9MB
-  password: EGJDy5Kg
-  port: 42000
-  server: 103.248.150.66
-  skip-cert-verify: true
-  type: socks5
-  username: paZFN3JA
-  udp: true
-- name: 011 | 530ms | 纯净12 | 🇫🇷FR 机房 | 026 / 1994ms / 机房 P12 / seed
-  password: Zn5mR7vA
-  port: 42000
-  server: 144.56.22.78
-  skip-cert-verify: true
-  type: socks5
-  username: L8wP3kQx
-  udp: true
-- name: 012 | 187ms | 纯净22 | 🇹🇭TH 机房 | 028 / 1609ms / 机房 P22 / seed
-  type: socks5
-  server: 102.129.139.224
-  port: 42000
-  username: 6ymFhLgB
-  password: wJEDdr08
-  udp: true
-- name: 013 | 292ms | 纯净19 | 🇺🇸US 机房 | 128.84.46.176:443
-  type: http
-  server: 128.84.46.176
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- type: hysteria
-  name: 014 | 284ms | 纯净22 | 🇺🇸US 机房 | 🇺🇸_US_美国_IPV4 (2)
-  server: 137.175.82.42
-  port: 20022
-  password: dongtaiwang.com
-  tls: true
-  servername: bing.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: '20'
-  down: '20'
-  auth-str: dongtaiwang.com
-  udp: true
-- name: 015 | 367ms | 纯净20 | 🇫🇷FR 机房 | 147.210.214.60:443
-  type: http
-  server: 147.210.214.60
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- type: hysteria
-  name: 016 | 319ms | 纯净22 | 🇺🇸US 机房 | 🇺🇸_US_美国_IPV4 (3)
-  server: 137.175.82.41
-  port: 20022
-  password: dongtaiwang.com
-  tls: true
-  servername: bing.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: '11'
-  down: '55'
-  auth-str: dongtaiwang.com
-  udp: true
-- name: 017 | 275ms | 纯净24 | 🇺🇸US 机房 | 23.161.192.49:9443
-  type: http
-  server: 23.161.192.49
-  port: 9443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 018 | 420ms | 纯净25 | 🇮🇹IT 机房 | 138.66.66.136:443
-  type: http
-  server: 138.66.66.136
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 019 | 427ms | 纯净25 | 🇮🇹IT 机房 | 138.66.66.229:443
-  type: http
-  server: 138.66.66.229
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 020 | 1107ms | 纯净25 | 🇮🇹IT 机房 | 138.66.65.52:443
-  type: http
-  server: 138.66.65.52
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 021 | 343ms | 纯净28 | 🇺🇸US 个人 | 007 / 3025ms / 个人 P55 / seed
-  port: 8090
-  server: 98.101.229.212
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 022 | 379ms | 纯净30 | 🇮🇱IL 个人 | 006 / 1630ms / 个人 P31 / seed
-  password: 'null'
-  port: 443
-  server: 62.90.77.30
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-  udp: true
-- name: 023 | 401ms | 纯净32 | 🇸🇰SK 个人 | 195.146.134.204:443
-  type: http
-  server: 195.146.134.204
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 024 | 247ms | 纯净38 | 🇮🇳IN 个人 | 161.248.65.133:443
-  type: http
-  server: 161.248.65.133
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 025 | 191ms | 纯净40 | 🇲🇾MY 个人 | 58.26.247.226:443
+- name: 005 | 445ms | 个人 P8 | 025 | 191ms | 纯净40 | 🇲🇾MY 个人 | 58.26.247.226:443
   type: http
   server: 58.26.247.226
   port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 026 | 353ms | 纯净36 | 🇬🇧GB 个人 | 152.71.251.13:443
-  type: http
-  server: 152.71.251.13
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 027 | 374ms | 纯净37 | 🇨🇿CZ 个人 | 193.35.104.196:443
-  type: http
-  server: 193.35.104.196
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 028 | 387ms | 纯净38 | 🇮🇳IN 个人 | 161.248.64.25:443
-  type: http
-  server: 161.248.64.25
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 029 | 218ms | 纯净45 | 🇮🇳IN 个人 | 203.193.169.112:443
-  type: http
-  server: 203.193.169.112
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 030 | 372ms | 纯净41 | 🇨🇼CW 个人 | 190.112.224.179:443
-  type: http
-  server: 190.112.224.179
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 031 | 442ms | 纯净39 | 🇮🇹IT 个人 | 83.103.36.213:443
-  type: http
-  server: 83.103.36.213
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 032 | 233ms | 纯净45 | 🇮🇳IN 个人 | 14.99.141.239:443
-  type: http
-  server: 14.99.141.239
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 033 | 397ms | 纯净43 | 🇨🇱CL 个人 | 152.230.28.131:8081
-  type: http
-  server: 152.230.28.131
-  port: 8081
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 034 | 347ms | 纯净44 | 🇸🇰SK 个人 | 195.80.165.154:443
-  type: http
-  server: 195.80.165.154
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 035 | 288ms | 纯净47 | 🇺🇸US 个人 | 70.91.247.164:8443
-  type: http
-  server: 70.91.247.164
-  port: 8443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 036 | 376ms | 纯净45 | 🇺🇸US 个人 | 107.91.88.249:8443
-  type: http
-  server: 107.91.88.249
-  port: 8443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 037 | 359ms | 纯净48 | 🇺🇸US 个人 | 166.143.240.79:9443
-  type: http
-  server: 166.143.240.79
-  port: 9443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 038 | 421ms | 纯净46 | 🇫🇷FR 个人 | 83.172.143.53:4443
-  type: http
-  server: 83.172.143.53
-  port: 4443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 039 | 330ms | 纯净49 | 🇺🇸US 个人 | US - zhuhai.uk 15
-  type: http
-  server: 50.184.176.222
-  port: 8090
-  tls: true
-  sni: 50.184.176.222
-  skip-cert-verify: true
-  udp: true
-- name: 040 | 387ms | 纯净50 | 🇵🇱PL 个人 | 185.96.121.243:9443
-  type: http
-  server: 185.96.121.243
-  port: 9443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 041 | 498ms | 纯净48 | 🇵🇾PY 个人 | 181.126.49.38:443
-  type: http
-  server: 181.126.49.38
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 042 | 717ms | 纯净44 | 🇺🇸US 个人 | US - zhuhai.uk 13
-  type: http
-  server: 107.91.88.70
-  port: 8443
   tls: true
   skip-cert-verify: true
   udp: true
-- name: 043 | 567ms | 纯净50 | 🇺🇸US 个人 | 107.91.88.6:8443
-  type: http
-  server: 107.91.88.6
-  port: 8443
+- name: '006 | 656ms | 个人 P8 | 002 | 194ms | 纯净3 | 🇻🇳VN 个人 | 005 / 679ms / 个人 P3 / '
+  type: socks5
+  server: 221.133.22.195
+  port: 62000
+  username: KUs4xRXd
+  password: 480w0Yy4
   udp: true
-  tls: true
-  skip-cert-verify: true
-- name: '044 | 195ms | 纯净31 | 🇻🇳VN 机房 | 041 / 627ms / 机房 P32 / VN - '
+- name: '007 | 736ms | 个人 P8 | 044 | 195ms | 纯净31 | 🇻🇳VN 机房 | 041 / 627ms / 机房 P32 '
   type: socks5
   server: 103.184.113.84
   port: 62000
   username: qT46DZLv
   password: jHsK2gqs
   udp: true
-- name: 045 | 203ms | 纯净31 | 🇯🇵JP 机房 | JP - zhuhai.uk 02
-  type: socks5
-  server: 103.248.150.166
-  port: 42000
-  username: x0dM1dTw
-  password: ZWCdC3C1
-  udp: true
-- name: 046 | 95ms | 纯净35 | 🇹🇼TW 机房 | 🇹🇼TW_3/211KB/s/M003-260806 [
-  type: hysteria2
-  server: 103.115.109.49
-  port: 443
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  udp: true
-  skip-cert-verify: true
-  sni: https%253A
-- name: 047 | 236ms | 纯净33 | 🇺🇸US 机房 | 104.36.250.217:443
-  type: http
-  server: 104.36.250.217
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 048 | 265ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.117:443
-  type: http
-  server: 142.0.139.117
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 049 | 268ms | 纯净35 | 🇺🇸US 机房 | 142.0.133.177:443
-  type: http
-  server: 142.0.133.177
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 050 | 270ms | 纯净35 | 🇺🇸US 机房 | 142.0.133.176:443
-  type: http
-  server: 142.0.133.176
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 051 | 275ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.120:443
-  type: http
-  server: 142.0.139.120
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 052 | 275ms | 纯净35 | 🇺🇸US 机房 | 142.0.133.178:443
-  type: http
-  server: 142.0.133.178
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 053 | 278ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.123:443
-  type: http
-  server: 142.0.139.123
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 054 | 280ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.124:443
-  type: http
-  server: 142.0.139.124
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 055 | 284ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.121:443
-  type: http
-  server: 142.0.139.121
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 056 | 286ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.113:443
-  type: http
-  server: 142.0.139.113
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 057 | 322ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.114:443
-  type: http
-  server: 142.0.139.114
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 058 | 212ms | 纯净41 | 🇺🇸US 机房 | 104.222.242.132:20025
-  type: socks5
-  server: 104.222.242.132
-  port: 20025
-  udp: true
-- name: 059 | 338ms | 纯净41 | 🇳🇱NL 机房 | 044 / 1280ms / 机房 P41 / seed
-  port: 443
-  server: 103.97.88.154
-  skip-cert-verify: true
-  sni: 4a8c2906c96058315dffbc2b0e7ff19b-98005bea43f9ac33.apache-iv.com
-  tls: true
-  type: http
-  udp: true
-- name: 060 | 145ms | 纯净49 | 🇺🇸US 机房 | 056 / 1559ms / 机房 P49 / 🇺🇸US
-  password: vrplcn1125fs
-  port: 44445
-  server: brd.superproxy.io
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: brd-customer-hl_0ddf8d2f-zone-isp_proxy1-ip-178.171.8.192
-  udp: true
-- name: 061 | 390ms | 纯净44 | 🇵🇹PT 机房 | 94.126.171.252:443
-  type: http
-  server: 94.126.171.252
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- type: ss
-  name: 062 | 686ms | 纯净36 | 🇬🇧GB 机房 | [free18#255] 🇦🇪_阿拉伯联合酋长国 (3)
-  server: 89.125.151.127
-  port: 443
-  password: 2RXtncRmxOCPnNJvr9E2Ko
-  cipher: chacha20-ietf-poly1305
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- name: 063 | 344ms | 纯净47 | 🇳🇱NL 机房 | 094 / 1169ms / 机房 P47 / seed
-  password: 'null'
-  port: 443
-  server: 185.140.209.235
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-  udp: true
-- name: 064 | 350ms | 纯净47 | 🇳🇱NL 机房 | 047 / 1157ms / 机房 P47 / seed
-  port: 443
-  server: 185.246.153.28
-  skip-cert-verify: true
-  sni: 4a8c2906c96058315dffbc2b0e7ff19b-0c66a58858a795df.apache-iv.com
-  tls: true
-  type: http
-  udp: true
-- name: 065 | 377ms | 纯净46 | 🇮🇹IT 机房 | 45.155.68.139:443
-  type: http
-  server: 45.155.68.139
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 066 | 362ms | 纯净47 | 🇩🇪DE 机房 | 048 / 1508ms / 机房 P47 / seed
-  port: 9002
-  server: 158.173.154.1
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 067 | 323ms | 纯净49 | 🇳🇱NL 机房 | 45.154.87.148:1443
-  type: http
-  server: 45.154.87.148
-  port: 1443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 068 | 359ms | 纯净48 | 🇩🇪DE 机房 | 053 / 1420ms / 机房 P48 / seed
-  password: 'null'
-  port: 9002
-  server: 158.173.154.5
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-  udp: true
-- name: 069 | 325ms | 纯净49 | 🇳🇱NL 机房 | 45.91.209.243:1443
-  type: http
-  server: 45.91.209.243
-  port: 1443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 070 | 331ms | 纯净49 | 🇳🇱NL 机房 | 095 / 1089ms / 机房 P49 / seed
-  port: 443
-  server: 185.246.153.42
-  skip-cert-verify: true
-  sni: 482c8436a1f7c908b48a1757abb5dd79-3791fb4df2db250b.apache-iv.com
-  tls: true
-  type: http
-  udp: true
-- name: 071 | 325ms | 纯净50 | 🇳🇱NL 机房 | 45.152.211.206:443
-  type: http
-  server: 45.152.211.206
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 072 | 381ms | 纯净48 | 🇳🇱NL 机房 | 052 / 1350ms / 机房 P48 / seed
-  password: 'null'
-  port: 9002
-  server: 84.17.47.147
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-  udp: true
-- name: 073 | 396ms | 纯净49 | 🇳🇱NL 机房 | 055 / 1375ms / 机房 P49 / seed
-  port: 9002
-  server: 84.17.47.150
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 074 | 371ms | 纯净50 | 🇫🇷FR 机房 | 057 / 1113ms / 机房 P50 / seed
-  port: 443
-  server: 103.82.101.44
-  skip-cert-verify: true
-  sni: f3a61d8406d537345747f99f8a281007-3f754ed5da1bba09.apache-iv.com
-  tls: true
-  type: http
-  udp: true
-- name: 075 | 372ms | 纯净50 | 🇳🇱NL 机房 | 060 / 1396ms / 机房 P50 / NL_s
-  password: None
-  port: 9002
-  server: 84.17.47.148
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 076 | 373ms | 纯净50 | 🇫🇷FR 机房 | 059 / 1217ms / 机房 P50 / seed
-  port: 443
-  server: 103.82.101.43
-  skip-cert-verify: true
-  sni: 76d1d3ecadca44efa2339867d7dfc9a1-8e928736d0f8dbdc.apache-iv.com
-  tls: true
-  type: http
-  udp: true
-- name: 077 | 109ms | 纯净0 | 🇭🇰HK 个人 | HK - zhuhai.uk 02
-  type: http
-  server: 202.85.53.25
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-- name: 078 | 136ms | 纯净0 | 🇯🇵JP 个人 | 14.137.237.91:443
-  type: http
-  server: 14.137.237.91
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 079 | 228ms | 纯净0 | 🇮🇳IN 个人 | 103.1.100.17:443
+- name: 008 | 873ms | 个人 P8 | 079 | 228ms | 纯净0 | 🇮🇳IN 个人 | 103.1.100.17:443
   type: http
   server: 103.1.100.17
   port: 443
-  udp: true
   tls: true
   skip-cert-verify: true
-- name: 080 | 309ms | 纯净0 | 🇳🇱NL 个人 | 149.210.158.107:5001
-  type: http
-  server: 149.210.158.107
-  port: 5001
   udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 081 | 334ms | 纯净0 | 🇸🇰SK 个人 | 193.87.1.71:443
+- name: 009 | 1143ms | 个人 P8 | 024 | 247ms | 纯净38 | 🇮🇳IN 个人 | 161.248.65.133:443
   type: http
-  server: 193.87.1.71
+  server: 161.248.65.133
   port: 443
-  udp: true
   tls: true
   skip-cert-verify: true
-- name: 082 | 336ms | 纯净0 | 🇨🇿CZ 个人 | 176.102.64.4:443
+  udp: true
+- name: 010 | 1151ms | 个人 P8 | 048 | 265ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.117:443
   type: http
-  server: 176.102.64.4
+  server: 142.0.139.117
   port: 443
-  udp: true
   tls: true
   skip-cert-verify: true
-- name: 083 | 341ms | 纯净0 | 🇸🇰SK 个人 | 193.87.1.47:443
+  udp: true
+- name: 011 | 1161ms | 个人 P8 | 054 | 280ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.124:443
   type: http
-  server: 193.87.1.47
+  server: 142.0.139.124
   port: 443
-  udp: true
   tls: true
   skip-cert-verify: true
-- name: 084 | 356ms | 纯净0 | 🇺🇸US 个人 | 103.7.139.158:8088
-  type: http
-  server: 103.7.139.158
-  port: 8088
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 085 | 362ms | 纯净0 | 🇫🇷FR 个人 | 🇫🇷 法国 / FRA 2
-  server: 9.247.23.153
-  port: 443
-  type: vless
-  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  servername: crops-video.download
-  client-fingerprint: firefox
-  network: tcp
-  udp: true
-  skip-cert-verify: true
-- name: 086 | 369ms | 纯净0 | 🇺🇸US 个人 | 73.97.247.195:443
-  type: http
-  server: 73.97.247.195
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 087 | 372ms | 纯净0 | 🇫🇷FR 个人 | vless-2113194093
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-    short-id: ''
-  server: 37.235.217.8
-  servername: crops-video.download
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
-  skip-cert-verify: true
-- type: vless
-  name: 088 | 376ms | 纯净0 | 🇫🇷FR 个人 | [free18#163] 🇩🇪_德国 (50)
-  server: 9.247.23.243
-  port: 443
-  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: crops-video.download
-  sni: crops-video.download
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-- name: 089 | 380ms | 纯净0 | 🇫🇷FR 个人 | 82.64.255.151:443
-  type: http
-  server: 82.64.255.151
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 090 | 386ms | 纯净0 | 🇫🇷FR 个人 | 82.66.235.221:443
-  type: http
-  server: 82.66.235.221
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 091 | 386ms | 纯净0 | 🇫🇷FR 个人 | FR - zhuhai.uk 02
-  type: http
-  server: 82.66.235.221
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-  udp: true
-- name: 092 | 394ms | 纯净0 | 🇮🇹IT 个人 | 195.231.110.164:443
-  type: http
-  server: 195.231.110.164
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 093 | 398ms | 纯净0 | 🇯🇵JP 个人 | 133.18.200.207:343
-  type: http
-  server: 133.18.200.207
-  port: 343
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 094 | 299ms | 纯净3 | 🇵🇭PH 个人 | 192.82.55.118:1080
-  type: socks5
-  server: 192.82.55.118
-  port: 1080
-  udp: true
-- name: 095 | 417ms | 纯净0 | 🇮🇹IT 个人 | 195.231.110.164:8448
-  type: http
-  server: 195.231.110.164
-  port: 8448
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 096 | 500ms | 纯净0 | 🇷🇺RU 个人 | 🇷🇺RU_1/205KB/s/R002-260618 [
-  port: 1446
-  server: 46.29.166.134
-  skip-cert-verify: true
-  tls: true
-  type: http
   udp: true
 - type: anytls
-  name: 097 | 116ms | 纯净11 | 🇭🇰HK 个人 | 🇭🇰_HK_香港_IPV4
+  name: 012 | 1167ms | 个人 P8 | 097 | 116ms | 纯净11 | 🇭🇰HK 个人 | 🇭🇰_HK_香港_IPV4
   server: 5641sdds.df6h451rh.xin
   port: 443
   password: 0324fbc29561
@@ -764,289 +117,1038 @@ proxies:
   skip-cert-verify: true
   client-fingerprint: chrome
   udp: true
-- name: 098 | 636ms | 纯净0 | 🇬🇧GB 个人 | 🇬🇧 英国 / GBR
-  server: 194.147.173.117
+- name: 013 | 1184ms | 个人 P8 | 056 | 286ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.113:443
+  type: http
+  server: 142.0.139.113
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 014 | 1195ms | 个人 P8 | 051 | 275ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.120:443
+  type: http
+  server: 142.0.139.120
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 015 | 1223ms | 个人 P8 | 052 | 275ms | 纯净35 | 🇺🇸US 机房 | 142.0.133.178:443
+  type: http
+  server: 142.0.133.178
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 016 | 1231ms | 个人 P8 | 057 | 322ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.114:443
+  type: http
+  server: 142.0.139.114
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 017 | 1316ms | 个人 P8 | 020 | 1107ms | 纯净25 | 🇮🇹IT 机房 | 138.66.65.52:443
+  type: http
+  server: 138.66.65.52
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 018 | 1317ms | 个人 P8 | 053 | 278ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.123:443
+  type: http
+  server: 142.0.139.123
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 019 | 1321ms | 个人 P8 | 060 | 145ms | 纯净49 | 🇺🇸US 机房 | 056 / 1559ms / 机房 P49
+  password: vrplcn1125fs
+  port: 44445
+  server: brd.superproxy.io
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: brd-customer-hl_0ddf8d2f-zone-isp_proxy1-ip-178.171.8.192
+  udp: true
+- name: 020 | 1344ms | 个人 P8 | 050 | 270ms | 纯净35 | 🇺🇸US 机房 | 142.0.133.176:443
+  type: http
+  server: 142.0.133.176
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 021 | 1349ms | 个人 P8 | 055 | 284ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.121:443
+  type: http
+  server: 142.0.139.121
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 022 | 1367ms | 个人 P8 | 049 | 268ms | 纯净35 | 🇺🇸US 机房 | 142.0.133.177:443
+  type: http
+  server: 142.0.133.177
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 023 | 1378ms | 个人 P8 | 031 | 442ms | 纯净39 | 🇮🇹IT 个人 | 83.103.36.213:443
+  type: http
+  server: 83.103.36.213
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 024 | 1462ms | 个人 P8 | 欧盟+V2CROSS.COM
+  type: vless
+  server: bdc5a0t.lt3.h1clayd.click
+  port: 443
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  udp: true
+  tls: true
+  servername: bdc5a0t.lt3.h1clayd.click
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+    short-id: 0b7a02ad3ef5b4e3
+- name: 025 | 1506ms | 个人 P8 | 🇺🇸US_15|1.5MB/s
+  password: vq3kipkntxv7
+  port: 44445
+  server: brd.superproxy.io
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: brd-customer-hl_bd7430e5-zone-isp_proxy1-ip-158.46.212.215
+  udp: true
+- name: 026 | 1532ms | 个人 P8 | 004 | 415ms | 纯净5 | 🇮🇹IT 个人 | 93.63.43.131:443
+  type: http
+  server: 93.63.43.131
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 027 | 1642ms | 个人 P8 | 022 | 379ms | 纯净30 | 🇮🇱IL 个人 | 006 / 1630ms / 个人 P31
+  password: 'null'
+  port: 443
+  server: 62.90.77.30
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: 028 | 1661ms | 个人 P8 | 047 | 236ms | 纯净33 | 🇺🇸US 机房 | 104.36.250.217:443
+  type: http
+  server: 104.36.250.217
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- type: vless
+  name: 029 | 1672ms | 个人 P8 | 塞浦路斯(mibei77.com 米贝节点分享) (3)
+  server: 45.15.179.54
+  port: 443
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  udp: true
+  tls: true
+  servername: bdc5a0t.lt4.h1clayd.click
+  sni: bdc5a0t.lt4.h1clayd.click
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+    short-id: 0b7a02ad3ef5b4e3
+- name: 030 | 1710ms | 个人 P8 | 018 | 420ms | 纯净25 | 🇮🇹IT 机房 | 138.66.66.136:443
+  type: http
+  server: 138.66.66.136
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 031 | 1730ms | 个人 P8 | 006 | 687ms | 纯净18 | 🇮🇱IL 个人 | 62.90.77.30:443
+  type: http
+  server: 62.90.77.30
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 032 | 1731ms | 个人 P8 | 061 | 390ms | 纯净44 | 🇵🇹PT 机房 | 94.126.171.252:443
+  type: http
+  server: 94.126.171.252
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 033 | 1782ms | 个人 P8 | 019 | 427ms | 纯净25 | 🇮🇹IT 机房 | 138.66.66.229:443
+  type: http
+  server: 138.66.66.229
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 034 | 1794ms | 个人 P8 | 028 | 387ms | 纯净38 | 🇮🇳IN 个人 | 161.248.64.25:443
+  type: http
+  server: 161.248.64.25
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 035 | 1804ms | 个人 P8 | 007 | 287ms | 纯净10 | 🇺🇸US 机房 | 138.108.28.48:443
+  type: http
+  server: 138.108.28.48
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 036 | 1915ms | 个人 P8 | 027 | 374ms | 纯净37 | 🇨🇿CZ 个人 | 193.35.104.196:443
+  type: http
+  server: 193.35.104.196
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 037 | 1943ms | 个人 P8 | 013 | 292ms | 纯净19 | 🇺🇸US 机房 | 128.84.46.176:443
+  type: http
+  server: 128.84.46.176
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 038 | 1985ms | 个人 P8 | 030 | 372ms | 纯净41 | 🇨🇼CW 个人 | 190.112.224.179:443
+  type: http
+  server: 190.112.224.179
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 039 | 2004ms | 个人 P8 | 021 | 343ms | 纯净28 | 🇺🇸US 个人 | 007 / 3025ms / 个人 P55
+  port: 8090
+  server: 98.101.229.212
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 040 | 2106ms | 个人 P8 | 033 | 397ms | 纯净43 | 🇨🇱CL 个人 | 152.230.28.131:8081
+  type: http
+  server: 152.230.28.131
+  port: 8081
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 041 | 2129ms | 个人 P8 | 035 | 288ms | 纯净47 | 🇺🇸US 个人 | 70.91.247.164:8443
+  type: http
+  server: 70.91.247.164
+  port: 8443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 042 | 2149ms | 个人 P8 | 015 | 367ms | 纯净20 | 🇫🇷FR 机房 | 147.210.214.60:443
+  type: http
+  server: 147.210.214.60
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 043 | 2679ms | 个人 P8 | 034 | 347ms | 纯净44 | 🇸🇰SK 个人 | 195.80.165.154:443
+  type: http
+  server: 195.80.165.154
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 044 | 2811ms | 个人 P8 | 038 | 421ms | 纯净46 | 🇫🇷FR 个人 | 83.172.143.53:4443
+  type: http
+  server: 83.172.143.53
+  port: 4443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 045 | 3142ms | 个人 P8 | 008 | 481ms | 纯净6 | 🇿🇦ZA 机房 | 196.21.187.115:443
+  type: http
+  server: 196.21.187.115
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 046 | 3619ms | 个人 P8 | 039 | 330ms | 纯净49 | 🇺🇸US 个人 | US - zhuhai.uk 15
+  type: http
+  server: 50.184.176.222
+  port: 8090
+  tls: true
+  sni: 50.184.176.222
+  skip-cert-verify: true
+  udp: true
+- name: 047 | 2126ms | 个人 P16 | 037 | 359ms | 纯净48 | 🇺🇸US 个人 | 166.143.240.79:9443
+  type: http
+  server: 166.143.240.79
+  port: 9443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 048 | 2408ms | 个人 P16 | 005 | 673ms | 纯净4 | 🇺🇸US 个人 | 166.141.149.232:9443
+  type: http
+  server: 166.141.149.232
+  port: 9443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 049 | 963ms | 机房 P42 | 🇳🇱 荷兰 | NLD 5
+  server: 13.141.51.162
   port: 443
   type: vless
-  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
   tls: true
-  servername: uk1.connectsuite.org
+  reality-opts:
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+    short-id: e1fe01eaac657173
+  servername: 55661dt.nl9.hopnode.icu
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: 050 | 1213ms | 机房 P42 | 🇳🇱 荷兰 | NLD 6
+  server: 201.34.142.108
+  port: 443
+  type: vless
+  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+  tls: true
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /assets/nlrelay01/
+    mode: auto
+  udp: true
+- name: 051 | 1396ms | 机房 P42 | 🇳🇱 荷兰 | NLD 2
+  server: 164.5.225.125
+  port: 443
+  type: vless
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  tls: true
+  reality-opts:
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+    short-id: e1fe01eaac657173
+  servername: 55661dt.nl9.hopnode.icu
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: 052 | 1402ms | 机房 P42 | 🇪🇪 爱沙尼亚 | EST
+  server: 13.141.36.164
+  port: 443
+  type: vless
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  tls: true
+  reality-opts:
+    public-key: WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY
+    short-id: 8bb8b79f1b956c75
+  servername: ea3933t.fi1.h1clayd.click
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: edge
+  name: '053 | 1406ms | 机房 P42 | 🇳🇱[www.v2nodes.com] vless-NL-1... #2'
+  network: ws
+  port: 443
+  server: 5.23.53.44
+  servername: baza221.wba-pn.ru
+  tls: true
+  type: vless
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+  ws-opts:
+    path: /
+  udp: true
+- name: 054 | 1441ms | 机房 P42 | 巴西 004
+  type: vless
+  network: xhttp
+  server: ru-nltw1.wemakecode.ru
+  port: 443
+  uuid: 8b068a65-22c3-47bc-9adf-177cb7b96b8d
+  servername: ru-nltw1.wemakecode.ru
+  tls: true
+  udp: true
+  client-fingerprint: firefox
+  xhttp-opts:
+    host: ru-nltw1.wemakecode.ru
+    mode: auto
+    path: /api/v2/nl-xhttp/
+- name: 055 | 1481ms | 机房 P42 | 026 | 353ms | 纯净36 | 🇬🇧GB 个人 | 152.71.251.13:443
+  type: http
+  server: 152.71.251.13
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 056 | 1546ms | 机房 P42 | 🇳🇱 荷兰 | NLD 3
+  server: 8d3887t.nl25.h1clayd.shop
+  port: 443
+  type: vless
+  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+  tls: true
+  reality-opts:
+    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
+    short-id: 3c32e1d148f1b29c
+  servername: 8d3887t.nl25.h1clayd.shop
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: 057 | 1666ms | 机房 P42 | 012 | 187ms | 纯净22 | 🇹🇭TH 机房 | 028 / 1609ms / 机房 P22
+  type: socks5
+  server: 102.129.139.224
+  port: 42000
+  username: 6ymFhLgB
+  password: wJEDdr08
+  udp: true
+- name: 058 | 3438ms | 机房 P42 | 英国 049
+  type: vless
+  network: ws
+  server: 109.224.231.4
+  port: 443
+  uuid: 3e0d1767-7d1b-49ca-80b1-134926d6aaac
+  servername: wallweb-c24d-3e0d-2uwfg2.cranl.net
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: wallweb-c24d-3e0d-2uwfg2.cranl.net
+    path: /vless
+- name: 059 | 3801ms | 机房 P42 | 英国 057
+  type: vless
+  network: ws
+  server: wallweb-dd2e-69e6-ilg7rc.cranl.net
+  port: 443
+  uuid: 69e67b28-2e41-4ded-b66e-5a1bba9d4cfd
+  servername: wallweb-dd2e-69e6-ilg7rc.cranl.net
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: wallweb-dd2e-69e6-ilg7rc.cranl.net
+    path: /vless
+- name: 060 | 4790ms | 机房 P42 | 🇩🇪 德国 | DEU 7
+  server: 109.224.231.4
+  port: 443
+  type: vless
+  uuid: 69e67b28-2e41-4ded-b66e-5a1bba9d4cfd
+  tls: true
+  servername: wallweb-dd2e-69e6-ilg7rc.cranl.net
   client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /cdn-cgi/ws
+    path: /vless
     headers:
-      Host: uk1.connectsuite.org
+      Host: wallweb-dd2e-69e6-ilg7rc.cranl.net
   udp: true
-  skip-cert-verify: true
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  encryption: none
-  name: 099 | 478ms | 纯净0 | 🇷🇺RU 机房 | 🇷🇺RU_1/2.5MB/s
-  network: xhttp
+- name: 061 | 584ms | 机房 P78 | 🇯🇵JP_2|3.1MB/s
   port: 443
-  server: 48.102.213.255
-  servername: ru1.meowcat.me
+  server: fan.571589.xyz
   tls: true
-  type: vless
+  type: http
   udp: true
-  uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
-  xhttp-opts:
-    host: ru1.meowcat.me
-    mode: auto
-    path: /3d1dff6cb6b2
-  xudp: true
+- name: 062 | 591ms | 机房 P78 | 077 | 109ms | 纯净0 | 🇭🇰HK 个人 | HK - zhuhai.uk 02
+  type: http
+  server: 202.85.53.25
+  port: 443
+  tls: true
   skip-cert-verify: true
-- name: 100 | 202ms | 纯净51 | 🇺🇸US 机房 | 061 / 1113ms / 机房 P51 / 🇺🇸US
+  udp: true
+- name: 063 | 595ms | 机房 P78 | 078 | 136ms | 纯净0 | 🇯🇵JP 个人 | 14.137.237.91:443
+  type: http
+  server: 14.137.237.91
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 064 | 610ms | 机房 P78 | HK - zhuhai.uk
+  type: http
+  server: 119.28.24.235
+  port: 3128
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- down: ''
+  fingerprint: ''
+  name: 065 | 622ms | 机房 P78 | 🇺🇸US_12|3.5MB/s
+  obfs: ''
+  obfs-password: ''
+  password: ed27e986-9002-4e0a-aa2a-4e278afa4ebc
+  port: 443
+  server: 84.32.54.215
+  skip-cert-verify: false
+  sni: hy-us-102-154.w-mebel.pro
+  type: hysteria2
+  up: ''
+  udp: true
+- name: 066 | 656ms | 机房 P78 | 🇹🇭TH_1|2.0MB/s
+  password: VAwyJQX0iKMJiyCw5UVK9wGH
+  port: 42000
+  server: 103.14.164.202
+  skip-cert-verify: true
+  type: socks5
+  username: route164JIa2CBPxfy
+  udp: true
+- name: 067 | 1028ms | 机房 P78 | 🇺🇸US_12|284KB/s|R002-260618 [b8a3c5c15c6f]
+  port: 443
+  server: 137.175.22.41
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 068 | 1038ms | 机房 P78 | 080 | 309ms | 纯净0 | 🇳🇱NL 个人 | 149.210.158.107:5001
+  type: http
+  server: 149.210.158.107
+  port: 5001
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 069 | 1072ms | 机房 P78 | US_speednode_0027
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 070 | 1115ms | 机房 P78 | 076 | 373ms | 纯净50 | 🇫🇷FR 机房 | 059 / 1217ms / 机房 P50
+  port: 443
+  server: 103.82.101.43
+  skip-cert-verify: true
+  sni: 76d1d3ecadca44efa2339867d7dfc9a1-8e928736d0f8dbdc.apache-iv.com
+  tls: true
+  type: http
+  udp: true
+- name: 071 | 1116ms | 机房 P78 | 🇩🇪DE_11|2.4MB/s
+  port: 443
+  server: 63.180.250.201
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 072 | 1143ms | 机房 P78 | US - zhuhai.uk 09
+  type: http
+  server: 138.199.35.202
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 073 | 1156ms | 机房 P78 | 074 | 371ms | 纯净50 | 🇫🇷FR 机房 | 057 / 1113ms / 机房 P50
+  port: 443
+  server: 103.82.101.44
+  skip-cert-verify: true
+  sni: f3a61d8406d537345747f99f8a281007-3f754ed5da1bba09.apache-iv.com
+  tls: true
+  type: http
+  udp: true
+- name: 074 | 1157ms | 机房 P78 | 064 | 350ms | 纯净47 | 🇳🇱NL 机房 | 047 / 1157ms / 机房 P47
+  port: 443
+  server: 185.246.153.28
+  skip-cert-verify: true
+  sni: 4a8c2906c96058315dffbc2b0e7ff19b-0c66a58858a795df.apache-iv.com
+  tls: true
+  type: http
+  udp: true
+- name: 075 | 1164ms | 机房 P78 | 063 | 344ms | 纯净47 | 🇳🇱NL 机房 | 094 / 1169ms / 机房 P47
+  password: 'null'
+  port: 443
+  server: 185.140.209.235
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: 076 | 1166ms | 机房 P78 | 059 | 338ms | 纯净41 | 🇳🇱NL 机房 | 044 / 1280ms / 机房 P41
+  port: 443
+  server: 103.97.88.154
+  skip-cert-verify: true
+  sni: 4a8c2906c96058315dffbc2b0e7ff19b-98005bea43f9ac33.apache-iv.com
+  tls: true
+  type: http
+  udp: true
+- name: 077 | 1170ms | 机房 P78 | 🇩🇪DE_3|3.6MB/s
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 078 | 1179ms | 机房 P78 | 🇺🇸US_7|3.2MB/s
+  port: 9002
+  server: 138.199.35.212
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 079 | 1218ms | 机房 P78 | 070 | 331ms | 纯净49 | 🇳🇱NL 机房 | 095 / 1089ms / 机房 P49
+  port: 443
+  server: 185.246.153.42
+  skip-cert-verify: true
+  sni: 482c8436a1f7c908b48a1757abb5dd79-3791fb4df2db250b.apache-iv.com
+  tls: true
+  type: http
+  udp: true
+- name: 080 | 1266ms | 机房 P78 | 100 | 202ms | 纯净51 | 🇺🇸US 机房 | 061 / 1113ms / 机房 P51
   port: 9002
   server: 138.199.35.208
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
+- name: 081 | 1274ms | 机房 P78 | 🇷🇺 俄罗斯 | RUS
+  server: ru1.meowcat.me
+  port: 443
+  type: vless
+  uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
+  tls: true
+  servername: ru1.meowcat.me
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /3d1dff6cb6b2
+    host: ru1.meowcat.me
+  udp: true
+- name: 082 | 1281ms | 机房 P78 | 🇺🇸US_6|307KB/s [518e0351a46f]
+  password: ''
+  port: 9002
+  server: 138.199.35.203
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+  udp: true
+- name: 083 | 1286ms | 机房 P78 | 095 | 417ms | 纯净0 | 🇮🇹IT 个人 | 195.231.110.164:8448
+  type: http
+  server: 195.231.110.164
+  port: 8448
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 084 | 1296ms | 机房 P78 | FR_speednode_0007
+  port: 6103
+  server: 87.98.174.157
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 085 | 1297ms | 机房 P78 | 🇷🇴RO_3|123KB/s|P002-260618 [9abd31395353]
+  port: 9002
+  server: 193.176.84.26
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 086 | 1338ms | 机房 P78 | NL_speednode_0015
+  password: 'null'
+  port: 9002
+  server: 84.17.47.148
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 087 | 1344ms | 机房 P78 | 🇷🇴RO_2|1.8MB/s
+  password: 'null'
+  port: 9002
+  server: 193.176.84.35
+  skip-cert-verify: true
+  sni: 193.176.84.35
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: 088 | 1352ms | 机房 P78 | NL_speednode_0016
+  password: 'null'
+  port: 9002
+  server: 84.17.47.125
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 089 | 1353ms | 机房 P78 | 089 | 380ms | 纯净0 | 🇫🇷FR 个人 | 82.64.255.151:443
+  type: http
+  server: 82.64.255.151
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 090 | 1366ms | 机房 P78 | 090 | 386ms | 纯净0 | 🇫🇷FR 个人 | 82.66.235.221:443
+  type: http
+  server: 82.66.235.221
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 091 | 1375ms | 机房 P78 | NL_speednode_0019
+  password: None
+  port: 9002
+  server: 84.17.47.149
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 092 | 1379ms | 机房 P78 | NL_speednode_0020
+  password: None
+  port: 9002
+  server: 84.17.47.123
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 093 | 1381ms | 机房 P78 | DK_speednode_0006
+  port: 9002
+  server: 158.173.154.5
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  name: '094 | 1382ms | 机房 P78 | 🇳🇱 荷兰 | NLD #3'
+  network: xhttp
+  port: 443
+  server: 196.240.4.22
+  servername: 4c922a45.ferrin.uk
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4c922a45-0f84-449e-8bc9-99d9e2b7cf06
+  xhttp-opts:
+    mode: auto
+    path: /
+- name: 095 | 1386ms | 机房 P78 | 072 | 381ms | 纯净48 | 🇳🇱NL 机房 | 052 / 1350ms / 机房 P48
+  password: 'null'
+  port: 9002
+  server: 84.17.47.147
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: 096 | 1396ms | 机房 P78 | 068 | 359ms | 纯净48 | 🇩🇪DE 机房 | 053 / 1420ms / 机房 P48
+  password: 'null'
+  port: 9002
+  server: 158.173.154.5
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: 097 | 1404ms | 机房 P78 | 🇳🇱NL_4|2.4MB/s|P002-260618 [5d22a4a266cd]
+  password: ''
+  port: 9002
+  server: 84.17.47.146
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  username: ''
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 47.254.149.216
+  type: ss
+  name: 098 | 996ms | 机房 P78 | 🇩🇪[www.v2nodes.com] ss-DE-1624...
+- password: None
+  port: 9002
+  server: 193.176.84.24
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  name: 099 | 1409ms | 机房 P78 | RO_speednode_0024
+- down: ''
+  fingerprint: ''
+  obfs: ''
+  obfs-password: ''
+  password: a4b069f8-c87a-424a-a196-46743963f06c
+  port: 443
+  server: big2.cf-data-sync.ru
+  skip-cert-verify: true
+  sni: big2.cf-data-sync.ru
+  type: hysteria2
+  up: ''
+  name: 100 | 1414ms | 机房 P78 | 🇳🇱NL_13|3.6MB/s
 proxy-groups:
 - name: 低风险IP
   type: url-test
   proxies:
-  - 002 | 194ms | 纯净3 | 🇻🇳VN 个人 | 005 / 679ms / 个人 P3 / seed6
-  - 003 | 122ms | 纯净8 | 🇭🇰HK 个人 | 🇭🇰_HK_香港_IPV4 (2)
-  - 004 | 415ms | 纯净5 | 🇮🇹IT 个人 | 93.63.43.131:443
-  - 005 | 673ms | 纯净4 | 🇺🇸US 个人 | 166.141.149.232:9443
-  - 006 | 687ms | 纯净18 | 🇮🇱IL 个人 | 62.90.77.30:443
-  - 007 | 287ms | 纯净10 | 🇺🇸US 机房 | 138.108.28.48:443
-  - 008 | 481ms | 纯净6 | 🇿🇦ZA 机房 | 196.21.187.115:443
-  - 009 | 135ms | 纯净16 | 🇯🇵JP 机房 | 027 / 2258ms / 机房 P16 / seed
-  - 010 | 152ms | 纯净19 | 🇯🇵JP 机房 | [AutoMerge#049] 🇯🇵JP_3/2.9MB
-  - 011 | 530ms | 纯净12 | 🇫🇷FR 机房 | 026 / 1994ms / 机房 P12 / seed
-  - 012 | 187ms | 纯净22 | 🇹🇭TH 机房 | 028 / 1609ms / 机房 P22 / seed
-  - 013 | 292ms | 纯净19 | 🇺🇸US 机房 | 128.84.46.176:443
-  - 014 | 284ms | 纯净22 | 🇺🇸US 机房 | 🇺🇸_US_美国_IPV4 (2)
-  - 015 | 367ms | 纯净20 | 🇫🇷FR 机房 | 147.210.214.60:443
-  - 016 | 319ms | 纯净22 | 🇺🇸US 机房 | 🇺🇸_US_美国_IPV4 (3)
-  - 017 | 275ms | 纯净24 | 🇺🇸US 机房 | 23.161.192.49:9443
-  - 018 | 420ms | 纯净25 | 🇮🇹IT 机房 | 138.66.66.136:443
-  - 019 | 427ms | 纯净25 | 🇮🇹IT 机房 | 138.66.66.229:443
-  - 020 | 1107ms | 纯净25 | 🇮🇹IT 机房 | 138.66.65.52:443
+  - 001 | 244ms | TW 个人 P8 | 🇹🇼_TW_台湾_IPV4
+  - 002 | 342ms | TW 个人 P8 | 🇹🇼 🇨🇳 台湾 | TWN
+  - 003 | 604ms | TW 个人 P8 | 🇹🇼TW_3|2.6MB/s
+  - 004 | 820ms | TW 个人 P8 | 🇹🇼_TW_台湾_IPV4 (2)
+  - 005 | 445ms | 个人 P8 | 025 | 191ms | 纯净40 | 🇲🇾MY 个人 | 58.26.247.226:443
+  - '006 | 656ms | 个人 P8 | 002 | 194ms | 纯净3 | 🇻🇳VN 个人 | 005 / 679ms / 个人 P3 / '
+  - '007 | 736ms | 个人 P8 | 044 | 195ms | 纯净31 | 🇻🇳VN 机房 | 041 / 627ms / 机房 P32 '
+  - 008 | 873ms | 个人 P8 | 079 | 228ms | 纯净0 | 🇮🇳IN 个人 | 103.1.100.17:443
+  - 009 | 1143ms | 个人 P8 | 024 | 247ms | 纯净38 | 🇮🇳IN 个人 | 161.248.65.133:443
+  - 010 | 1151ms | 个人 P8 | 048 | 265ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.117:443
+  - 011 | 1161ms | 个人 P8 | 054 | 280ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.124:443
+  - 012 | 1167ms | 个人 P8 | 097 | 116ms | 纯净11 | 🇭🇰HK 个人 | 🇭🇰_HK_香港_IPV4
+  - 013 | 1184ms | 个人 P8 | 056 | 286ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.113:443
+  - 014 | 1195ms | 个人 P8 | 051 | 275ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.120:443
+  - 015 | 1223ms | 个人 P8 | 052 | 275ms | 纯净35 | 🇺🇸US 机房 | 142.0.133.178:443
+  - 016 | 1231ms | 个人 P8 | 057 | 322ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.114:443
+  - 017 | 1316ms | 个人 P8 | 020 | 1107ms | 纯净25 | 🇮🇹IT 机房 | 138.66.65.52:443
+  - 018 | 1317ms | 个人 P8 | 053 | 278ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.123:443
+  - 019 | 1321ms | 个人 P8 | 060 | 145ms | 纯净49 | 🇺🇸US 机房 | 056 / 1559ms / 机房 P49
+  - 020 | 1344ms | 个人 P8 | 050 | 270ms | 纯净35 | 🇺🇸US 机房 | 142.0.133.176:443
+  - 021 | 1349ms | 个人 P8 | 055 | 284ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.121:443
+  - 022 | 1367ms | 个人 P8 | 049 | 268ms | 纯净35 | 🇺🇸US 机房 | 142.0.133.177:443
+  - 023 | 1378ms | 个人 P8 | 031 | 442ms | 纯净39 | 🇮🇹IT 个人 | 83.103.36.213:443
+  - 024 | 1462ms | 个人 P8 | 欧盟+V2CROSS.COM
+  - 025 | 1506ms | 个人 P8 | 🇺🇸US_15|1.5MB/s
+  - 026 | 1532ms | 个人 P8 | 004 | 415ms | 纯净5 | 🇮🇹IT 个人 | 93.63.43.131:443
+  - 027 | 1642ms | 个人 P8 | 022 | 379ms | 纯净30 | 🇮🇱IL 个人 | 006 / 1630ms / 个人 P31
+  - 028 | 1661ms | 个人 P8 | 047 | 236ms | 纯净33 | 🇺🇸US 机房 | 104.36.250.217:443
+  - 029 | 1672ms | 个人 P8 | 塞浦路斯(mibei77.com 米贝节点分享) (3)
+  - 030 | 1710ms | 个人 P8 | 018 | 420ms | 纯净25 | 🇮🇹IT 机房 | 138.66.66.136:443
+  - 031 | 1730ms | 个人 P8 | 006 | 687ms | 纯净18 | 🇮🇱IL 个人 | 62.90.77.30:443
+  - 032 | 1731ms | 个人 P8 | 061 | 390ms | 纯净44 | 🇵🇹PT 机房 | 94.126.171.252:443
+  - 033 | 1782ms | 个人 P8 | 019 | 427ms | 纯净25 | 🇮🇹IT 机房 | 138.66.66.229:443
+  - 034 | 1794ms | 个人 P8 | 028 | 387ms | 纯净38 | 🇮🇳IN 个人 | 161.248.64.25:443
+  - 035 | 1804ms | 个人 P8 | 007 | 287ms | 纯净10 | 🇺🇸US 机房 | 138.108.28.48:443
+  - 036 | 1915ms | 个人 P8 | 027 | 374ms | 纯净37 | 🇨🇿CZ 个人 | 193.35.104.196:443
+  - 037 | 1943ms | 个人 P8 | 013 | 292ms | 纯净19 | 🇺🇸US 机房 | 128.84.46.176:443
+  - 038 | 1985ms | 个人 P8 | 030 | 372ms | 纯净41 | 🇨🇼CW 个人 | 190.112.224.179:443
+  - 039 | 2004ms | 个人 P8 | 021 | 343ms | 纯净28 | 🇺🇸US 个人 | 007 / 3025ms / 个人 P55
+  - 040 | 2106ms | 个人 P8 | 033 | 397ms | 纯净43 | 🇨🇱CL 个人 | 152.230.28.131:8081
+  - 041 | 2129ms | 个人 P8 | 035 | 288ms | 纯净47 | 🇺🇸US 个人 | 70.91.247.164:8443
+  - 042 | 2149ms | 个人 P8 | 015 | 367ms | 纯净20 | 🇫🇷FR 机房 | 147.210.214.60:443
+  - 043 | 2679ms | 个人 P8 | 034 | 347ms | 纯净44 | 🇸🇰SK 个人 | 195.80.165.154:443
+  - 044 | 2811ms | 个人 P8 | 038 | 421ms | 纯净46 | 🇫🇷FR 个人 | 83.172.143.53:4443
+  - 045 | 3142ms | 个人 P8 | 008 | 481ms | 纯净6 | 🇿🇦ZA 机房 | 196.21.187.115:443
+  - 046 | 3619ms | 个人 P8 | 039 | 330ms | 纯净49 | 🇺🇸US 个人 | US - zhuhai.uk 15
+  - 047 | 2126ms | 个人 P16 | 037 | 359ms | 纯净48 | 🇺🇸US 个人 | 166.143.240.79:9443
+  - 048 | 2408ms | 个人 P16 | 005 | 673ms | 纯净4 | 🇺🇸US 个人 | 166.141.149.232:9443
   url: https://www.gstatic.com/generate_204
   interval: 300
-  tolerance: 50
+  tolerance: 60
   lazy: false
 - name: TW个人节点
   type: select
   proxies:
-  - 001 | 901ms | 纯净38 | 🇹🇼TW TW个人 | TW - zhuhai.uk
+  - 低风险IP
+  - 001 | 244ms | TW 个人 P8 | 🇹🇼_TW_台湾_IPV4
+  - 002 | 342ms | TW 个人 P8 | 🇹🇼 🇨🇳 台湾 | TWN
+  - 003 | 604ms | TW 个人 P8 | 🇹🇼TW_3|2.6MB/s
+  - 004 | 820ms | TW 个人 P8 | 🇹🇼_TW_台湾_IPV4 (2)
 - name: 个人节点
   type: select
   proxies:
   - 低风险IP
-  - 001 | 901ms | 纯净38 | 🇹🇼TW TW个人 | TW - zhuhai.uk
-  - 002 | 194ms | 纯净3 | 🇻🇳VN 个人 | 005 / 679ms / 个人 P3 / seed6
-  - 003 | 122ms | 纯净8 | 🇭🇰HK 个人 | 🇭🇰_HK_香港_IPV4 (2)
-  - 004 | 415ms | 纯净5 | 🇮🇹IT 个人 | 93.63.43.131:443
-  - 005 | 673ms | 纯净4 | 🇺🇸US 个人 | 166.141.149.232:9443
-  - 006 | 687ms | 纯净18 | 🇮🇱IL 个人 | 62.90.77.30:443
-  - 021 | 343ms | 纯净28 | 🇺🇸US 个人 | 007 / 3025ms / 个人 P55 / seed
-  - 022 | 379ms | 纯净30 | 🇮🇱IL 个人 | 006 / 1630ms / 个人 P31 / seed
-  - 023 | 401ms | 纯净32 | 🇸🇰SK 个人 | 195.146.134.204:443
-  - 024 | 247ms | 纯净38 | 🇮🇳IN 个人 | 161.248.65.133:443
-  - 025 | 191ms | 纯净40 | 🇲🇾MY 个人 | 58.26.247.226:443
-  - 026 | 353ms | 纯净36 | 🇬🇧GB 个人 | 152.71.251.13:443
-  - 027 | 374ms | 纯净37 | 🇨🇿CZ 个人 | 193.35.104.196:443
-  - 028 | 387ms | 纯净38 | 🇮🇳IN 个人 | 161.248.64.25:443
-  - 029 | 218ms | 纯净45 | 🇮🇳IN 个人 | 203.193.169.112:443
-  - 030 | 372ms | 纯净41 | 🇨🇼CW 个人 | 190.112.224.179:443
-  - 031 | 442ms | 纯净39 | 🇮🇹IT 个人 | 83.103.36.213:443
-  - 032 | 233ms | 纯净45 | 🇮🇳IN 个人 | 14.99.141.239:443
-  - 033 | 397ms | 纯净43 | 🇨🇱CL 个人 | 152.230.28.131:8081
-  - 034 | 347ms | 纯净44 | 🇸🇰SK 个人 | 195.80.165.154:443
-  - 035 | 288ms | 纯净47 | 🇺🇸US 个人 | 70.91.247.164:8443
-  - 036 | 376ms | 纯净45 | 🇺🇸US 个人 | 107.91.88.249:8443
-  - 037 | 359ms | 纯净48 | 🇺🇸US 个人 | 166.143.240.79:9443
-  - 038 | 421ms | 纯净46 | 🇫🇷FR 个人 | 83.172.143.53:4443
-  - 039 | 330ms | 纯净49 | 🇺🇸US 个人 | US - zhuhai.uk 15
-  - 040 | 387ms | 纯净50 | 🇵🇱PL 个人 | 185.96.121.243:9443
-  - 041 | 498ms | 纯净48 | 🇵🇾PY 个人 | 181.126.49.38:443
-  - 042 | 717ms | 纯净44 | 🇺🇸US 个人 | US - zhuhai.uk 13
-  - 043 | 567ms | 纯净50 | 🇺🇸US 个人 | 107.91.88.6:8443
-  - 077 | 109ms | 纯净0 | 🇭🇰HK 个人 | HK - zhuhai.uk 02
-  - 078 | 136ms | 纯净0 | 🇯🇵JP 个人 | 14.137.237.91:443
-  - 079 | 228ms | 纯净0 | 🇮🇳IN 个人 | 103.1.100.17:443
-  - 080 | 309ms | 纯净0 | 🇳🇱NL 个人 | 149.210.158.107:5001
-  - 081 | 334ms | 纯净0 | 🇸🇰SK 个人 | 193.87.1.71:443
-  - 082 | 336ms | 纯净0 | 🇨🇿CZ 个人 | 176.102.64.4:443
-  - 083 | 341ms | 纯净0 | 🇸🇰SK 个人 | 193.87.1.47:443
-  - 084 | 356ms | 纯净0 | 🇺🇸US 个人 | 103.7.139.158:8088
-  - 085 | 362ms | 纯净0 | 🇫🇷FR 个人 | 🇫🇷 法国 / FRA 2
-  - 086 | 369ms | 纯净0 | 🇺🇸US 个人 | 73.97.247.195:443
-  - 087 | 372ms | 纯净0 | 🇫🇷FR 个人 | vless-2113194093
-  - 088 | 376ms | 纯净0 | 🇫🇷FR 个人 | [free18#163] 🇩🇪_德国 (50)
-  - 089 | 380ms | 纯净0 | 🇫🇷FR 个人 | 82.64.255.151:443
-  - 090 | 386ms | 纯净0 | 🇫🇷FR 个人 | 82.66.235.221:443
-  - 091 | 386ms | 纯净0 | 🇫🇷FR 个人 | FR - zhuhai.uk 02
-  - 092 | 394ms | 纯净0 | 🇮🇹IT 个人 | 195.231.110.164:443
-  - 093 | 398ms | 纯净0 | 🇯🇵JP 个人 | 133.18.200.207:343
-  - 094 | 299ms | 纯净3 | 🇵🇭PH 个人 | 192.82.55.118:1080
-  - 095 | 417ms | 纯净0 | 🇮🇹IT 个人 | 195.231.110.164:8448
-  - 096 | 500ms | 纯净0 | 🇷🇺RU 个人 | 🇷🇺RU_1/205KB/s/R002-260618 [
-  - 097 | 116ms | 纯净11 | 🇭🇰HK 个人 | 🇭🇰_HK_香港_IPV4
-  - 098 | 636ms | 纯净0 | 🇬🇧GB 个人 | 🇬🇧 英国 / GBR
+  - TW个人节点
+  - 001 | 244ms | TW 个人 P8 | 🇹🇼_TW_台湾_IPV4
+  - 002 | 342ms | TW 个人 P8 | 🇹🇼 🇨🇳 台湾 | TWN
+  - 003 | 604ms | TW 个人 P8 | 🇹🇼TW_3|2.6MB/s
+  - 004 | 820ms | TW 个人 P8 | 🇹🇼_TW_台湾_IPV4 (2)
+  - 005 | 445ms | 个人 P8 | 025 | 191ms | 纯净40 | 🇲🇾MY 个人 | 58.26.247.226:443
+  - '006 | 656ms | 个人 P8 | 002 | 194ms | 纯净3 | 🇻🇳VN 个人 | 005 / 679ms / 个人 P3 / '
+  - '007 | 736ms | 个人 P8 | 044 | 195ms | 纯净31 | 🇻🇳VN 机房 | 041 / 627ms / 机房 P32 '
+  - 008 | 873ms | 个人 P8 | 079 | 228ms | 纯净0 | 🇮🇳IN 个人 | 103.1.100.17:443
+  - 009 | 1143ms | 个人 P8 | 024 | 247ms | 纯净38 | 🇮🇳IN 个人 | 161.248.65.133:443
+  - 010 | 1151ms | 个人 P8 | 048 | 265ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.117:443
+  - 011 | 1161ms | 个人 P8 | 054 | 280ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.124:443
+  - 012 | 1167ms | 个人 P8 | 097 | 116ms | 纯净11 | 🇭🇰HK 个人 | 🇭🇰_HK_香港_IPV4
+  - 013 | 1184ms | 个人 P8 | 056 | 286ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.113:443
+  - 014 | 1195ms | 个人 P8 | 051 | 275ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.120:443
+  - 015 | 1223ms | 个人 P8 | 052 | 275ms | 纯净35 | 🇺🇸US 机房 | 142.0.133.178:443
+  - 016 | 1231ms | 个人 P8 | 057 | 322ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.114:443
+  - 017 | 1316ms | 个人 P8 | 020 | 1107ms | 纯净25 | 🇮🇹IT 机房 | 138.66.65.52:443
+  - 018 | 1317ms | 个人 P8 | 053 | 278ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.123:443
+  - 019 | 1321ms | 个人 P8 | 060 | 145ms | 纯净49 | 🇺🇸US 机房 | 056 / 1559ms / 机房 P49
+  - 020 | 1344ms | 个人 P8 | 050 | 270ms | 纯净35 | 🇺🇸US 机房 | 142.0.133.176:443
+  - 021 | 1349ms | 个人 P8 | 055 | 284ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.121:443
+  - 022 | 1367ms | 个人 P8 | 049 | 268ms | 纯净35 | 🇺🇸US 机房 | 142.0.133.177:443
+  - 023 | 1378ms | 个人 P8 | 031 | 442ms | 纯净39 | 🇮🇹IT 个人 | 83.103.36.213:443
+  - 024 | 1462ms | 个人 P8 | 欧盟+V2CROSS.COM
+  - 025 | 1506ms | 个人 P8 | 🇺🇸US_15|1.5MB/s
+  - 026 | 1532ms | 个人 P8 | 004 | 415ms | 纯净5 | 🇮🇹IT 个人 | 93.63.43.131:443
+  - 027 | 1642ms | 个人 P8 | 022 | 379ms | 纯净30 | 🇮🇱IL 个人 | 006 / 1630ms / 个人 P31
+  - 028 | 1661ms | 个人 P8 | 047 | 236ms | 纯净33 | 🇺🇸US 机房 | 104.36.250.217:443
+  - 029 | 1672ms | 个人 P8 | 塞浦路斯(mibei77.com 米贝节点分享) (3)
+  - 030 | 1710ms | 个人 P8 | 018 | 420ms | 纯净25 | 🇮🇹IT 机房 | 138.66.66.136:443
+  - 031 | 1730ms | 个人 P8 | 006 | 687ms | 纯净18 | 🇮🇱IL 个人 | 62.90.77.30:443
+  - 032 | 1731ms | 个人 P8 | 061 | 390ms | 纯净44 | 🇵🇹PT 机房 | 94.126.171.252:443
+  - 033 | 1782ms | 个人 P8 | 019 | 427ms | 纯净25 | 🇮🇹IT 机房 | 138.66.66.229:443
+  - 034 | 1794ms | 个人 P8 | 028 | 387ms | 纯净38 | 🇮🇳IN 个人 | 161.248.64.25:443
+  - 035 | 1804ms | 个人 P8 | 007 | 287ms | 纯净10 | 🇺🇸US 机房 | 138.108.28.48:443
+  - 036 | 1915ms | 个人 P8 | 027 | 374ms | 纯净37 | 🇨🇿CZ 个人 | 193.35.104.196:443
+  - 037 | 1943ms | 个人 P8 | 013 | 292ms | 纯净19 | 🇺🇸US 机房 | 128.84.46.176:443
+  - 038 | 1985ms | 个人 P8 | 030 | 372ms | 纯净41 | 🇨🇼CW 个人 | 190.112.224.179:443
+  - 039 | 2004ms | 个人 P8 | 021 | 343ms | 纯净28 | 🇺🇸US 个人 | 007 / 3025ms / 个人 P55
+  - 040 | 2106ms | 个人 P8 | 033 | 397ms | 纯净43 | 🇨🇱CL 个人 | 152.230.28.131:8081
+  - 041 | 2129ms | 个人 P8 | 035 | 288ms | 纯净47 | 🇺🇸US 个人 | 70.91.247.164:8443
+  - 042 | 2149ms | 个人 P8 | 015 | 367ms | 纯净20 | 🇫🇷FR 机房 | 147.210.214.60:443
+  - 043 | 2679ms | 个人 P8 | 034 | 347ms | 纯净44 | 🇸🇰SK 个人 | 195.80.165.154:443
+  - 044 | 2811ms | 个人 P8 | 038 | 421ms | 纯净46 | 🇫🇷FR 个人 | 83.172.143.53:4443
+  - 045 | 3142ms | 个人 P8 | 008 | 481ms | 纯净6 | 🇿🇦ZA 机房 | 196.21.187.115:443
+  - 046 | 3619ms | 个人 P8 | 039 | 330ms | 纯净49 | 🇺🇸US 个人 | US - zhuhai.uk 15
+  - 047 | 2126ms | 个人 P16 | 037 | 359ms | 纯净48 | 🇺🇸US 个人 | 166.143.240.79:9443
+  - 048 | 2408ms | 个人 P16 | 005 | 673ms | 纯净4 | 🇺🇸US 个人 | 166.141.149.232:9443
 - name: 机房节点
   type: select
   proxies:
   - 低风险IP
-  - 007 | 287ms | 纯净10 | 🇺🇸US 机房 | 138.108.28.48:443
-  - 008 | 481ms | 纯净6 | 🇿🇦ZA 机房 | 196.21.187.115:443
-  - 009 | 135ms | 纯净16 | 🇯🇵JP 机房 | 027 / 2258ms / 机房 P16 / seed
-  - 010 | 152ms | 纯净19 | 🇯🇵JP 机房 | [AutoMerge#049] 🇯🇵JP_3/2.9MB
-  - 011 | 530ms | 纯净12 | 🇫🇷FR 机房 | 026 / 1994ms / 机房 P12 / seed
-  - 012 | 187ms | 纯净22 | 🇹🇭TH 机房 | 028 / 1609ms / 机房 P22 / seed
-  - 013 | 292ms | 纯净19 | 🇺🇸US 机房 | 128.84.46.176:443
-  - 014 | 284ms | 纯净22 | 🇺🇸US 机房 | 🇺🇸_US_美国_IPV4 (2)
-  - 015 | 367ms | 纯净20 | 🇫🇷FR 机房 | 147.210.214.60:443
-  - 016 | 319ms | 纯净22 | 🇺🇸US 机房 | 🇺🇸_US_美国_IPV4 (3)
-  - 017 | 275ms | 纯净24 | 🇺🇸US 机房 | 23.161.192.49:9443
-  - 018 | 420ms | 纯净25 | 🇮🇹IT 机房 | 138.66.66.136:443
-  - 019 | 427ms | 纯净25 | 🇮🇹IT 机房 | 138.66.66.229:443
-  - 020 | 1107ms | 纯净25 | 🇮🇹IT 机房 | 138.66.65.52:443
-  - '044 | 195ms | 纯净31 | 🇻🇳VN 机房 | 041 / 627ms / 机房 P32 / VN - '
-  - 045 | 203ms | 纯净31 | 🇯🇵JP 机房 | JP - zhuhai.uk 02
-  - 046 | 95ms | 纯净35 | 🇹🇼TW 机房 | 🇹🇼TW_3/211KB/s/M003-260806 [
-  - 047 | 236ms | 纯净33 | 🇺🇸US 机房 | 104.36.250.217:443
-  - 048 | 265ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.117:443
-  - 049 | 268ms | 纯净35 | 🇺🇸US 机房 | 142.0.133.177:443
-  - 050 | 270ms | 纯净35 | 🇺🇸US 机房 | 142.0.133.176:443
-  - 051 | 275ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.120:443
-  - 052 | 275ms | 纯净35 | 🇺🇸US 机房 | 142.0.133.178:443
-  - 053 | 278ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.123:443
-  - 054 | 280ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.124:443
-  - 055 | 284ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.121:443
-  - 056 | 286ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.113:443
-  - 057 | 322ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.114:443
-  - 058 | 212ms | 纯净41 | 🇺🇸US 机房 | 104.222.242.132:20025
-  - 059 | 338ms | 纯净41 | 🇳🇱NL 机房 | 044 / 1280ms / 机房 P41 / seed
-  - 060 | 145ms | 纯净49 | 🇺🇸US 机房 | 056 / 1559ms / 机房 P49 / 🇺🇸US
-  - 061 | 390ms | 纯净44 | 🇵🇹PT 机房 | 94.126.171.252:443
-  - 062 | 686ms | 纯净36 | 🇬🇧GB 机房 | [free18#255] 🇦🇪_阿拉伯联合酋长国 (3)
-  - 063 | 344ms | 纯净47 | 🇳🇱NL 机房 | 094 / 1169ms / 机房 P47 / seed
-  - 064 | 350ms | 纯净47 | 🇳🇱NL 机房 | 047 / 1157ms / 机房 P47 / seed
-  - 065 | 377ms | 纯净46 | 🇮🇹IT 机房 | 45.155.68.139:443
-  - 066 | 362ms | 纯净47 | 🇩🇪DE 机房 | 048 / 1508ms / 机房 P47 / seed
-  - 067 | 323ms | 纯净49 | 🇳🇱NL 机房 | 45.154.87.148:1443
-  - 068 | 359ms | 纯净48 | 🇩🇪DE 机房 | 053 / 1420ms / 机房 P48 / seed
-  - 069 | 325ms | 纯净49 | 🇳🇱NL 机房 | 45.91.209.243:1443
-  - 070 | 331ms | 纯净49 | 🇳🇱NL 机房 | 095 / 1089ms / 机房 P49 / seed
-  - 071 | 325ms | 纯净50 | 🇳🇱NL 机房 | 45.152.211.206:443
-  - 072 | 381ms | 纯净48 | 🇳🇱NL 机房 | 052 / 1350ms / 机房 P48 / seed
-  - 073 | 396ms | 纯净49 | 🇳🇱NL 机房 | 055 / 1375ms / 机房 P49 / seed
-  - 074 | 371ms | 纯净50 | 🇫🇷FR 机房 | 057 / 1113ms / 机房 P50 / seed
-  - 075 | 372ms | 纯净50 | 🇳🇱NL 机房 | 060 / 1396ms / 机房 P50 / NL_s
-  - 076 | 373ms | 纯净50 | 🇫🇷FR 机房 | 059 / 1217ms / 机房 P50 / seed
-  - 099 | 478ms | 纯净0 | 🇷🇺RU 机房 | 🇷🇺RU_1/2.5MB/s
-  - 100 | 202ms | 纯净51 | 🇺🇸US 机房 | 061 / 1113ms / 机房 P51 / 🇺🇸US
+  - 049 | 963ms | 机房 P42 | 🇳🇱 荷兰 | NLD 5
+  - 050 | 1213ms | 机房 P42 | 🇳🇱 荷兰 | NLD 6
+  - 051 | 1396ms | 机房 P42 | 🇳🇱 荷兰 | NLD 2
+  - 052 | 1402ms | 机房 P42 | 🇪🇪 爱沙尼亚 | EST
+  - '053 | 1406ms | 机房 P42 | 🇳🇱[www.v2nodes.com] vless-NL-1... #2'
+  - 054 | 1441ms | 机房 P42 | 巴西 004
+  - 055 | 1481ms | 机房 P42 | 026 | 353ms | 纯净36 | 🇬🇧GB 个人 | 152.71.251.13:443
+  - 056 | 1546ms | 机房 P42 | 🇳🇱 荷兰 | NLD 3
+  - 057 | 1666ms | 机房 P42 | 012 | 187ms | 纯净22 | 🇹🇭TH 机房 | 028 / 1609ms / 机房 P22
+  - 058 | 3438ms | 机房 P42 | 英国 049
+  - 059 | 3801ms | 机房 P42 | 英国 057
+  - 060 | 4790ms | 机房 P42 | 🇩🇪 德国 | DEU 7
+  - 061 | 584ms | 机房 P78 | 🇯🇵JP_2|3.1MB/s
+  - 062 | 591ms | 机房 P78 | 077 | 109ms | 纯净0 | 🇭🇰HK 个人 | HK - zhuhai.uk 02
+  - 063 | 595ms | 机房 P78 | 078 | 136ms | 纯净0 | 🇯🇵JP 个人 | 14.137.237.91:443
+  - 064 | 610ms | 机房 P78 | HK - zhuhai.uk
+  - 065 | 622ms | 机房 P78 | 🇺🇸US_12|3.5MB/s
+  - 066 | 656ms | 机房 P78 | 🇹🇭TH_1|2.0MB/s
+  - 067 | 1028ms | 机房 P78 | 🇺🇸US_12|284KB/s|R002-260618 [b8a3c5c15c6f]
+  - 068 | 1038ms | 机房 P78 | 080 | 309ms | 纯净0 | 🇳🇱NL 个人 | 149.210.158.107:5001
+  - 069 | 1072ms | 机房 P78 | US_speednode_0027
+  - 070 | 1115ms | 机房 P78 | 076 | 373ms | 纯净50 | 🇫🇷FR 机房 | 059 / 1217ms / 机房 P50
+  - 071 | 1116ms | 机房 P78 | 🇩🇪DE_11|2.4MB/s
+  - 072 | 1143ms | 机房 P78 | US - zhuhai.uk 09
+  - 073 | 1156ms | 机房 P78 | 074 | 371ms | 纯净50 | 🇫🇷FR 机房 | 057 / 1113ms / 机房 P50
+  - 074 | 1157ms | 机房 P78 | 064 | 350ms | 纯净47 | 🇳🇱NL 机房 | 047 / 1157ms / 机房 P47
+  - 075 | 1164ms | 机房 P78 | 063 | 344ms | 纯净47 | 🇳🇱NL 机房 | 094 / 1169ms / 机房 P47
+  - 076 | 1166ms | 机房 P78 | 059 | 338ms | 纯净41 | 🇳🇱NL 机房 | 044 / 1280ms / 机房 P41
+  - 077 | 1170ms | 机房 P78 | 🇩🇪DE_3|3.6MB/s
+  - 078 | 1179ms | 机房 P78 | 🇺🇸US_7|3.2MB/s
+  - 079 | 1218ms | 机房 P78 | 070 | 331ms | 纯净49 | 🇳🇱NL 机房 | 095 / 1089ms / 机房 P49
+  - 080 | 1266ms | 机房 P78 | 100 | 202ms | 纯净51 | 🇺🇸US 机房 | 061 / 1113ms / 机房 P51
+  - 081 | 1274ms | 机房 P78 | 🇷🇺 俄罗斯 | RUS
+  - 082 | 1281ms | 机房 P78 | 🇺🇸US_6|307KB/s [518e0351a46f]
+  - 083 | 1286ms | 机房 P78 | 095 | 417ms | 纯净0 | 🇮🇹IT 个人 | 195.231.110.164:8448
+  - 084 | 1296ms | 机房 P78 | FR_speednode_0007
+  - 085 | 1297ms | 机房 P78 | 🇷🇴RO_3|123KB/s|P002-260618 [9abd31395353]
+  - 086 | 1338ms | 机房 P78 | NL_speednode_0015
+  - 087 | 1344ms | 机房 P78 | 🇷🇴RO_2|1.8MB/s
+  - 088 | 1352ms | 机房 P78 | NL_speednode_0016
+  - 089 | 1353ms | 机房 P78 | 089 | 380ms | 纯净0 | 🇫🇷FR 个人 | 82.64.255.151:443
+  - 090 | 1366ms | 机房 P78 | 090 | 386ms | 纯净0 | 🇫🇷FR 个人 | 82.66.235.221:443
+  - 091 | 1375ms | 机房 P78 | NL_speednode_0019
+  - 092 | 1379ms | 机房 P78 | NL_speednode_0020
+  - 093 | 1381ms | 机房 P78 | DK_speednode_0006
+  - '094 | 1382ms | 机房 P78 | 🇳🇱 荷兰 | NLD #3'
+  - 095 | 1386ms | 机房 P78 | 072 | 381ms | 纯净48 | 🇳🇱NL 机房 | 052 / 1350ms / 机房 P48
+  - 096 | 1396ms | 机房 P78 | 068 | 359ms | 纯净48 | 🇩🇪DE 机房 | 053 / 1420ms / 机房 P48
+  - 097 | 1404ms | 机房 P78 | 🇳🇱NL_4|2.4MB/s|P002-260618 [5d22a4a266cd]
+  - 098 | 996ms | 机房 P78 | 🇩🇪[www.v2nodes.com] ss-DE-1624...
+  - 099 | 1409ms | 机房 P78 | RO_speednode_0024
+  - 100 | 1414ms | 机房 P78 | 🇳🇱NL_13|3.6MB/s
 - name: AUTO-FASTEST
   type: url-test
   proxies:
-  - 001 | 901ms | 纯净38 | 🇹🇼TW TW个人 | TW - zhuhai.uk
-  - 002 | 194ms | 纯净3 | 🇻🇳VN 个人 | 005 / 679ms / 个人 P3 / seed6
-  - 003 | 122ms | 纯净8 | 🇭🇰HK 个人 | 🇭🇰_HK_香港_IPV4 (2)
-  - 004 | 415ms | 纯净5 | 🇮🇹IT 个人 | 93.63.43.131:443
-  - 005 | 673ms | 纯净4 | 🇺🇸US 个人 | 166.141.149.232:9443
-  - 006 | 687ms | 纯净18 | 🇮🇱IL 个人 | 62.90.77.30:443
-  - 007 | 287ms | 纯净10 | 🇺🇸US 机房 | 138.108.28.48:443
-  - 008 | 481ms | 纯净6 | 🇿🇦ZA 机房 | 196.21.187.115:443
-  - 009 | 135ms | 纯净16 | 🇯🇵JP 机房 | 027 / 2258ms / 机房 P16 / seed
-  - 010 | 152ms | 纯净19 | 🇯🇵JP 机房 | [AutoMerge#049] 🇯🇵JP_3/2.9MB
-  - 011 | 530ms | 纯净12 | 🇫🇷FR 机房 | 026 / 1994ms / 机房 P12 / seed
-  - 012 | 187ms | 纯净22 | 🇹🇭TH 机房 | 028 / 1609ms / 机房 P22 / seed
-  - 013 | 292ms | 纯净19 | 🇺🇸US 机房 | 128.84.46.176:443
-  - 014 | 284ms | 纯净22 | 🇺🇸US 机房 | 🇺🇸_US_美国_IPV4 (2)
-  - 015 | 367ms | 纯净20 | 🇫🇷FR 机房 | 147.210.214.60:443
-  - 016 | 319ms | 纯净22 | 🇺🇸US 机房 | 🇺🇸_US_美国_IPV4 (3)
-  - 017 | 275ms | 纯净24 | 🇺🇸US 机房 | 23.161.192.49:9443
-  - 018 | 420ms | 纯净25 | 🇮🇹IT 机房 | 138.66.66.136:443
-  - 019 | 427ms | 纯净25 | 🇮🇹IT 机房 | 138.66.66.229:443
-  - 020 | 1107ms | 纯净25 | 🇮🇹IT 机房 | 138.66.65.52:443
-  - 021 | 343ms | 纯净28 | 🇺🇸US 个人 | 007 / 3025ms / 个人 P55 / seed
-  - 022 | 379ms | 纯净30 | 🇮🇱IL 个人 | 006 / 1630ms / 个人 P31 / seed
-  - 023 | 401ms | 纯净32 | 🇸🇰SK 个人 | 195.146.134.204:443
-  - 024 | 247ms | 纯净38 | 🇮🇳IN 个人 | 161.248.65.133:443
-  - 025 | 191ms | 纯净40 | 🇲🇾MY 个人 | 58.26.247.226:443
-  - 026 | 353ms | 纯净36 | 🇬🇧GB 个人 | 152.71.251.13:443
-  - 027 | 374ms | 纯净37 | 🇨🇿CZ 个人 | 193.35.104.196:443
-  - 028 | 387ms | 纯净38 | 🇮🇳IN 个人 | 161.248.64.25:443
-  - 029 | 218ms | 纯净45 | 🇮🇳IN 个人 | 203.193.169.112:443
-  - 030 | 372ms | 纯净41 | 🇨🇼CW 个人 | 190.112.224.179:443
-  - 031 | 442ms | 纯净39 | 🇮🇹IT 个人 | 83.103.36.213:443
-  - 032 | 233ms | 纯净45 | 🇮🇳IN 个人 | 14.99.141.239:443
-  - 033 | 397ms | 纯净43 | 🇨🇱CL 个人 | 152.230.28.131:8081
-  - 034 | 347ms | 纯净44 | 🇸🇰SK 个人 | 195.80.165.154:443
-  - 035 | 288ms | 纯净47 | 🇺🇸US 个人 | 70.91.247.164:8443
-  - 036 | 376ms | 纯净45 | 🇺🇸US 个人 | 107.91.88.249:8443
-  - 037 | 359ms | 纯净48 | 🇺🇸US 个人 | 166.143.240.79:9443
-  - 038 | 421ms | 纯净46 | 🇫🇷FR 个人 | 83.172.143.53:4443
-  - 039 | 330ms | 纯净49 | 🇺🇸US 个人 | US - zhuhai.uk 15
-  - 040 | 387ms | 纯净50 | 🇵🇱PL 个人 | 185.96.121.243:9443
-  - 041 | 498ms | 纯净48 | 🇵🇾PY 个人 | 181.126.49.38:443
-  - 042 | 717ms | 纯净44 | 🇺🇸US 个人 | US - zhuhai.uk 13
-  - 043 | 567ms | 纯净50 | 🇺🇸US 个人 | 107.91.88.6:8443
-  - '044 | 195ms | 纯净31 | 🇻🇳VN 机房 | 041 / 627ms / 机房 P32 / VN - '
-  - 045 | 203ms | 纯净31 | 🇯🇵JP 机房 | JP - zhuhai.uk 02
-  - 046 | 95ms | 纯净35 | 🇹🇼TW 机房 | 🇹🇼TW_3/211KB/s/M003-260806 [
-  - 047 | 236ms | 纯净33 | 🇺🇸US 机房 | 104.36.250.217:443
-  - 048 | 265ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.117:443
-  - 049 | 268ms | 纯净35 | 🇺🇸US 机房 | 142.0.133.177:443
-  - 050 | 270ms | 纯净35 | 🇺🇸US 机房 | 142.0.133.176:443
-  - 051 | 275ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.120:443
-  - 052 | 275ms | 纯净35 | 🇺🇸US 机房 | 142.0.133.178:443
-  - 053 | 278ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.123:443
-  - 054 | 280ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.124:443
-  - 055 | 284ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.121:443
-  - 056 | 286ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.113:443
-  - 057 | 322ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.114:443
-  - 058 | 212ms | 纯净41 | 🇺🇸US 机房 | 104.222.242.132:20025
-  - 059 | 338ms | 纯净41 | 🇳🇱NL 机房 | 044 / 1280ms / 机房 P41 / seed
-  - 060 | 145ms | 纯净49 | 🇺🇸US 机房 | 056 / 1559ms / 机房 P49 / 🇺🇸US
-  - 061 | 390ms | 纯净44 | 🇵🇹PT 机房 | 94.126.171.252:443
-  - 062 | 686ms | 纯净36 | 🇬🇧GB 机房 | [free18#255] 🇦🇪_阿拉伯联合酋长国 (3)
-  - 063 | 344ms | 纯净47 | 🇳🇱NL 机房 | 094 / 1169ms / 机房 P47 / seed
-  - 064 | 350ms | 纯净47 | 🇳🇱NL 机房 | 047 / 1157ms / 机房 P47 / seed
-  - 065 | 377ms | 纯净46 | 🇮🇹IT 机房 | 45.155.68.139:443
-  - 066 | 362ms | 纯净47 | 🇩🇪DE 机房 | 048 / 1508ms / 机房 P47 / seed
-  - 067 | 323ms | 纯净49 | 🇳🇱NL 机房 | 45.154.87.148:1443
-  - 068 | 359ms | 纯净48 | 🇩🇪DE 机房 | 053 / 1420ms / 机房 P48 / seed
-  - 069 | 325ms | 纯净49 | 🇳🇱NL 机房 | 45.91.209.243:1443
-  - 070 | 331ms | 纯净49 | 🇳🇱NL 机房 | 095 / 1089ms / 机房 P49 / seed
-  - 071 | 325ms | 纯净50 | 🇳🇱NL 机房 | 45.152.211.206:443
-  - 072 | 381ms | 纯净48 | 🇳🇱NL 机房 | 052 / 1350ms / 机房 P48 / seed
-  - 073 | 396ms | 纯净49 | 🇳🇱NL 机房 | 055 / 1375ms / 机房 P49 / seed
-  - 074 | 371ms | 纯净50 | 🇫🇷FR 机房 | 057 / 1113ms / 机房 P50 / seed
-  - 075 | 372ms | 纯净50 | 🇳🇱NL 机房 | 060 / 1396ms / 机房 P50 / NL_s
-  - 076 | 373ms | 纯净50 | 🇫🇷FR 机房 | 059 / 1217ms / 机房 P50 / seed
-  - 077 | 109ms | 纯净0 | 🇭🇰HK 个人 | HK - zhuhai.uk 02
-  - 078 | 136ms | 纯净0 | 🇯🇵JP 个人 | 14.137.237.91:443
-  - 079 | 228ms | 纯净0 | 🇮🇳IN 个人 | 103.1.100.17:443
-  - 080 | 309ms | 纯净0 | 🇳🇱NL 个人 | 149.210.158.107:5001
-  - 081 | 334ms | 纯净0 | 🇸🇰SK 个人 | 193.87.1.71:443
-  - 082 | 336ms | 纯净0 | 🇨🇿CZ 个人 | 176.102.64.4:443
-  - 083 | 341ms | 纯净0 | 🇸🇰SK 个人 | 193.87.1.47:443
-  - 084 | 356ms | 纯净0 | 🇺🇸US 个人 | 103.7.139.158:8088
-  - 085 | 362ms | 纯净0 | 🇫🇷FR 个人 | 🇫🇷 法国 / FRA 2
-  - 086 | 369ms | 纯净0 | 🇺🇸US 个人 | 73.97.247.195:443
-  - 087 | 372ms | 纯净0 | 🇫🇷FR 个人 | vless-2113194093
-  - 088 | 376ms | 纯净0 | 🇫🇷FR 个人 | [free18#163] 🇩🇪_德国 (50)
-  - 089 | 380ms | 纯净0 | 🇫🇷FR 个人 | 82.64.255.151:443
-  - 090 | 386ms | 纯净0 | 🇫🇷FR 个人 | 82.66.235.221:443
-  - 091 | 386ms | 纯净0 | 🇫🇷FR 个人 | FR - zhuhai.uk 02
-  - 092 | 394ms | 纯净0 | 🇮🇹IT 个人 | 195.231.110.164:443
-  - 093 | 398ms | 纯净0 | 🇯🇵JP 个人 | 133.18.200.207:343
-  - 094 | 299ms | 纯净3 | 🇵🇭PH 个人 | 192.82.55.118:1080
-  - 095 | 417ms | 纯净0 | 🇮🇹IT 个人 | 195.231.110.164:8448
-  - 096 | 500ms | 纯净0 | 🇷🇺RU 个人 | 🇷🇺RU_1/205KB/s/R002-260618 [
-  - 097 | 116ms | 纯净11 | 🇭🇰HK 个人 | 🇭🇰_HK_香港_IPV4
-  - 098 | 636ms | 纯净0 | 🇬🇧GB 个人 | 🇬🇧 英国 / GBR
-  - 099 | 478ms | 纯净0 | 🇷🇺RU 机房 | 🇷🇺RU_1/2.5MB/s
-  - 100 | 202ms | 纯净51 | 🇺🇸US 机房 | 061 / 1113ms / 机房 P51 / 🇺🇸US
+  - 001 | 244ms | TW 个人 P8 | 🇹🇼_TW_台湾_IPV4
+  - 002 | 342ms | TW 个人 P8 | 🇹🇼 🇨🇳 台湾 | TWN
+  - 003 | 604ms | TW 个人 P8 | 🇹🇼TW_3|2.6MB/s
+  - 004 | 820ms | TW 个人 P8 | 🇹🇼_TW_台湾_IPV4 (2)
+  - 005 | 445ms | 个人 P8 | 025 | 191ms | 纯净40 | 🇲🇾MY 个人 | 58.26.247.226:443
+  - '006 | 656ms | 个人 P8 | 002 | 194ms | 纯净3 | 🇻🇳VN 个人 | 005 / 679ms / 个人 P3 / '
+  - '007 | 736ms | 个人 P8 | 044 | 195ms | 纯净31 | 🇻🇳VN 机房 | 041 / 627ms / 机房 P32 '
+  - 008 | 873ms | 个人 P8 | 079 | 228ms | 纯净0 | 🇮🇳IN 个人 | 103.1.100.17:443
+  - 009 | 1143ms | 个人 P8 | 024 | 247ms | 纯净38 | 🇮🇳IN 个人 | 161.248.65.133:443
+  - 010 | 1151ms | 个人 P8 | 048 | 265ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.117:443
+  - 011 | 1161ms | 个人 P8 | 054 | 280ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.124:443
+  - 012 | 1167ms | 个人 P8 | 097 | 116ms | 纯净11 | 🇭🇰HK 个人 | 🇭🇰_HK_香港_IPV4
+  - 013 | 1184ms | 个人 P8 | 056 | 286ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.113:443
+  - 014 | 1195ms | 个人 P8 | 051 | 275ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.120:443
+  - 015 | 1223ms | 个人 P8 | 052 | 275ms | 纯净35 | 🇺🇸US 机房 | 142.0.133.178:443
+  - 016 | 1231ms | 个人 P8 | 057 | 322ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.114:443
+  - 017 | 1316ms | 个人 P8 | 020 | 1107ms | 纯净25 | 🇮🇹IT 机房 | 138.66.65.52:443
+  - 018 | 1317ms | 个人 P8 | 053 | 278ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.123:443
+  - 019 | 1321ms | 个人 P8 | 060 | 145ms | 纯净49 | 🇺🇸US 机房 | 056 / 1559ms / 机房 P49
+  - 020 | 1344ms | 个人 P8 | 050 | 270ms | 纯净35 | 🇺🇸US 机房 | 142.0.133.176:443
+  - 021 | 1349ms | 个人 P8 | 055 | 284ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.121:443
+  - 022 | 1367ms | 个人 P8 | 049 | 268ms | 纯净35 | 🇺🇸US 机房 | 142.0.133.177:443
+  - 023 | 1378ms | 个人 P8 | 031 | 442ms | 纯净39 | 🇮🇹IT 个人 | 83.103.36.213:443
+  - 024 | 1462ms | 个人 P8 | 欧盟+V2CROSS.COM
+  - 025 | 1506ms | 个人 P8 | 🇺🇸US_15|1.5MB/s
+  - 026 | 1532ms | 个人 P8 | 004 | 415ms | 纯净5 | 🇮🇹IT 个人 | 93.63.43.131:443
+  - 027 | 1642ms | 个人 P8 | 022 | 379ms | 纯净30 | 🇮🇱IL 个人 | 006 / 1630ms / 个人 P31
+  - 028 | 1661ms | 个人 P8 | 047 | 236ms | 纯净33 | 🇺🇸US 机房 | 104.36.250.217:443
+  - 029 | 1672ms | 个人 P8 | 塞浦路斯(mibei77.com 米贝节点分享) (3)
+  - 030 | 1710ms | 个人 P8 | 018 | 420ms | 纯净25 | 🇮🇹IT 机房 | 138.66.66.136:443
+  - 031 | 1730ms | 个人 P8 | 006 | 687ms | 纯净18 | 🇮🇱IL 个人 | 62.90.77.30:443
+  - 032 | 1731ms | 个人 P8 | 061 | 390ms | 纯净44 | 🇵🇹PT 机房 | 94.126.171.252:443
+  - 033 | 1782ms | 个人 P8 | 019 | 427ms | 纯净25 | 🇮🇹IT 机房 | 138.66.66.229:443
+  - 034 | 1794ms | 个人 P8 | 028 | 387ms | 纯净38 | 🇮🇳IN 个人 | 161.248.64.25:443
+  - 035 | 1804ms | 个人 P8 | 007 | 287ms | 纯净10 | 🇺🇸US 机房 | 138.108.28.48:443
+  - 036 | 1915ms | 个人 P8 | 027 | 374ms | 纯净37 | 🇨🇿CZ 个人 | 193.35.104.196:443
+  - 037 | 1943ms | 个人 P8 | 013 | 292ms | 纯净19 | 🇺🇸US 机房 | 128.84.46.176:443
+  - 038 | 1985ms | 个人 P8 | 030 | 372ms | 纯净41 | 🇨🇼CW 个人 | 190.112.224.179:443
+  - 039 | 2004ms | 个人 P8 | 021 | 343ms | 纯净28 | 🇺🇸US 个人 | 007 / 3025ms / 个人 P55
+  - 040 | 2106ms | 个人 P8 | 033 | 397ms | 纯净43 | 🇨🇱CL 个人 | 152.230.28.131:8081
+  - 041 | 2129ms | 个人 P8 | 035 | 288ms | 纯净47 | 🇺🇸US 个人 | 70.91.247.164:8443
+  - 042 | 2149ms | 个人 P8 | 015 | 367ms | 纯净20 | 🇫🇷FR 机房 | 147.210.214.60:443
+  - 043 | 2679ms | 个人 P8 | 034 | 347ms | 纯净44 | 🇸🇰SK 个人 | 195.80.165.154:443
+  - 044 | 2811ms | 个人 P8 | 038 | 421ms | 纯净46 | 🇫🇷FR 个人 | 83.172.143.53:4443
+  - 045 | 3142ms | 个人 P8 | 008 | 481ms | 纯净6 | 🇿🇦ZA 机房 | 196.21.187.115:443
+  - 046 | 3619ms | 个人 P8 | 039 | 330ms | 纯净49 | 🇺🇸US 个人 | US - zhuhai.uk 15
+  - 047 | 2126ms | 个人 P16 | 037 | 359ms | 纯净48 | 🇺🇸US 个人 | 166.143.240.79:9443
+  - 048 | 2408ms | 个人 P16 | 005 | 673ms | 纯净4 | 🇺🇸US 个人 | 166.141.149.232:9443
+  - 049 | 963ms | 机房 P42 | 🇳🇱 荷兰 | NLD 5
+  - 050 | 1213ms | 机房 P42 | 🇳🇱 荷兰 | NLD 6
+  - 051 | 1396ms | 机房 P42 | 🇳🇱 荷兰 | NLD 2
+  - 052 | 1402ms | 机房 P42 | 🇪🇪 爱沙尼亚 | EST
+  - '053 | 1406ms | 机房 P42 | 🇳🇱[www.v2nodes.com] vless-NL-1... #2'
+  - 054 | 1441ms | 机房 P42 | 巴西 004
+  - 055 | 1481ms | 机房 P42 | 026 | 353ms | 纯净36 | 🇬🇧GB 个人 | 152.71.251.13:443
+  - 056 | 1546ms | 机房 P42 | 🇳🇱 荷兰 | NLD 3
+  - 057 | 1666ms | 机房 P42 | 012 | 187ms | 纯净22 | 🇹🇭TH 机房 | 028 / 1609ms / 机房 P22
+  - 058 | 3438ms | 机房 P42 | 英国 049
+  - 059 | 3801ms | 机房 P42 | 英国 057
+  - 060 | 4790ms | 机房 P42 | 🇩🇪 德国 | DEU 7
+  - 061 | 584ms | 机房 P78 | 🇯🇵JP_2|3.1MB/s
+  - 062 | 591ms | 机房 P78 | 077 | 109ms | 纯净0 | 🇭🇰HK 个人 | HK - zhuhai.uk 02
+  - 063 | 595ms | 机房 P78 | 078 | 136ms | 纯净0 | 🇯🇵JP 个人 | 14.137.237.91:443
+  - 064 | 610ms | 机房 P78 | HK - zhuhai.uk
+  - 065 | 622ms | 机房 P78 | 🇺🇸US_12|3.5MB/s
+  - 066 | 656ms | 机房 P78 | 🇹🇭TH_1|2.0MB/s
+  - 067 | 1028ms | 机房 P78 | 🇺🇸US_12|284KB/s|R002-260618 [b8a3c5c15c6f]
+  - 068 | 1038ms | 机房 P78 | 080 | 309ms | 纯净0 | 🇳🇱NL 个人 | 149.210.158.107:5001
+  - 069 | 1072ms | 机房 P78 | US_speednode_0027
+  - 070 | 1115ms | 机房 P78 | 076 | 373ms | 纯净50 | 🇫🇷FR 机房 | 059 / 1217ms / 机房 P50
+  - 071 | 1116ms | 机房 P78 | 🇩🇪DE_11|2.4MB/s
+  - 072 | 1143ms | 机房 P78 | US - zhuhai.uk 09
+  - 073 | 1156ms | 机房 P78 | 074 | 371ms | 纯净50 | 🇫🇷FR 机房 | 057 / 1113ms / 机房 P50
+  - 074 | 1157ms | 机房 P78 | 064 | 350ms | 纯净47 | 🇳🇱NL 机房 | 047 / 1157ms / 机房 P47
+  - 075 | 1164ms | 机房 P78 | 063 | 344ms | 纯净47 | 🇳🇱NL 机房 | 094 / 1169ms / 机房 P47
+  - 076 | 1166ms | 机房 P78 | 059 | 338ms | 纯净41 | 🇳🇱NL 机房 | 044 / 1280ms / 机房 P41
+  - 077 | 1170ms | 机房 P78 | 🇩🇪DE_3|3.6MB/s
+  - 078 | 1179ms | 机房 P78 | 🇺🇸US_7|3.2MB/s
+  - 079 | 1218ms | 机房 P78 | 070 | 331ms | 纯净49 | 🇳🇱NL 机房 | 095 / 1089ms / 机房 P49
+  - 080 | 1266ms | 机房 P78 | 100 | 202ms | 纯净51 | 🇺🇸US 机房 | 061 / 1113ms / 机房 P51
+  - 081 | 1274ms | 机房 P78 | 🇷🇺 俄罗斯 | RUS
+  - 082 | 1281ms | 机房 P78 | 🇺🇸US_6|307KB/s [518e0351a46f]
+  - 083 | 1286ms | 机房 P78 | 095 | 417ms | 纯净0 | 🇮🇹IT 个人 | 195.231.110.164:8448
+  - 084 | 1296ms | 机房 P78 | FR_speednode_0007
+  - 085 | 1297ms | 机房 P78 | 🇷🇴RO_3|123KB/s|P002-260618 [9abd31395353]
+  - 086 | 1338ms | 机房 P78 | NL_speednode_0015
+  - 087 | 1344ms | 机房 P78 | 🇷🇴RO_2|1.8MB/s
+  - 088 | 1352ms | 机房 P78 | NL_speednode_0016
+  - 089 | 1353ms | 机房 P78 | 089 | 380ms | 纯净0 | 🇫🇷FR 个人 | 82.64.255.151:443
+  - 090 | 1366ms | 机房 P78 | 090 | 386ms | 纯净0 | 🇫🇷FR 个人 | 82.66.235.221:443
+  - 091 | 1375ms | 机房 P78 | NL_speednode_0019
+  - 092 | 1379ms | 机房 P78 | NL_speednode_0020
+  - 093 | 1381ms | 机房 P78 | DK_speednode_0006
+  - '094 | 1382ms | 机房 P78 | 🇳🇱 荷兰 | NLD #3'
+  - 095 | 1386ms | 机房 P78 | 072 | 381ms | 纯净48 | 🇳🇱NL 机房 | 052 / 1350ms / 机房 P48
+  - 096 | 1396ms | 机房 P78 | 068 | 359ms | 纯净48 | 🇩🇪DE 机房 | 053 / 1420ms / 机房 P48
+  - 097 | 1404ms | 机房 P78 | 🇳🇱NL_4|2.4MB/s|P002-260618 [5d22a4a266cd]
+  - 098 | 996ms | 机房 P78 | 🇩🇪[www.v2nodes.com] ss-DE-1624...
+  - 099 | 1409ms | 机房 P78 | RO_speednode_0024
+  - 100 | 1414ms | 机房 P78 | 🇳🇱NL_13|3.6MB/s
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -1060,215 +1162,215 @@ proxy-groups:
   - 机房节点
   - AUTO-FASTEST
   - DIRECT
-  - 001 | 901ms | 纯净38 | 🇹🇼TW TW个人 | TW - zhuhai.uk
-  - 002 | 194ms | 纯净3 | 🇻🇳VN 个人 | 005 / 679ms / 个人 P3 / seed6
-  - 003 | 122ms | 纯净8 | 🇭🇰HK 个人 | 🇭🇰_HK_香港_IPV4 (2)
-  - 004 | 415ms | 纯净5 | 🇮🇹IT 个人 | 93.63.43.131:443
-  - 005 | 673ms | 纯净4 | 🇺🇸US 个人 | 166.141.149.232:9443
-  - 006 | 687ms | 纯净18 | 🇮🇱IL 个人 | 62.90.77.30:443
-  - 007 | 287ms | 纯净10 | 🇺🇸US 机房 | 138.108.28.48:443
-  - 008 | 481ms | 纯净6 | 🇿🇦ZA 机房 | 196.21.187.115:443
-  - 009 | 135ms | 纯净16 | 🇯🇵JP 机房 | 027 / 2258ms / 机房 P16 / seed
-  - 010 | 152ms | 纯净19 | 🇯🇵JP 机房 | [AutoMerge#049] 🇯🇵JP_3/2.9MB
-  - 011 | 530ms | 纯净12 | 🇫🇷FR 机房 | 026 / 1994ms / 机房 P12 / seed
-  - 012 | 187ms | 纯净22 | 🇹🇭TH 机房 | 028 / 1609ms / 机房 P22 / seed
-  - 013 | 292ms | 纯净19 | 🇺🇸US 机房 | 128.84.46.176:443
-  - 014 | 284ms | 纯净22 | 🇺🇸US 机房 | 🇺🇸_US_美国_IPV4 (2)
-  - 015 | 367ms | 纯净20 | 🇫🇷FR 机房 | 147.210.214.60:443
-  - 016 | 319ms | 纯净22 | 🇺🇸US 机房 | 🇺🇸_US_美国_IPV4 (3)
-  - 017 | 275ms | 纯净24 | 🇺🇸US 机房 | 23.161.192.49:9443
-  - 018 | 420ms | 纯净25 | 🇮🇹IT 机房 | 138.66.66.136:443
-  - 019 | 427ms | 纯净25 | 🇮🇹IT 机房 | 138.66.66.229:443
-  - 020 | 1107ms | 纯净25 | 🇮🇹IT 机房 | 138.66.65.52:443
-  - 021 | 343ms | 纯净28 | 🇺🇸US 个人 | 007 / 3025ms / 个人 P55 / seed
-  - 022 | 379ms | 纯净30 | 🇮🇱IL 个人 | 006 / 1630ms / 个人 P31 / seed
-  - 023 | 401ms | 纯净32 | 🇸🇰SK 个人 | 195.146.134.204:443
-  - 024 | 247ms | 纯净38 | 🇮🇳IN 个人 | 161.248.65.133:443
-  - 025 | 191ms | 纯净40 | 🇲🇾MY 个人 | 58.26.247.226:443
-  - 026 | 353ms | 纯净36 | 🇬🇧GB 个人 | 152.71.251.13:443
-  - 027 | 374ms | 纯净37 | 🇨🇿CZ 个人 | 193.35.104.196:443
-  - 028 | 387ms | 纯净38 | 🇮🇳IN 个人 | 161.248.64.25:443
-  - 029 | 218ms | 纯净45 | 🇮🇳IN 个人 | 203.193.169.112:443
-  - 030 | 372ms | 纯净41 | 🇨🇼CW 个人 | 190.112.224.179:443
-  - 031 | 442ms | 纯净39 | 🇮🇹IT 个人 | 83.103.36.213:443
-  - 032 | 233ms | 纯净45 | 🇮🇳IN 个人 | 14.99.141.239:443
-  - 033 | 397ms | 纯净43 | 🇨🇱CL 个人 | 152.230.28.131:8081
-  - 034 | 347ms | 纯净44 | 🇸🇰SK 个人 | 195.80.165.154:443
-  - 035 | 288ms | 纯净47 | 🇺🇸US 个人 | 70.91.247.164:8443
-  - 036 | 376ms | 纯净45 | 🇺🇸US 个人 | 107.91.88.249:8443
-  - 037 | 359ms | 纯净48 | 🇺🇸US 个人 | 166.143.240.79:9443
-  - 038 | 421ms | 纯净46 | 🇫🇷FR 个人 | 83.172.143.53:4443
-  - 039 | 330ms | 纯净49 | 🇺🇸US 个人 | US - zhuhai.uk 15
-  - 040 | 387ms | 纯净50 | 🇵🇱PL 个人 | 185.96.121.243:9443
-  - 041 | 498ms | 纯净48 | 🇵🇾PY 个人 | 181.126.49.38:443
-  - 042 | 717ms | 纯净44 | 🇺🇸US 个人 | US - zhuhai.uk 13
-  - 043 | 567ms | 纯净50 | 🇺🇸US 个人 | 107.91.88.6:8443
-  - '044 | 195ms | 纯净31 | 🇻🇳VN 机房 | 041 / 627ms / 机房 P32 / VN - '
-  - 045 | 203ms | 纯净31 | 🇯🇵JP 机房 | JP - zhuhai.uk 02
-  - 046 | 95ms | 纯净35 | 🇹🇼TW 机房 | 🇹🇼TW_3/211KB/s/M003-260806 [
-  - 047 | 236ms | 纯净33 | 🇺🇸US 机房 | 104.36.250.217:443
-  - 048 | 265ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.117:443
-  - 049 | 268ms | 纯净35 | 🇺🇸US 机房 | 142.0.133.177:443
-  - 050 | 270ms | 纯净35 | 🇺🇸US 机房 | 142.0.133.176:443
-  - 051 | 275ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.120:443
-  - 052 | 275ms | 纯净35 | 🇺🇸US 机房 | 142.0.133.178:443
-  - 053 | 278ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.123:443
-  - 054 | 280ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.124:443
-  - 055 | 284ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.121:443
-  - 056 | 286ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.113:443
-  - 057 | 322ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.114:443
-  - 058 | 212ms | 纯净41 | 🇺🇸US 机房 | 104.222.242.132:20025
-  - 059 | 338ms | 纯净41 | 🇳🇱NL 机房 | 044 / 1280ms / 机房 P41 / seed
-  - 060 | 145ms | 纯净49 | 🇺🇸US 机房 | 056 / 1559ms / 机房 P49 / 🇺🇸US
-  - 061 | 390ms | 纯净44 | 🇵🇹PT 机房 | 94.126.171.252:443
-  - 062 | 686ms | 纯净36 | 🇬🇧GB 机房 | [free18#255] 🇦🇪_阿拉伯联合酋长国 (3)
-  - 063 | 344ms | 纯净47 | 🇳🇱NL 机房 | 094 / 1169ms / 机房 P47 / seed
-  - 064 | 350ms | 纯净47 | 🇳🇱NL 机房 | 047 / 1157ms / 机房 P47 / seed
-  - 065 | 377ms | 纯净46 | 🇮🇹IT 机房 | 45.155.68.139:443
-  - 066 | 362ms | 纯净47 | 🇩🇪DE 机房 | 048 / 1508ms / 机房 P47 / seed
-  - 067 | 323ms | 纯净49 | 🇳🇱NL 机房 | 45.154.87.148:1443
-  - 068 | 359ms | 纯净48 | 🇩🇪DE 机房 | 053 / 1420ms / 机房 P48 / seed
-  - 069 | 325ms | 纯净49 | 🇳🇱NL 机房 | 45.91.209.243:1443
-  - 070 | 331ms | 纯净49 | 🇳🇱NL 机房 | 095 / 1089ms / 机房 P49 / seed
-  - 071 | 325ms | 纯净50 | 🇳🇱NL 机房 | 45.152.211.206:443
-  - 072 | 381ms | 纯净48 | 🇳🇱NL 机房 | 052 / 1350ms / 机房 P48 / seed
-  - 073 | 396ms | 纯净49 | 🇳🇱NL 机房 | 055 / 1375ms / 机房 P49 / seed
-  - 074 | 371ms | 纯净50 | 🇫🇷FR 机房 | 057 / 1113ms / 机房 P50 / seed
-  - 075 | 372ms | 纯净50 | 🇳🇱NL 机房 | 060 / 1396ms / 机房 P50 / NL_s
-  - 076 | 373ms | 纯净50 | 🇫🇷FR 机房 | 059 / 1217ms / 机房 P50 / seed
-  - 077 | 109ms | 纯净0 | 🇭🇰HK 个人 | HK - zhuhai.uk 02
-  - 078 | 136ms | 纯净0 | 🇯🇵JP 个人 | 14.137.237.91:443
-  - 079 | 228ms | 纯净0 | 🇮🇳IN 个人 | 103.1.100.17:443
-  - 080 | 309ms | 纯净0 | 🇳🇱NL 个人 | 149.210.158.107:5001
-  - 081 | 334ms | 纯净0 | 🇸🇰SK 个人 | 193.87.1.71:443
-  - 082 | 336ms | 纯净0 | 🇨🇿CZ 个人 | 176.102.64.4:443
-  - 083 | 341ms | 纯净0 | 🇸🇰SK 个人 | 193.87.1.47:443
-  - 084 | 356ms | 纯净0 | 🇺🇸US 个人 | 103.7.139.158:8088
-  - 085 | 362ms | 纯净0 | 🇫🇷FR 个人 | 🇫🇷 法国 / FRA 2
-  - 086 | 369ms | 纯净0 | 🇺🇸US 个人 | 73.97.247.195:443
-  - 087 | 372ms | 纯净0 | 🇫🇷FR 个人 | vless-2113194093
-  - 088 | 376ms | 纯净0 | 🇫🇷FR 个人 | [free18#163] 🇩🇪_德国 (50)
-  - 089 | 380ms | 纯净0 | 🇫🇷FR 个人 | 82.64.255.151:443
-  - 090 | 386ms | 纯净0 | 🇫🇷FR 个人 | 82.66.235.221:443
-  - 091 | 386ms | 纯净0 | 🇫🇷FR 个人 | FR - zhuhai.uk 02
-  - 092 | 394ms | 纯净0 | 🇮🇹IT 个人 | 195.231.110.164:443
-  - 093 | 398ms | 纯净0 | 🇯🇵JP 个人 | 133.18.200.207:343
-  - 094 | 299ms | 纯净3 | 🇵🇭PH 个人 | 192.82.55.118:1080
-  - 095 | 417ms | 纯净0 | 🇮🇹IT 个人 | 195.231.110.164:8448
-  - 096 | 500ms | 纯净0 | 🇷🇺RU 个人 | 🇷🇺RU_1/205KB/s/R002-260618 [
-  - 097 | 116ms | 纯净11 | 🇭🇰HK 个人 | 🇭🇰_HK_香港_IPV4
-  - 098 | 636ms | 纯净0 | 🇬🇧GB 个人 | 🇬🇧 英国 / GBR
-  - 099 | 478ms | 纯净0 | 🇷🇺RU 机房 | 🇷🇺RU_1/2.5MB/s
-  - 100 | 202ms | 纯净51 | 🇺🇸US 机房 | 061 / 1113ms / 机房 P51 / 🇺🇸US
+  - 001 | 244ms | TW 个人 P8 | 🇹🇼_TW_台湾_IPV4
+  - 002 | 342ms | TW 个人 P8 | 🇹🇼 🇨🇳 台湾 | TWN
+  - 003 | 604ms | TW 个人 P8 | 🇹🇼TW_3|2.6MB/s
+  - 004 | 820ms | TW 个人 P8 | 🇹🇼_TW_台湾_IPV4 (2)
+  - 005 | 445ms | 个人 P8 | 025 | 191ms | 纯净40 | 🇲🇾MY 个人 | 58.26.247.226:443
+  - '006 | 656ms | 个人 P8 | 002 | 194ms | 纯净3 | 🇻🇳VN 个人 | 005 / 679ms / 个人 P3 / '
+  - '007 | 736ms | 个人 P8 | 044 | 195ms | 纯净31 | 🇻🇳VN 机房 | 041 / 627ms / 机房 P32 '
+  - 008 | 873ms | 个人 P8 | 079 | 228ms | 纯净0 | 🇮🇳IN 个人 | 103.1.100.17:443
+  - 009 | 1143ms | 个人 P8 | 024 | 247ms | 纯净38 | 🇮🇳IN 个人 | 161.248.65.133:443
+  - 010 | 1151ms | 个人 P8 | 048 | 265ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.117:443
+  - 011 | 1161ms | 个人 P8 | 054 | 280ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.124:443
+  - 012 | 1167ms | 个人 P8 | 097 | 116ms | 纯净11 | 🇭🇰HK 个人 | 🇭🇰_HK_香港_IPV4
+  - 013 | 1184ms | 个人 P8 | 056 | 286ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.113:443
+  - 014 | 1195ms | 个人 P8 | 051 | 275ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.120:443
+  - 015 | 1223ms | 个人 P8 | 052 | 275ms | 纯净35 | 🇺🇸US 机房 | 142.0.133.178:443
+  - 016 | 1231ms | 个人 P8 | 057 | 322ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.114:443
+  - 017 | 1316ms | 个人 P8 | 020 | 1107ms | 纯净25 | 🇮🇹IT 机房 | 138.66.65.52:443
+  - 018 | 1317ms | 个人 P8 | 053 | 278ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.123:443
+  - 019 | 1321ms | 个人 P8 | 060 | 145ms | 纯净49 | 🇺🇸US 机房 | 056 / 1559ms / 机房 P49
+  - 020 | 1344ms | 个人 P8 | 050 | 270ms | 纯净35 | 🇺🇸US 机房 | 142.0.133.176:443
+  - 021 | 1349ms | 个人 P8 | 055 | 284ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.121:443
+  - 022 | 1367ms | 个人 P8 | 049 | 268ms | 纯净35 | 🇺🇸US 机房 | 142.0.133.177:443
+  - 023 | 1378ms | 个人 P8 | 031 | 442ms | 纯净39 | 🇮🇹IT 个人 | 83.103.36.213:443
+  - 024 | 1462ms | 个人 P8 | 欧盟+V2CROSS.COM
+  - 025 | 1506ms | 个人 P8 | 🇺🇸US_15|1.5MB/s
+  - 026 | 1532ms | 个人 P8 | 004 | 415ms | 纯净5 | 🇮🇹IT 个人 | 93.63.43.131:443
+  - 027 | 1642ms | 个人 P8 | 022 | 379ms | 纯净30 | 🇮🇱IL 个人 | 006 / 1630ms / 个人 P31
+  - 028 | 1661ms | 个人 P8 | 047 | 236ms | 纯净33 | 🇺🇸US 机房 | 104.36.250.217:443
+  - 029 | 1672ms | 个人 P8 | 塞浦路斯(mibei77.com 米贝节点分享) (3)
+  - 030 | 1710ms | 个人 P8 | 018 | 420ms | 纯净25 | 🇮🇹IT 机房 | 138.66.66.136:443
+  - 031 | 1730ms | 个人 P8 | 006 | 687ms | 纯净18 | 🇮🇱IL 个人 | 62.90.77.30:443
+  - 032 | 1731ms | 个人 P8 | 061 | 390ms | 纯净44 | 🇵🇹PT 机房 | 94.126.171.252:443
+  - 033 | 1782ms | 个人 P8 | 019 | 427ms | 纯净25 | 🇮🇹IT 机房 | 138.66.66.229:443
+  - 034 | 1794ms | 个人 P8 | 028 | 387ms | 纯净38 | 🇮🇳IN 个人 | 161.248.64.25:443
+  - 035 | 1804ms | 个人 P8 | 007 | 287ms | 纯净10 | 🇺🇸US 机房 | 138.108.28.48:443
+  - 036 | 1915ms | 个人 P8 | 027 | 374ms | 纯净37 | 🇨🇿CZ 个人 | 193.35.104.196:443
+  - 037 | 1943ms | 个人 P8 | 013 | 292ms | 纯净19 | 🇺🇸US 机房 | 128.84.46.176:443
+  - 038 | 1985ms | 个人 P8 | 030 | 372ms | 纯净41 | 🇨🇼CW 个人 | 190.112.224.179:443
+  - 039 | 2004ms | 个人 P8 | 021 | 343ms | 纯净28 | 🇺🇸US 个人 | 007 / 3025ms / 个人 P55
+  - 040 | 2106ms | 个人 P8 | 033 | 397ms | 纯净43 | 🇨🇱CL 个人 | 152.230.28.131:8081
+  - 041 | 2129ms | 个人 P8 | 035 | 288ms | 纯净47 | 🇺🇸US 个人 | 70.91.247.164:8443
+  - 042 | 2149ms | 个人 P8 | 015 | 367ms | 纯净20 | 🇫🇷FR 机房 | 147.210.214.60:443
+  - 043 | 2679ms | 个人 P8 | 034 | 347ms | 纯净44 | 🇸🇰SK 个人 | 195.80.165.154:443
+  - 044 | 2811ms | 个人 P8 | 038 | 421ms | 纯净46 | 🇫🇷FR 个人 | 83.172.143.53:4443
+  - 045 | 3142ms | 个人 P8 | 008 | 481ms | 纯净6 | 🇿🇦ZA 机房 | 196.21.187.115:443
+  - 046 | 3619ms | 个人 P8 | 039 | 330ms | 纯净49 | 🇺🇸US 个人 | US - zhuhai.uk 15
+  - 047 | 2126ms | 个人 P16 | 037 | 359ms | 纯净48 | 🇺🇸US 个人 | 166.143.240.79:9443
+  - 048 | 2408ms | 个人 P16 | 005 | 673ms | 纯净4 | 🇺🇸US 个人 | 166.141.149.232:9443
+  - 049 | 963ms | 机房 P42 | 🇳🇱 荷兰 | NLD 5
+  - 050 | 1213ms | 机房 P42 | 🇳🇱 荷兰 | NLD 6
+  - 051 | 1396ms | 机房 P42 | 🇳🇱 荷兰 | NLD 2
+  - 052 | 1402ms | 机房 P42 | 🇪🇪 爱沙尼亚 | EST
+  - '053 | 1406ms | 机房 P42 | 🇳🇱[www.v2nodes.com] vless-NL-1... #2'
+  - 054 | 1441ms | 机房 P42 | 巴西 004
+  - 055 | 1481ms | 机房 P42 | 026 | 353ms | 纯净36 | 🇬🇧GB 个人 | 152.71.251.13:443
+  - 056 | 1546ms | 机房 P42 | 🇳🇱 荷兰 | NLD 3
+  - 057 | 1666ms | 机房 P42 | 012 | 187ms | 纯净22 | 🇹🇭TH 机房 | 028 / 1609ms / 机房 P22
+  - 058 | 3438ms | 机房 P42 | 英国 049
+  - 059 | 3801ms | 机房 P42 | 英国 057
+  - 060 | 4790ms | 机房 P42 | 🇩🇪 德国 | DEU 7
+  - 061 | 584ms | 机房 P78 | 🇯🇵JP_2|3.1MB/s
+  - 062 | 591ms | 机房 P78 | 077 | 109ms | 纯净0 | 🇭🇰HK 个人 | HK - zhuhai.uk 02
+  - 063 | 595ms | 机房 P78 | 078 | 136ms | 纯净0 | 🇯🇵JP 个人 | 14.137.237.91:443
+  - 064 | 610ms | 机房 P78 | HK - zhuhai.uk
+  - 065 | 622ms | 机房 P78 | 🇺🇸US_12|3.5MB/s
+  - 066 | 656ms | 机房 P78 | 🇹🇭TH_1|2.0MB/s
+  - 067 | 1028ms | 机房 P78 | 🇺🇸US_12|284KB/s|R002-260618 [b8a3c5c15c6f]
+  - 068 | 1038ms | 机房 P78 | 080 | 309ms | 纯净0 | 🇳🇱NL 个人 | 149.210.158.107:5001
+  - 069 | 1072ms | 机房 P78 | US_speednode_0027
+  - 070 | 1115ms | 机房 P78 | 076 | 373ms | 纯净50 | 🇫🇷FR 机房 | 059 / 1217ms / 机房 P50
+  - 071 | 1116ms | 机房 P78 | 🇩🇪DE_11|2.4MB/s
+  - 072 | 1143ms | 机房 P78 | US - zhuhai.uk 09
+  - 073 | 1156ms | 机房 P78 | 074 | 371ms | 纯净50 | 🇫🇷FR 机房 | 057 / 1113ms / 机房 P50
+  - 074 | 1157ms | 机房 P78 | 064 | 350ms | 纯净47 | 🇳🇱NL 机房 | 047 / 1157ms / 机房 P47
+  - 075 | 1164ms | 机房 P78 | 063 | 344ms | 纯净47 | 🇳🇱NL 机房 | 094 / 1169ms / 机房 P47
+  - 076 | 1166ms | 机房 P78 | 059 | 338ms | 纯净41 | 🇳🇱NL 机房 | 044 / 1280ms / 机房 P41
+  - 077 | 1170ms | 机房 P78 | 🇩🇪DE_3|3.6MB/s
+  - 078 | 1179ms | 机房 P78 | 🇺🇸US_7|3.2MB/s
+  - 079 | 1218ms | 机房 P78 | 070 | 331ms | 纯净49 | 🇳🇱NL 机房 | 095 / 1089ms / 机房 P49
+  - 080 | 1266ms | 机房 P78 | 100 | 202ms | 纯净51 | 🇺🇸US 机房 | 061 / 1113ms / 机房 P51
+  - 081 | 1274ms | 机房 P78 | 🇷🇺 俄罗斯 | RUS
+  - 082 | 1281ms | 机房 P78 | 🇺🇸US_6|307KB/s [518e0351a46f]
+  - 083 | 1286ms | 机房 P78 | 095 | 417ms | 纯净0 | 🇮🇹IT 个人 | 195.231.110.164:8448
+  - 084 | 1296ms | 机房 P78 | FR_speednode_0007
+  - 085 | 1297ms | 机房 P78 | 🇷🇴RO_3|123KB/s|P002-260618 [9abd31395353]
+  - 086 | 1338ms | 机房 P78 | NL_speednode_0015
+  - 087 | 1344ms | 机房 P78 | 🇷🇴RO_2|1.8MB/s
+  - 088 | 1352ms | 机房 P78 | NL_speednode_0016
+  - 089 | 1353ms | 机房 P78 | 089 | 380ms | 纯净0 | 🇫🇷FR 个人 | 82.64.255.151:443
+  - 090 | 1366ms | 机房 P78 | 090 | 386ms | 纯净0 | 🇫🇷FR 个人 | 82.66.235.221:443
+  - 091 | 1375ms | 机房 P78 | NL_speednode_0019
+  - 092 | 1379ms | 机房 P78 | NL_speednode_0020
+  - 093 | 1381ms | 机房 P78 | DK_speednode_0006
+  - '094 | 1382ms | 机房 P78 | 🇳🇱 荷兰 | NLD #3'
+  - 095 | 1386ms | 机房 P78 | 072 | 381ms | 纯净48 | 🇳🇱NL 机房 | 052 / 1350ms / 机房 P48
+  - 096 | 1396ms | 机房 P78 | 068 | 359ms | 纯净48 | 🇩🇪DE 机房 | 053 / 1420ms / 机房 P48
+  - 097 | 1404ms | 机房 P78 | 🇳🇱NL_4|2.4MB/s|P002-260618 [5d22a4a266cd]
+  - 098 | 996ms | 机房 P78 | 🇩🇪[www.v2nodes.com] ss-DE-1624...
+  - 099 | 1409ms | 机房 P78 | RO_speednode_0024
+  - 100 | 1414ms | 机房 P78 | 🇳🇱NL_13|3.6MB/s
 - name: GLOBAL
   type: select
   proxies:
   - 低风险IP
-  - PROXY
   - TW个人节点
   - 个人节点
   - 机房节点
   - AUTO-FASTEST
+  - PROXY
   - DIRECT
-  - 001 | 901ms | 纯净38 | 🇹🇼TW TW个人 | TW - zhuhai.uk
-  - 002 | 194ms | 纯净3 | 🇻🇳VN 个人 | 005 / 679ms / 个人 P3 / seed6
-  - 003 | 122ms | 纯净8 | 🇭🇰HK 个人 | 🇭🇰_HK_香港_IPV4 (2)
-  - 004 | 415ms | 纯净5 | 🇮🇹IT 个人 | 93.63.43.131:443
-  - 005 | 673ms | 纯净4 | 🇺🇸US 个人 | 166.141.149.232:9443
-  - 006 | 687ms | 纯净18 | 🇮🇱IL 个人 | 62.90.77.30:443
-  - 007 | 287ms | 纯净10 | 🇺🇸US 机房 | 138.108.28.48:443
-  - 008 | 481ms | 纯净6 | 🇿🇦ZA 机房 | 196.21.187.115:443
-  - 009 | 135ms | 纯净16 | 🇯🇵JP 机房 | 027 / 2258ms / 机房 P16 / seed
-  - 010 | 152ms | 纯净19 | 🇯🇵JP 机房 | [AutoMerge#049] 🇯🇵JP_3/2.9MB
-  - 011 | 530ms | 纯净12 | 🇫🇷FR 机房 | 026 / 1994ms / 机房 P12 / seed
-  - 012 | 187ms | 纯净22 | 🇹🇭TH 机房 | 028 / 1609ms / 机房 P22 / seed
-  - 013 | 292ms | 纯净19 | 🇺🇸US 机房 | 128.84.46.176:443
-  - 014 | 284ms | 纯净22 | 🇺🇸US 机房 | 🇺🇸_US_美国_IPV4 (2)
-  - 015 | 367ms | 纯净20 | 🇫🇷FR 机房 | 147.210.214.60:443
-  - 016 | 319ms | 纯净22 | 🇺🇸US 机房 | 🇺🇸_US_美国_IPV4 (3)
-  - 017 | 275ms | 纯净24 | 🇺🇸US 机房 | 23.161.192.49:9443
-  - 018 | 420ms | 纯净25 | 🇮🇹IT 机房 | 138.66.66.136:443
-  - 019 | 427ms | 纯净25 | 🇮🇹IT 机房 | 138.66.66.229:443
-  - 020 | 1107ms | 纯净25 | 🇮🇹IT 机房 | 138.66.65.52:443
-  - 021 | 343ms | 纯净28 | 🇺🇸US 个人 | 007 / 3025ms / 个人 P55 / seed
-  - 022 | 379ms | 纯净30 | 🇮🇱IL 个人 | 006 / 1630ms / 个人 P31 / seed
-  - 023 | 401ms | 纯净32 | 🇸🇰SK 个人 | 195.146.134.204:443
-  - 024 | 247ms | 纯净38 | 🇮🇳IN 个人 | 161.248.65.133:443
-  - 025 | 191ms | 纯净40 | 🇲🇾MY 个人 | 58.26.247.226:443
-  - 026 | 353ms | 纯净36 | 🇬🇧GB 个人 | 152.71.251.13:443
-  - 027 | 374ms | 纯净37 | 🇨🇿CZ 个人 | 193.35.104.196:443
-  - 028 | 387ms | 纯净38 | 🇮🇳IN 个人 | 161.248.64.25:443
-  - 029 | 218ms | 纯净45 | 🇮🇳IN 个人 | 203.193.169.112:443
-  - 030 | 372ms | 纯净41 | 🇨🇼CW 个人 | 190.112.224.179:443
-  - 031 | 442ms | 纯净39 | 🇮🇹IT 个人 | 83.103.36.213:443
-  - 032 | 233ms | 纯净45 | 🇮🇳IN 个人 | 14.99.141.239:443
-  - 033 | 397ms | 纯净43 | 🇨🇱CL 个人 | 152.230.28.131:8081
-  - 034 | 347ms | 纯净44 | 🇸🇰SK 个人 | 195.80.165.154:443
-  - 035 | 288ms | 纯净47 | 🇺🇸US 个人 | 70.91.247.164:8443
-  - 036 | 376ms | 纯净45 | 🇺🇸US 个人 | 107.91.88.249:8443
-  - 037 | 359ms | 纯净48 | 🇺🇸US 个人 | 166.143.240.79:9443
-  - 038 | 421ms | 纯净46 | 🇫🇷FR 个人 | 83.172.143.53:4443
-  - 039 | 330ms | 纯净49 | 🇺🇸US 个人 | US - zhuhai.uk 15
-  - 040 | 387ms | 纯净50 | 🇵🇱PL 个人 | 185.96.121.243:9443
-  - 041 | 498ms | 纯净48 | 🇵🇾PY 个人 | 181.126.49.38:443
-  - 042 | 717ms | 纯净44 | 🇺🇸US 个人 | US - zhuhai.uk 13
-  - 043 | 567ms | 纯净50 | 🇺🇸US 个人 | 107.91.88.6:8443
-  - '044 | 195ms | 纯净31 | 🇻🇳VN 机房 | 041 / 627ms / 机房 P32 / VN - '
-  - 045 | 203ms | 纯净31 | 🇯🇵JP 机房 | JP - zhuhai.uk 02
-  - 046 | 95ms | 纯净35 | 🇹🇼TW 机房 | 🇹🇼TW_3/211KB/s/M003-260806 [
-  - 047 | 236ms | 纯净33 | 🇺🇸US 机房 | 104.36.250.217:443
-  - 048 | 265ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.117:443
-  - 049 | 268ms | 纯净35 | 🇺🇸US 机房 | 142.0.133.177:443
-  - 050 | 270ms | 纯净35 | 🇺🇸US 机房 | 142.0.133.176:443
-  - 051 | 275ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.120:443
-  - 052 | 275ms | 纯净35 | 🇺🇸US 机房 | 142.0.133.178:443
-  - 053 | 278ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.123:443
-  - 054 | 280ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.124:443
-  - 055 | 284ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.121:443
-  - 056 | 286ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.113:443
-  - 057 | 322ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.114:443
-  - 058 | 212ms | 纯净41 | 🇺🇸US 机房 | 104.222.242.132:20025
-  - 059 | 338ms | 纯净41 | 🇳🇱NL 机房 | 044 / 1280ms / 机房 P41 / seed
-  - 060 | 145ms | 纯净49 | 🇺🇸US 机房 | 056 / 1559ms / 机房 P49 / 🇺🇸US
-  - 061 | 390ms | 纯净44 | 🇵🇹PT 机房 | 94.126.171.252:443
-  - 062 | 686ms | 纯净36 | 🇬🇧GB 机房 | [free18#255] 🇦🇪_阿拉伯联合酋长国 (3)
-  - 063 | 344ms | 纯净47 | 🇳🇱NL 机房 | 094 / 1169ms / 机房 P47 / seed
-  - 064 | 350ms | 纯净47 | 🇳🇱NL 机房 | 047 / 1157ms / 机房 P47 / seed
-  - 065 | 377ms | 纯净46 | 🇮🇹IT 机房 | 45.155.68.139:443
-  - 066 | 362ms | 纯净47 | 🇩🇪DE 机房 | 048 / 1508ms / 机房 P47 / seed
-  - 067 | 323ms | 纯净49 | 🇳🇱NL 机房 | 45.154.87.148:1443
-  - 068 | 359ms | 纯净48 | 🇩🇪DE 机房 | 053 / 1420ms / 机房 P48 / seed
-  - 069 | 325ms | 纯净49 | 🇳🇱NL 机房 | 45.91.209.243:1443
-  - 070 | 331ms | 纯净49 | 🇳🇱NL 机房 | 095 / 1089ms / 机房 P49 / seed
-  - 071 | 325ms | 纯净50 | 🇳🇱NL 机房 | 45.152.211.206:443
-  - 072 | 381ms | 纯净48 | 🇳🇱NL 机房 | 052 / 1350ms / 机房 P48 / seed
-  - 073 | 396ms | 纯净49 | 🇳🇱NL 机房 | 055 / 1375ms / 机房 P49 / seed
-  - 074 | 371ms | 纯净50 | 🇫🇷FR 机房 | 057 / 1113ms / 机房 P50 / seed
-  - 075 | 372ms | 纯净50 | 🇳🇱NL 机房 | 060 / 1396ms / 机房 P50 / NL_s
-  - 076 | 373ms | 纯净50 | 🇫🇷FR 机房 | 059 / 1217ms / 机房 P50 / seed
-  - 077 | 109ms | 纯净0 | 🇭🇰HK 个人 | HK - zhuhai.uk 02
-  - 078 | 136ms | 纯净0 | 🇯🇵JP 个人 | 14.137.237.91:443
-  - 079 | 228ms | 纯净0 | 🇮🇳IN 个人 | 103.1.100.17:443
-  - 080 | 309ms | 纯净0 | 🇳🇱NL 个人 | 149.210.158.107:5001
-  - 081 | 334ms | 纯净0 | 🇸🇰SK 个人 | 193.87.1.71:443
-  - 082 | 336ms | 纯净0 | 🇨🇿CZ 个人 | 176.102.64.4:443
-  - 083 | 341ms | 纯净0 | 🇸🇰SK 个人 | 193.87.1.47:443
-  - 084 | 356ms | 纯净0 | 🇺🇸US 个人 | 103.7.139.158:8088
-  - 085 | 362ms | 纯净0 | 🇫🇷FR 个人 | 🇫🇷 法国 / FRA 2
-  - 086 | 369ms | 纯净0 | 🇺🇸US 个人 | 73.97.247.195:443
-  - 087 | 372ms | 纯净0 | 🇫🇷FR 个人 | vless-2113194093
-  - 088 | 376ms | 纯净0 | 🇫🇷FR 个人 | [free18#163] 🇩🇪_德国 (50)
-  - 089 | 380ms | 纯净0 | 🇫🇷FR 个人 | 82.64.255.151:443
-  - 090 | 386ms | 纯净0 | 🇫🇷FR 个人 | 82.66.235.221:443
-  - 091 | 386ms | 纯净0 | 🇫🇷FR 个人 | FR - zhuhai.uk 02
-  - 092 | 394ms | 纯净0 | 🇮🇹IT 个人 | 195.231.110.164:443
-  - 093 | 398ms | 纯净0 | 🇯🇵JP 个人 | 133.18.200.207:343
-  - 094 | 299ms | 纯净3 | 🇵🇭PH 个人 | 192.82.55.118:1080
-  - 095 | 417ms | 纯净0 | 🇮🇹IT 个人 | 195.231.110.164:8448
-  - 096 | 500ms | 纯净0 | 🇷🇺RU 个人 | 🇷🇺RU_1/205KB/s/R002-260618 [
-  - 097 | 116ms | 纯净11 | 🇭🇰HK 个人 | 🇭🇰_HK_香港_IPV4
-  - 098 | 636ms | 纯净0 | 🇬🇧GB 个人 | 🇬🇧 英国 / GBR
-  - 099 | 478ms | 纯净0 | 🇷🇺RU 机房 | 🇷🇺RU_1/2.5MB/s
-  - 100 | 202ms | 纯净51 | 🇺🇸US 机房 | 061 / 1113ms / 机房 P51 / 🇺🇸US
+  - 001 | 244ms | TW 个人 P8 | 🇹🇼_TW_台湾_IPV4
+  - 002 | 342ms | TW 个人 P8 | 🇹🇼 🇨🇳 台湾 | TWN
+  - 003 | 604ms | TW 个人 P8 | 🇹🇼TW_3|2.6MB/s
+  - 004 | 820ms | TW 个人 P8 | 🇹🇼_TW_台湾_IPV4 (2)
+  - 005 | 445ms | 个人 P8 | 025 | 191ms | 纯净40 | 🇲🇾MY 个人 | 58.26.247.226:443
+  - '006 | 656ms | 个人 P8 | 002 | 194ms | 纯净3 | 🇻🇳VN 个人 | 005 / 679ms / 个人 P3 / '
+  - '007 | 736ms | 个人 P8 | 044 | 195ms | 纯净31 | 🇻🇳VN 机房 | 041 / 627ms / 机房 P32 '
+  - 008 | 873ms | 个人 P8 | 079 | 228ms | 纯净0 | 🇮🇳IN 个人 | 103.1.100.17:443
+  - 009 | 1143ms | 个人 P8 | 024 | 247ms | 纯净38 | 🇮🇳IN 个人 | 161.248.65.133:443
+  - 010 | 1151ms | 个人 P8 | 048 | 265ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.117:443
+  - 011 | 1161ms | 个人 P8 | 054 | 280ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.124:443
+  - 012 | 1167ms | 个人 P8 | 097 | 116ms | 纯净11 | 🇭🇰HK 个人 | 🇭🇰_HK_香港_IPV4
+  - 013 | 1184ms | 个人 P8 | 056 | 286ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.113:443
+  - 014 | 1195ms | 个人 P8 | 051 | 275ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.120:443
+  - 015 | 1223ms | 个人 P8 | 052 | 275ms | 纯净35 | 🇺🇸US 机房 | 142.0.133.178:443
+  - 016 | 1231ms | 个人 P8 | 057 | 322ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.114:443
+  - 017 | 1316ms | 个人 P8 | 020 | 1107ms | 纯净25 | 🇮🇹IT 机房 | 138.66.65.52:443
+  - 018 | 1317ms | 个人 P8 | 053 | 278ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.123:443
+  - 019 | 1321ms | 个人 P8 | 060 | 145ms | 纯净49 | 🇺🇸US 机房 | 056 / 1559ms / 机房 P49
+  - 020 | 1344ms | 个人 P8 | 050 | 270ms | 纯净35 | 🇺🇸US 机房 | 142.0.133.176:443
+  - 021 | 1349ms | 个人 P8 | 055 | 284ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.121:443
+  - 022 | 1367ms | 个人 P8 | 049 | 268ms | 纯净35 | 🇺🇸US 机房 | 142.0.133.177:443
+  - 023 | 1378ms | 个人 P8 | 031 | 442ms | 纯净39 | 🇮🇹IT 个人 | 83.103.36.213:443
+  - 024 | 1462ms | 个人 P8 | 欧盟+V2CROSS.COM
+  - 025 | 1506ms | 个人 P8 | 🇺🇸US_15|1.5MB/s
+  - 026 | 1532ms | 个人 P8 | 004 | 415ms | 纯净5 | 🇮🇹IT 个人 | 93.63.43.131:443
+  - 027 | 1642ms | 个人 P8 | 022 | 379ms | 纯净30 | 🇮🇱IL 个人 | 006 / 1630ms / 个人 P31
+  - 028 | 1661ms | 个人 P8 | 047 | 236ms | 纯净33 | 🇺🇸US 机房 | 104.36.250.217:443
+  - 029 | 1672ms | 个人 P8 | 塞浦路斯(mibei77.com 米贝节点分享) (3)
+  - 030 | 1710ms | 个人 P8 | 018 | 420ms | 纯净25 | 🇮🇹IT 机房 | 138.66.66.136:443
+  - 031 | 1730ms | 个人 P8 | 006 | 687ms | 纯净18 | 🇮🇱IL 个人 | 62.90.77.30:443
+  - 032 | 1731ms | 个人 P8 | 061 | 390ms | 纯净44 | 🇵🇹PT 机房 | 94.126.171.252:443
+  - 033 | 1782ms | 个人 P8 | 019 | 427ms | 纯净25 | 🇮🇹IT 机房 | 138.66.66.229:443
+  - 034 | 1794ms | 个人 P8 | 028 | 387ms | 纯净38 | 🇮🇳IN 个人 | 161.248.64.25:443
+  - 035 | 1804ms | 个人 P8 | 007 | 287ms | 纯净10 | 🇺🇸US 机房 | 138.108.28.48:443
+  - 036 | 1915ms | 个人 P8 | 027 | 374ms | 纯净37 | 🇨🇿CZ 个人 | 193.35.104.196:443
+  - 037 | 1943ms | 个人 P8 | 013 | 292ms | 纯净19 | 🇺🇸US 机房 | 128.84.46.176:443
+  - 038 | 1985ms | 个人 P8 | 030 | 372ms | 纯净41 | 🇨🇼CW 个人 | 190.112.224.179:443
+  - 039 | 2004ms | 个人 P8 | 021 | 343ms | 纯净28 | 🇺🇸US 个人 | 007 / 3025ms / 个人 P55
+  - 040 | 2106ms | 个人 P8 | 033 | 397ms | 纯净43 | 🇨🇱CL 个人 | 152.230.28.131:8081
+  - 041 | 2129ms | 个人 P8 | 035 | 288ms | 纯净47 | 🇺🇸US 个人 | 70.91.247.164:8443
+  - 042 | 2149ms | 个人 P8 | 015 | 367ms | 纯净20 | 🇫🇷FR 机房 | 147.210.214.60:443
+  - 043 | 2679ms | 个人 P8 | 034 | 347ms | 纯净44 | 🇸🇰SK 个人 | 195.80.165.154:443
+  - 044 | 2811ms | 个人 P8 | 038 | 421ms | 纯净46 | 🇫🇷FR 个人 | 83.172.143.53:4443
+  - 045 | 3142ms | 个人 P8 | 008 | 481ms | 纯净6 | 🇿🇦ZA 机房 | 196.21.187.115:443
+  - 046 | 3619ms | 个人 P8 | 039 | 330ms | 纯净49 | 🇺🇸US 个人 | US - zhuhai.uk 15
+  - 047 | 2126ms | 个人 P16 | 037 | 359ms | 纯净48 | 🇺🇸US 个人 | 166.143.240.79:9443
+  - 048 | 2408ms | 个人 P16 | 005 | 673ms | 纯净4 | 🇺🇸US 个人 | 166.141.149.232:9443
+  - 049 | 963ms | 机房 P42 | 🇳🇱 荷兰 | NLD 5
+  - 050 | 1213ms | 机房 P42 | 🇳🇱 荷兰 | NLD 6
+  - 051 | 1396ms | 机房 P42 | 🇳🇱 荷兰 | NLD 2
+  - 052 | 1402ms | 机房 P42 | 🇪🇪 爱沙尼亚 | EST
+  - '053 | 1406ms | 机房 P42 | 🇳🇱[www.v2nodes.com] vless-NL-1... #2'
+  - 054 | 1441ms | 机房 P42 | 巴西 004
+  - 055 | 1481ms | 机房 P42 | 026 | 353ms | 纯净36 | 🇬🇧GB 个人 | 152.71.251.13:443
+  - 056 | 1546ms | 机房 P42 | 🇳🇱 荷兰 | NLD 3
+  - 057 | 1666ms | 机房 P42 | 012 | 187ms | 纯净22 | 🇹🇭TH 机房 | 028 / 1609ms / 机房 P22
+  - 058 | 3438ms | 机房 P42 | 英国 049
+  - 059 | 3801ms | 机房 P42 | 英国 057
+  - 060 | 4790ms | 机房 P42 | 🇩🇪 德国 | DEU 7
+  - 061 | 584ms | 机房 P78 | 🇯🇵JP_2|3.1MB/s
+  - 062 | 591ms | 机房 P78 | 077 | 109ms | 纯净0 | 🇭🇰HK 个人 | HK - zhuhai.uk 02
+  - 063 | 595ms | 机房 P78 | 078 | 136ms | 纯净0 | 🇯🇵JP 个人 | 14.137.237.91:443
+  - 064 | 610ms | 机房 P78 | HK - zhuhai.uk
+  - 065 | 622ms | 机房 P78 | 🇺🇸US_12|3.5MB/s
+  - 066 | 656ms | 机房 P78 | 🇹🇭TH_1|2.0MB/s
+  - 067 | 1028ms | 机房 P78 | 🇺🇸US_12|284KB/s|R002-260618 [b8a3c5c15c6f]
+  - 068 | 1038ms | 机房 P78 | 080 | 309ms | 纯净0 | 🇳🇱NL 个人 | 149.210.158.107:5001
+  - 069 | 1072ms | 机房 P78 | US_speednode_0027
+  - 070 | 1115ms | 机房 P78 | 076 | 373ms | 纯净50 | 🇫🇷FR 机房 | 059 / 1217ms / 机房 P50
+  - 071 | 1116ms | 机房 P78 | 🇩🇪DE_11|2.4MB/s
+  - 072 | 1143ms | 机房 P78 | US - zhuhai.uk 09
+  - 073 | 1156ms | 机房 P78 | 074 | 371ms | 纯净50 | 🇫🇷FR 机房 | 057 / 1113ms / 机房 P50
+  - 074 | 1157ms | 机房 P78 | 064 | 350ms | 纯净47 | 🇳🇱NL 机房 | 047 / 1157ms / 机房 P47
+  - 075 | 1164ms | 机房 P78 | 063 | 344ms | 纯净47 | 🇳🇱NL 机房 | 094 / 1169ms / 机房 P47
+  - 076 | 1166ms | 机房 P78 | 059 | 338ms | 纯净41 | 🇳🇱NL 机房 | 044 / 1280ms / 机房 P41
+  - 077 | 1170ms | 机房 P78 | 🇩🇪DE_3|3.6MB/s
+  - 078 | 1179ms | 机房 P78 | 🇺🇸US_7|3.2MB/s
+  - 079 | 1218ms | 机房 P78 | 070 | 331ms | 纯净49 | 🇳🇱NL 机房 | 095 / 1089ms / 机房 P49
+  - 080 | 1266ms | 机房 P78 | 100 | 202ms | 纯净51 | 🇺🇸US 机房 | 061 / 1113ms / 机房 P51
+  - 081 | 1274ms | 机房 P78 | 🇷🇺 俄罗斯 | RUS
+  - 082 | 1281ms | 机房 P78 | 🇺🇸US_6|307KB/s [518e0351a46f]
+  - 083 | 1286ms | 机房 P78 | 095 | 417ms | 纯净0 | 🇮🇹IT 个人 | 195.231.110.164:8448
+  - 084 | 1296ms | 机房 P78 | FR_speednode_0007
+  - 085 | 1297ms | 机房 P78 | 🇷🇴RO_3|123KB/s|P002-260618 [9abd31395353]
+  - 086 | 1338ms | 机房 P78 | NL_speednode_0015
+  - 087 | 1344ms | 机房 P78 | 🇷🇴RO_2|1.8MB/s
+  - 088 | 1352ms | 机房 P78 | NL_speednode_0016
+  - 089 | 1353ms | 机房 P78 | 089 | 380ms | 纯净0 | 🇫🇷FR 个人 | 82.64.255.151:443
+  - 090 | 1366ms | 机房 P78 | 090 | 386ms | 纯净0 | 🇫🇷FR 个人 | 82.66.235.221:443
+  - 091 | 1375ms | 机房 P78 | NL_speednode_0019
+  - 092 | 1379ms | 机房 P78 | NL_speednode_0020
+  - 093 | 1381ms | 机房 P78 | DK_speednode_0006
+  - '094 | 1382ms | 机房 P78 | 🇳🇱 荷兰 | NLD #3'
+  - 095 | 1386ms | 机房 P78 | 072 | 381ms | 纯净48 | 🇳🇱NL 机房 | 052 / 1350ms / 机房 P48
+  - 096 | 1396ms | 机房 P78 | 068 | 359ms | 纯净48 | 🇩🇪DE 机房 | 053 / 1420ms / 机房 P48
+  - 097 | 1404ms | 机房 P78 | 🇳🇱NL_4|2.4MB/s|P002-260618 [5d22a4a266cd]
+  - 098 | 996ms | 机房 P78 | 🇩🇪[www.v2nodes.com] ss-DE-1624...
+  - 099 | 1409ms | 机房 P78 | RO_speednode_0024
+  - 100 | 1414ms | 机房 P78 | 🇳🇱NL_13|3.6MB/s
 rules:
 - MATCH,PROXY
