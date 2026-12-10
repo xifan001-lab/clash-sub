@@ -1,13 +1,12 @@
 # ============================================================
-#  免费节点订阅  •  100 个节点
-#  生成时间: 2026-12-09 13:21 (UTC)
-#  个人节点（住宅 IP + Google AI Studio 实测可访问）: 40 个
-#  机房节点（AI Studio 实测可访问）: 50 个
-#  备用节点: 10 个
-#  AI 组节点逐个以独立端口验证 aistudio.google.com 返回 200
-#  全部节点经 mihomo 多轮延迟实测
-#  协议: anytls×4, http×21, hysteria2×6, socks5×1, ss×56, trojan×1, vless×11
-#  延迟: 64~559 ms（实测）
+#  免费节点订阅  ·  100 个节点（IP 纯净度检测 + 2 轮延迟实测）
+#  生成时间: 2026-12-10 12:42 (+08:00)
+#  个人节点（住宅 IP）: 52 个，其中 TW 个人节点: 4 个
+#  机房节点: 48 个
+#  纯净度 <= 25 低风险: 52 个；纯净度范围 8 ~ 78（越低越干净）
+#  延迟范围: 204 ~ 4230 ms（2 轮实测，>=2 轮全通过方可入选）
+#  协议: anytls×7, http×67, socks5×9, vless×17
+#  纯净度检测: clash-node-purity-test 口径 + ip-api 出口 IP 风险评分（proxy/hosting/mobile）
 #  安全提醒: 公开免费节点不可信，请勿用于网银/支付/公司系统等敏感场景。
 # ============================================================
 mixed-port: 7890
@@ -18,745 +17,48 @@ ipv6: true
 unified-delay: true
 external-controller: 127.0.0.1:9090
 proxies:
-- name: 001 | 73ms | 个人 🇺🇸 美国 / USA 11
-  server: 72.249.200.68
-  port: 8443
-  type: anytls
-  password: afacef5b14b6e315f63a996d
-  udp: true
+- client-fingerprint: chrome
+  name: 001 | 204ms | TW 个人 P8 | 🇹🇼 🇨🇳 台湾 | TWN
+  password: 0324fbc29561
+  port: 443
+  server: a54ge.df6h451rh.xin
   skip-cert-verify: true
-- name: 002 | 96ms | 个人 seed10
-  server: 23.150.152.38
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 003 | 153ms | 个人 seed12
-  port: 9443
-  server: 38.95.111.226
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 004 | 189ms | 个人 seed4
-  server: 38.121.43.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 005 | 189ms | 个人 seed6
-  server: 38.121.43.225
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 006 | 189ms | 个人 seed3
-  server: 38.121.43.231
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 007 | 193ms | 个人 seed0
-  server: 216.106.178.169
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 008 | 216ms | 个人 seed2
-  server: 38.22.17.219
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 009 | 217ms | 个人 seed5
-  server: 38.22.17.129
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 010 | 262ms | 个人 🪔3@oneclickvpnkeys
-  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
-  port: 443
-  server: 45.139.196.56
-  sni: edge1.oneokser.com
-  tls: false
-  type: hysteria2
-  udp: true
-- name: 011 | 263ms | 个人 🪔2@oneclickvpnkeys
-  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
-  port: 443
-  server: 45.139.196.53
-  sni: us.oneokser.com
-  tls: false
-  type: hysteria2
-  udp: true
-- name: 012 | 263ms | 个人 🪔7@oneclickvpnkeys
-  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
-  port: 443
-  server: 45.139.196.60
-  sni: cache.oneokser.com
-  tls: false
-  type: hysteria2
-  udp: true
-- name: 013 | 269ms | 个人 🪔5@oneclickvpnkeys
-  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
-  port: 443
-  server: 45.139.196.59
-  sni: proxy.oneokser.com
-  tls: false
-  type: hysteria2
-  udp: true
-- name: 014 | 315ms | 个人 seed1
-  type: vless
-  server: 154.40.137.87
-  port: 443
-  uuid: 48b0e993-c3a4-4f7e-a771-36c64095fb0e
-  tls: true
-  servername: www.apple.com
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 6f45-R8BVMbqU6BUjTTw-edUuD-Ec3IFVu9jlL-f-ng
-    short-id: 93923204863bd5bd
-  udp: true
-- name: 015 | 364ms | 个人 🇺🇸 美国 / USA 12
-  server: 82.148.230.249
-  port: 443
-  type: vless
-  uuid: 308e77f3-497c-44e9-bdd7-fef91bde53ac
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: zn1jAkO7M5Uxt0efmijQMBlhYEdiWbI-q-r98hn39U8
-    short-id: ae003b493b7cb759
-  servername: www.apple.com
-  client-fingerprint: safari
-  network: tcp
-  udp: true
-- name: 016 | 374ms | 个人 seed8
-  type: http
-  server: 70.91.247.164
-  port: 8443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-- name: 017 | 385ms | 个人 seed34
-  type: http
-  server: 142.0.139.120
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-- name: 018 | 389ms | 个人 seed33
-  type: http
-  server: 142.0.139.124
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-- name: 019 | 389ms | 个人 seed9
-  password: 75bPoRcB
-  port: 62000
-  server: 216.132.114.27
-  skip-cert-verify: true
-  type: socks5
-  username: JzufiJ62
-  udp: true
-- name: 020 | 395ms | 个人 seed32
-  type: http
-  server: 142.0.139.114
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-- name: 021 | 410ms | 个人 seed28
-  type: http
-  server: 142.0.133.177
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-- name: 022 | 415ms | 个人 seed30
-  type: http
-  server: 142.0.133.176
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-- name: 023 | 418ms | 个人 seed29
-  type: http
-  server: 142.0.139.123
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-- name: 024 | 420ms | 个人 US - zhuhai.uk 02
-  type: http
-  server: 162.244.227.36
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-- name: 025 | 445ms | 个人 seed31
-  type: http
-  server: 142.0.139.117
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-- cipher: aes-256-gcm
-  name: 026 | 446ms | 个人 seed37
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.114.120.221
-  type: ss
-  udp: true
-- name: 027 | 451ms | 个人 seed11
-  type: http
-  server: 128.84.46.176
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-- cipher: aes-256-gcm
-  name: 028 | 461ms | 个人 seed13
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 198.244.202.215
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 029 | 491ms | 个人 🇦🇹[www.v2nodes.com] ss-AT-1614...
-  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
-  port: 8388
-  server: 152.53.1.57
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: '030 | 492ms | 个人 🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.27
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 031 | 493ms | 个人 seed14
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.175
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: '032 | 495ms | 个人 🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.22
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: '033 | 496ms | 个人 🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.189.142
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 034 | 501ms | 个人 🇫🇷[www.v2nodes.com] ss-FR-1615...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.110
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 035 | 503ms | 个人 🇳🇱[www.v2nodes.com] ss-NL-1614...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.241.19.36
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 036 | 509ms | 个人 🇫🇷[www.v2nodes.com] ss-FR-1616...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.162.152.22
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: '037 | 509ms | 个人 🇳🇱[www.v2nodes.com] ss-NL-1614... #1'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.241.19.29
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 038 | 522ms | 个人 🇨🇭[www.v2nodes.com] ss-CH-1616...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.166.88.127
-  type: ss
-  udp: true
-- name: 039 | 545ms | 个人 JP日本(mibei77.com 米贝节点分享)
-  type: vless
-  server: 116.206.93.33
-  port: 443
-  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
-  udp: true
-  tls: true
-  servername: www.apple.com
-  flow: xtls-rprx-vision
-  client-fingerprint: safari
-  reality-opts:
-    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
-    short-id: 9b395e284c122848
-- cipher: aes-256-gcm
-  name: 040 | 559ms | 个人 🇦🇹[www.v2nodes.com] ss-AT-1595...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.110.60.9
-  type: ss
-  udp: true
-- name: 041 | 64ms | 机房 seed39
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 042 | 73ms | 机房 seed40
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 043 | 78ms | 机房 seed78
-  server: 137.184.89.151
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- auth: 2c11e026-9a44-47f4-9232-712c7a5288ce
-  name: 044 | 112ms | 机房 🇺🇸 美国 / USA 6
-  obfs: salamander
-  obfs-password: QDubtywIPbBBrO05cbzysuqjcsQf66JE
-  password: 2c11e026-9a44-47f4-9232-712c7a5288ce
-  port: 8443
-  server: 179.254.186.152
-  skip-cert-verify: true
-  sni: portal-702s5.tokmods.top
-  tls: false
-  type: hysteria2
-  udp: true
-- name: 045 | 125ms | 机房 seed77
-  server: 169.197.142.68
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 046 | 125ms | 机房 seed73
-  server: 95.215.201.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 047 | 136ms | 机房 seed60
-  type: trojan
-  network: ws
-  server: 104.26.7.37
-  port: 443
-  password: d0298536-d670-4045-bbb1-ddd5ea68683e
-  skip-cert-verify: true
-  sni: azadnet-4tt.pages.dev
-  ws-opts:
-    headers:
-      Host: azadnet-4tt.pages.dev
-    path: /azadnet-4tt.pages.dev/?ed=2560&PROT_TYPE=trojan
-  udp: true
-- name: 048 | 136ms | 机房 seed74
-  server: 173.244.56.6
-  port: 443
-  type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- name: 049 | 138ms | 机房 seed76
-  server: 173.244.56.9
-  port: 443
-  type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- name: 050 | 154ms | 机房 seed81
-  type: ss
-  server: 79.110.53.169
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  udp: true
-- name: 051 | 159ms | 机房 seed97
-  type: http
-  server: 138.199.35.202
-  port: 9002
-  tls: true
-  skip-cert-verify: true
-  udp: true
-- name: 052 | 160ms | 机房 US - zhuhai.uk 06
-  type: http
-  server: 138.199.35.219
-  port: 9002
-  username: 'null'
-  password: None
-  tls: true
-  skip-cert-verify: true
-  udp: true
-- name: 053 | 160ms | 机房 seed94
-  port: 9002
-  server: 138.199.35.208
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 054 | 160ms | 机房 seed85
-  password: ''
-  port: 9002
-  server: 138.199.35.203
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-  udp: true
-- name: 055 | 164ms | 机房 seed86
-  port: 9002
-  server: 138.199.35.212
-  skip-cert-verify: true
-  tls: true
-  type: http
-  x-toolall-mihomo: true
-  udp: true
-- name: 056 | 180ms | 机房 seed38
-  server: 38.128.66.32
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 057 | 189ms | 机房 seed54
-  server: 172.111.36.123
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 058 | 199ms | 机房 seed44
-  server: 172.111.38.72
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 059 | 200ms | 机房 seed42
-  server: 38.91.100.39
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 060 | 211ms | 机房 seed57
-  server: 149.40.57.138
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 061 | 214ms | 机房 seed51
-  server: 149.40.57.134
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 062 | 214ms | 机房 seed64
-  server: 149.40.57.133
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 063 | 217ms | 机房 seed53
-  server: 167.88.63.99
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 064 | 219ms | 机房 seed75
-  server: 138.199.42.68
-  port: 8080
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  udp: true
-- name: 065 | 228ms | 机房 seed41
-  server: 193.151.163.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 066 | 235ms | 机房 seed45
-  server: 45.86.51.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 067 | 237ms | 机房 seed43
-  server: 185.230.230.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 068 | 241ms | 机房 ❓Other_2/155KB/s/A004-260618 [a5ed26dec6c6]
-  type: ss
-  server: 15.204.246.107
-  port: 8888
-  cipher: aes-256-gcm
-  password: Y6R9pAtvxxzmGC
-  udp: true
-- name: 069 | 243ms | 机房 seed46
-  server: 198.98.53.130
-  port: 443
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: eDfN7SODQceIOmIAbtJJtK
-  udp: true
-- name: 070 | 244ms | 机房 🇺🇸US-15.204.246.132-0237 / 0.616MB
-  server: 15.204.246.132
-  port: 7307
-  type: ss
-  cipher: aes-256-gcm
-  password: FoOiGlkAA9yPEGP
-  udp: true
-- cipher: aes-256-gcm
-  name: 071 | 245ms | 机房 seed48
-  password: kDWvXYZoTBcGkC4
-  port: 8882
-  server: 51.222.136.236
-  type: ss
-  udp: true
-- name: 072 | 245ms | 机房 seed47
-  server: 138.197.89.234
-  port: 28960
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: DZRy4Q3QH0jUGfKFl2jDCZ
-  udp: true
-- name: 073 | 253ms | 机房 seed50
-  cipher: aes-256-gcm
-  password: itzvpn@321
-  port: 8388
-  server: 192.99.151.230
-  sub_tag: B007-260618
-  type: ss
-  udp: true
-- name: 074 | 259ms | 机房 seed82
-  server: 15.204.233.41
-  port: 8882
-  type: ss
-  cipher: aes-256-gcm
-  password: kDWvXYZoTBcGkC4
-  udp: true
-- name: 075 | 263ms | 机房 seed67
-  server: 193.151.160.9
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 076 | 264ms | 机房 seed68
-  server: 162.251.62.31
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 077 | 264ms | 机房 seed62
-  server: 193.151.160.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 078 | 266ms | 机房 seed65
-  type: ss
-  server: 38.91.107.19
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 079 | 268ms | 机房 seed63
-  server: 38.91.107.188
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 080 | 271ms | 机房 seed80
-  password: 9acefc01-f649-42f8-a09e-9d62414f140b
-  port: 443
-  server: 146.103.102.187
-  sni: docs.blog-forme.ru
-  tls: false
-  type: hysteria2
-  udp: true
-- name: 081 | 275ms | 机房 🇺🇸US_13/782KB/s/R002-260618 [247de453832c]
-  port: 443
-  server: 68.235.56.51
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- name: 082 | 276ms | 机房 seed79
-  server: 84.20.27.183
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 083 | 277ms | 机房 seed71
-  type: vless
-  server: 169.40.42.89
-  port: 443
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  tls: true
-  servername: yahoo.com
-  flow: xtls-rprx-vision
-  client-fingerprint: ios
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-  udp: true
-- name: 084 | 291ms | 机房 🆔ar14n24b 🔒 VL-TCP- ❔ XX 72ms
-  type: vless
-  server: 149.40.57.135
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- cipher: aes-256-gcm
-  name: '085 | 293ms | 机房 🇨🇦[www.v2nodes.com] ss-CA-1546... #1'
-  password: g5MeD6Ft3CWlJId
-  port: 5003
-  server: 51.222.155.32
-  type: ss
-  udp: true
-- name: 086 | 316ms | 机房 seed49
-  server: 137.184.174.93
-  port: 8080
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  udp: true
-- name: 087 | 331ms | 机房 seed61
-  type: vless
-  server: 169.40.42.229
-  port: 443
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  tls: true
-  servername: yahoo.com
-  flow: xtls-rprx-vision
-  client-fingerprint: ios
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-  udp: true
-- name: 088 | 336ms | 机房 seed66
-  type: vless
-  server: 169.40.42.35
-  port: 443
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  tls: true
-  servername: yahoo.com
-  flow: xtls-rprx-vision
-  client-fingerprint: ios
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-  udp: true
-- name: 089 | 339ms | 机房 seed59
-  type: vless
-  server: 169.40.42.168
-  port: 443
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  tls: true
-  servername: yahoo.com
-  flow: xtls-rprx-vision
-  client-fingerprint: ios
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-  udp: true
-- name: 090 | 359ms | 机房 🆔ar14n24b 🔒 VL-TCP- ❔ XX 41ms
-  type: vless
-  server: 47.253.226.114
-  port: 443
-  uuid: 055a1ce8-2a16-4a0d-a2c2-22826c9b2413
-  udp: true
-  tls: true
-  servername: www.cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc
-    short-id: ''
-- name: 091 | 91ms | 备用 seed91
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  port: 443
-  server: us010.fjolskylduoryggisverndar.com
-  skip-cert-verify: true
-  sni: us010.fjolskylduoryggisverndar.com
+  sni: docs.microsoft.com
   type: anytls
   udp: true
-- name: 092 | 161ms | 备用 seed89
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+- name: 002 | 211ms | TW 个人 P8 | 🇹🇼 台湾3|@ripaojiedian
+  password: 2902c46c8493
   port: 443
-  server: us014.fjolskylduoryggisverndar.com
+  server: er8u54dh.df6h451rh.xin
   skip-cert-verify: true
-  sni: us014.fjolskylduoryggisverndar.com
+  sni: px.ads.linkedin.com
   type: anytls
   udp: true
-- name: '093 | 281ms | 备用 🏳[www.v2nodes.com] vless- #9'
-  network: ws
-  port: 30016
-  server: uspanel.unixzone.us
-  servername: uspanel.unixzone.us
-  tls: false
-  type: vless
-  uuid: 03dc60cb-a8d4-4226-93fe-0e6cbf77fe5a
-  ws-opts:
-    headers:
-      Host: uspanel.unixzone.us
-    path: /usserver
+- name: 003 | 223ms | TW 个人 P8 | 🇹🇼 🇨🇳 台湾 | TWN
+  password: 2902c46c8493
+  port: 443
+  server: rtifgjdr.df6h451rh.xin
+  skip-cert-verify: true
+  sni: docs.microsoft.com
+  type: anytls
   udp: true
-- name: 094 | 288ms | 备用 seed88
+- client-fingerprint: chrome
+  name: 004 | 445ms | TW 个人 P8 | 🇹🇼 台湾|@ripaojiedian
+  password: 0324fbc29561
+  port: 443
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
+  skip-cert-verify: true
+  sni: px.ads.linkedin.com
+  type: anytls
+  udp: true
+- name: 005 | 501ms | 个人 P8 | 025 | 191ms | 纯净40 | 🇲🇾MY 个人 | 58.26.247.226:443
+  type: http
+  server: 58.26.247.226
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 006 | 513ms | 个人 P8 | 094 | 288ms | 备用 seed88
   password: vrplcn1125fs
   port: 44445
   server: brd.superproxy.io
@@ -765,7 +67,258 @@ proxies:
   type: http
   username: brd-customer-hl_0ddf8d2f-zone-isp_proxy1-ip-178.171.8.192
   udp: true
-- name: 095 | 296ms | 备用 seed90
+- client-fingerprint: chrome
+  name: 007 | 618ms | 个人 P8 | 🇭🇰 香港2|@ripaojiedian
+  password: 2902c46c8493
+  port: 443
+  server: ibsdsf.df6h451rh.xin
+  skip-cert-verify: true
+  sni: docs.microsoft.com
+  type: anytls
+  udp: true
+- name: '008 | 647ms | 个人 P8 | 002 | 194ms | 纯净3 | 🇻🇳VN 个人 | 005 / 679ms / 个人 P3 / '
+  type: socks5
+  server: 221.133.22.195
+  port: 62000
+  username: KUs4xRXd
+  password: 480w0Yy4
+  udp: true
+- name: 009 | 650ms | 个人 P8 | FI - zhuhai.uk 01
+  type: vless
+  server: 185.223.57.105
+  port: 443
+  uuid: 92be0508-c375-42d1-a2ed-717ac362fd73
+  udp: true
+  network: grpc
+  tls: true
+  servername: b7fc52g.fi16.safetunn.shop
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: gNzfcjuvYxhC5lvUYrr_c4g4PvM0P8fHPU2onruZWTo
+    short-id: 7876171ef1d2a639
+  grpc-opts:
+    grpc-service-name: a27238d690f1
+- name: '010 | 688ms | 个人 P8 | 044 | 195ms | 纯净31 | 🇻🇳VN 机房 | 041 / 627ms / 机房 P32 '
+  type: socks5
+  server: 103.184.113.84
+  port: 62000
+  username: qT46DZLv
+  password: jHsK2gqs
+  udp: true
+- name: 011 | 798ms | 个人 P8 | 079 | 228ms | 纯净0 | 🇮🇳IN 个人 | 103.1.100.17:443
+  type: http
+  server: 103.1.100.17
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- client-fingerprint: chrome
+  name: 012 | 1022ms | 个人 P8 | 🇭🇰 香港 | HKG
+  password: 0324fbc29561
+  port: 443
+  server: 5641sdds.df6h451rh.xin
+  skip-cert-verify: true
+  sni: images.ctfassets.net
+  type: anytls
+  udp: true
+- name: 013 | 1086ms | 个人 P8 | 024 | 247ms | 纯净38 | 🇮🇳IN 个人 | 161.248.65.133:443
+  type: http
+  server: 161.248.65.133
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 014 | 1141ms | 个人 P8 | 020 | 395ms | 个人 seed32
+  type: http
+  server: 142.0.139.114
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 015 | 1198ms | 个人 P8 | 025 | 445ms | 个人 seed31
+  type: http
+  server: 142.0.139.117
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 016 | 1220ms | 个人 P8 | 017 | 385ms | 个人 seed34
+  type: http
+  server: 142.0.139.120
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 017 | 1228ms | 个人 P8 | 018 | 389ms | 个人 seed33
+  type: http
+  server: 142.0.139.124
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 018 | 1230ms | 个人 P8 | 055 | 284ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.121:443
+  type: http
+  server: 142.0.139.121
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 019 | 1238ms | 个人 P8 | 023 | 418ms | 个人 seed29
+  type: http
+  server: 142.0.139.123
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 020 | 1239ms | 个人 P8 | 056 | 286ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.113:443
+  type: http
+  server: 142.0.139.113
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 021 | 1239ms | 个人 P8 | 022 | 415ms | 个人 seed30
+  type: http
+  server: 142.0.133.176
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 022 | 1250ms | 个人 P8 | 🇳🇱 荷兰 | NLD 7
+  server: foriran.captain-na.com
+  port: 49448
+  type: vless
+  uuid: 0aee6f21-b9cc-47e4-a447-c83d0976d57c
+  tls: true
+  reality-opts:
+    public-key: NfFW9fJiDRgE8y9wzlkW1YiSu8zc-cG6h04o6UBdUkY
+    short-id: 896ca4
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  network: http
+  http-opts:
+    method: GET
+    path:
+    - /
+    headers:
+      Host:
+      - www.cloudflare.com
+  udp: true
+- name: 023 | 1262ms | 个人 P8 | 031 | 442ms | 纯净39 | 🇮🇹IT 个人 | 83.103.36.213:443
+  type: http
+  server: 83.103.36.213
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 024 | 1284ms | 个人 P8 | 021 | 410ms | 个人 seed28
+  type: http
+  server: 142.0.133.177
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 025 | 1370ms | 个人 P8 | 052 | 275ms | 纯净35 | 🇺🇸US 机房 | 142.0.133.178:443
+  type: http
+  server: 142.0.133.178
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 026 | 1419ms | 个人 P8 | 020 | 1107ms | 纯净25 | 🇮🇹IT 机房 | 138.66.65.52:443
+  type: http
+  server: 138.66.65.52
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 027 | 1471ms | 个人 P8 | 016 | 374ms | 个人 seed8
+  type: http
+  server: 70.91.247.164
+  port: 8443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 028 | 1530ms | 个人 P8 | 018 | 420ms | 纯净25 | 🇮🇹IT 机房 | 138.66.66.136:443
+  type: http
+  server: 138.66.66.136
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 029 | 1562ms | 个人 P8 | 004 | 415ms | 纯净5 | 🇮🇹IT 个人 | 93.63.43.131:443
+  type: http
+  server: 93.63.43.131
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 030 | 1604ms | 个人 P8 | 006 | 687ms | 纯净18 | 🇮🇱IL 个人 | 62.90.77.30:443
+  type: http
+  server: 62.90.77.30
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 031 | 1610ms | 个人 P8 | 038 | 421ms | 纯净46 | 🇫🇷FR 个人 | 83.172.143.53:4443
+  type: http
+  server: 83.172.143.53
+  port: 4443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 032 | 1626ms | 个人 P8 | 022 | 379ms | 纯净30 | 🇮🇱IL 个人 | 006 / 1630ms / 个人 P31
+  password: 'null'
+  port: 443
+  server: 62.90.77.30
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: 033 | 1633ms | 个人 P8 | 015 | 367ms | 纯净20 | 🇫🇷FR 机房 | 147.210.214.60:443
+  type: http
+  server: 147.210.214.60
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 034 | 1658ms | 个人 P8 | 019 | 427ms | 纯净25 | 🇮🇹IT 机房 | 138.66.66.229:443
+  type: http
+  server: 138.66.66.229
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 035 | 1761ms | 个人 P8 | 🇬🇧 英国 | GBR
+  server: crgwntjqdnlmyxnlggbrdnlm.jiedddym.com
+  port: 48606
+  type: vless
+  uuid: b59b6535-5309-4646-b2ee-b57ed5519c56
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 7zJHKYqVaw2u6BYRA3E4zXJy4bn2uAhD7XeaWvOgiT0
+    short-id: e5b53356316d2a93
+  servername: fastcdn.hoyoverse.com
+  client-fingerprint: ios
+  network: tcp
+  udp: true
+- name: 036 | 1785ms | 个人 P8 | 061 | 390ms | 纯净44 | 🇵🇹PT 机房 | 94.126.171.252:443
+  type: http
+  server: 94.126.171.252
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 037 | 1796ms | 个人 P8 | 007 | 287ms | 纯净10 | 🇺🇸US 机房 | 138.108.28.48:443
+  type: http
+  server: 138.108.28.48
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 038 | 1829ms | 个人 P8 | 095 | 296ms | 备用 seed90
   password: vq3kipkntxv7
   port: 44445
   server: brd.superproxy.io
@@ -774,348 +327,844 @@ proxies:
   type: http
   username: brd-customer-hl_bd7430e5-zone-isp_proxy1-ip-158.46.212.215
   udp: true
-- name: 096 | 333ms | 备用 🇩🇪 德国/@ripaojiedian
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+- name: 039 | 1948ms | 个人 P8 | 030 | 372ms | 纯净41 | 🇨🇼CW 个人 | 190.112.224.179:443
+  type: http
+  server: 190.112.224.179
   port: 443
-  server: de004.fjolskylduoryggisverndar.com
+  tls: true
   skip-cert-verify: true
-  sni: de004.fjolskylduoryggisverndar.com
-  type: anytls
   udp: true
-- type: ss
-  name: 097 | 362ms | 备用 🇯🇵JP日本丨yoyapai.com (4)
-  server: 47.91.15.175
-  port: 5555
-  password: '123456'
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- name: 098 | 380ms | 备用 🏳[openproxylist.com] vless-
-  type: vless
-  server: 150.40.126.36
+- name: 040 | 1955ms | 个人 P8 | 028 | 387ms | 纯净38 | 🇮🇳IN 个人 | 161.248.64.25:443
+  type: http
+  server: 161.248.64.25
   port: 443
-  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 041 | 1969ms | 个人 P8 | 021 | 343ms | 纯净28 | 🇺🇸US 个人 | 007 / 3025ms / 个人 P55
+  port: 8090
+  server: 98.101.229.212
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 042 | 2056ms | 个人 P8 | 033 | 397ms | 纯净43 | 🇨🇱CL 个人 | 152.230.28.131:8081
+  type: http
+  server: 152.230.28.131
+  port: 8081
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 043 | 2114ms | 个人 P8 | 058 | 212ms | 纯净41 | 🇺🇸US 机房 | 104.222.242.132:20025
+  type: socks5
+  server: 104.222.242.132
+  port: 20025
+  udp: true
+- name: 044 | 2289ms | 个人 P8 | 027 | 374ms | 纯净37 | 🇨🇿CZ 个人 | 193.35.104.196:443
+  type: http
+  server: 193.35.104.196
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- type: vless
+  name: 045 | 2448ms | 个人 P8 | 塞浦路斯(mibei77.com 米贝节点分享) (3)
+  server: 45.15.179.54
+  port: 443
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
   udp: true
   tls: true
-  servername: static-7wpa.sagereef.org
+  servername: bdc5a0t.lt4.h1clayd.click
+  sni: bdc5a0t.lt4.h1clayd.click
+  skip-cert-verify: false
   client-fingerprint: firefox
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+    short-id: 0b7a02ad3ef5b4e3
+- name: 046 | 2469ms | 个人 P8 | US - zhuhai.uk 07
+  type: http
+  server: 50.184.176.222
+  port: 8090
+  tls: true
+  sni: 50.184.176.222
+  skip-cert-verify: true
+  udp: true
+- name: 047 | 2482ms | 个人 P8 | 034 | 347ms | 纯净44 | 🇸🇰SK 个人 | 195.80.165.154:443
+  type: http
+  server: 195.80.165.154
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 048 | 2775ms | 个人 P8 | 🇭🇰 香港|@ripaojiedian
+  server: 191.223.39.194
+  port: 443
+  type: vless
+  uuid: 9b8257a5-78d3-47af-9aeb-e7c187fead82
+  tls: true
+  tfo: false
+  flow: xtls-rprx-vision
+  skip-cert-verify: true
+  reality-opts:
+    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
+    short-id: c6b71ca78e0b8edf
+  servername: www.17173.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: 049 | 3097ms | 个人 P8 | 027 | 451ms | 个人 seed11
+  type: http
+  server: 128.84.46.176
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 050 | 4230ms | 个人 P8 | 008 | 481ms | 纯净6 | 🇿🇦ZA 机房 | 196.21.187.115:443
+  type: http
+  server: 196.21.187.115
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 051 | 2341ms | 个人 P16 | 037 | 359ms | 纯净48 | 🇺🇸US 个人 | 166.143.240.79:9443
+  type: http
+  server: 166.143.240.79
+  port: 9443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 052 | 3824ms | 个人 P16 | 005 | 673ms | 纯净4 | 🇺🇸US 个人 | 166.141.149.232:9443
+  type: http
+  server: 166.141.149.232
+  port: 9443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 053 | 1207ms | 机房 P42 | 巴西 004
+  type: vless
+  network: xhttp
+  server: 201.34.142.108
+  port: 443
+  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  xhttp-opts:
+    mode: auto
+    path: /assets/nlrelay01/
+- name: 054 | 1394ms | 机房 P42 | 🇸🇪 瑞典 | SWE 3
+  server: 212.2.36.103
+  port: 443
+  type: vless
+  uuid: ba93203b-4f07-4bd1-a170-6f19d93665bf
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: bCmM5vFTSM0HqujNeaoxOqOJu3taLdV3pQ94evfSYGU
+    short-id: 227f99523234d6c5
+  servername: aa4de5t.se-p1.hopnode.icu
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: 055 | 1478ms | 机房 P42 | 🇪🇪 爱沙尼亚 | EST
+  server: 13.141.36.164
+  port: 443
+  type: vless
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  tls: true
+  reality-opts:
+    public-key: WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY
+    short-id: 8bb8b79f1b956c75
+  servername: ea3933t.fi1.h1clayd.click
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: 056 | 1596ms | 机房 P42 | 巴西 004
+  type: vless
+  network: xhttp
+  server: ru-nltw1.wemakecode.ru
+  port: 443
+  uuid: 8b068a65-22c3-47bc-9adf-177cb7b96b8d
+  servername: ru-nltw1.wemakecode.ru
+  tls: true
+  udp: true
+  client-fingerprint: firefox
+  xhttp-opts:
+    host: ru-nltw1.wemakecode.ru
+    mode: auto
+    path: /api/v2/nl-xhttp/
+- name: 057 | 1658ms | 机房 P42 | 026 | 353ms | 纯净36 | 🇬🇧GB 个人 | 152.71.251.13:443
+  type: http
+  server: 152.71.251.13
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 058 | 1842ms | 机房 P42 | 012 | 187ms | 纯净22 | 🇹🇭TH 机房 | 028 / 1609ms / 机房 P22
+  type: socks5
+  server: 102.129.139.224
+  port: 42000
+  username: 6ymFhLgB
+  password: wJEDdr08
+  udp: true
+- name: 059 | 3046ms | 机房 P42 | 🇳🇱 荷兰 | NLD 2
+  server: 164.5.225.125
+  port: 443
+  type: vless
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  tls: true
+  reality-opts:
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+    short-id: e1fe01eaac657173
+  servername: 55661dt.nl9.hopnode.icu
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: 060 | 3094ms | 机房 P42 | 🇳🇱 荷兰 | NLD 5
+  server: 13.141.51.162
+  port: 443
+  type: vless
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  tls: true
+  reality-opts:
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+    short-id: e1fe01eaac657173
+  servername: 55661dt.nl9.hopnode.icu
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: 061 | 434ms | 机房 P78 | HK - zhuhai.uk
+  type: http
+  server: fan.240104.xyz
+  port: 443
+  tls: true
+  sni: fan.240104.xyz
+  skip-cert-verify: true
+  udp: true
+- name: 062 | 490ms | 机房 P78 | 093 | 398ms | 纯净0 | 🇯🇵JP 个人 | 133.18.200.207:343
+  type: http
+  server: 133.18.200.207
+  port: 343
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 063 | 497ms | 机房 P78 | HK - zhuhai.uk
+  type: http
+  server: 119.28.24.235
+  port: 3128
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 064 | 528ms | 机房 P78 | 🇺🇸 美国 | USA 22
+  password: 0324fbc29561
+  port: 443
+  server: sdf65h46wr.df6h451rh.xin
+  skip-cert-verify: true
+  sni: images.ctfassets.net
+  type: anytls
+  udp: true
+- name: 065 | 556ms | 机房 P78 | JP - zhuhai.uk
+  type: http
+  server: fan.571589.xyz
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 066 | 566ms | 机房 P78 | KR - zhuhai.uk 02
+  type: socks5
+  server: 121.169.46.116
+  port: 1090
+  username: VDJjbE0wUWxNMFE2Og==
+  udp: true
+- name: 067 | 583ms | 机房 P78 | 078 | 136ms | 纯净0 | 🇯🇵JP 个人 | 14.137.237.91:443
+  type: http
+  server: 14.137.237.91
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 068 | 607ms | 机房 P78 | KR - zhuhai.uk
+  type: socks5
+  server: 121.169.46.116
+  port: 1090
+  username: Og%3D%3D
+  password: Og%3D%3D
+  udp: true
+- name: 069 | 724ms | 机房 P78 | 🇹🇭TH_1|2.0MB/s
+  password: VAwyJQX0iKMJiyCw5UVK9wGH
+  port: 42000
+  server: 103.14.164.202
+  skip-cert-verify: true
+  type: socks5
+  username: route164JIa2CBPxfy
+  udp: true
+- name: 070 | 739ms | 机房 P78 | 🇲🇾 马来西亚|@ripaojiedian
+  server: 104.233.251.148
+  port: 443
+  type: vless
+  uuid: 2ff1811e-b948-43c4-8f43-2f0f004ced75
+  tls: true
+  tfo: false
+  flow: xtls-rprx-vision
+  skip-cert-verify: true
+  reality-opts:
+    public-key: v9ps4FHYtHJtJTYOdiNHhtUvllNkLVLKOnGidDvvlh4
+    short-id: 8bf0455972fa9141
+  servername: www.17173.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: 071 | 901ms | 机房 P78 | TH - zhuhai.uk
+  type: socks5
+  server: 87.84.49.206
+  port: 62000
+  username: ks878449260d
+  password: YlRoWvE0dL_cUqS94wPeKnA4
+  udp: true
+- name: 072 | 1011ms | 机房 P78 | 041 | 64ms | 机房 seed39
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 073 | 1015ms | 机房 P78 | 🇺🇸 美国 | USA 10
+  server: 153.56.230.6
+  port: 443
+  type: vless
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: true
+  reality-opts:
+    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
+    short-id: bd8f712209a9c283
+  servername: 0592efg.us8.h1clayd.click
+  client-fingerprint: edge
   network: grpc
   grpc-opts:
-    grpc-service-name: mobile.api.Event
-- cipher: aes-256-gcm
-  name: 099 | 399ms | 备用 🇯🇵[www.v2nodes.com] ss-JP-1624...
-  password: '123456'
-  port: 5555
-  server: 47.245.40.193
-  type: ss
+    grpc-mode: gun
+    grpc-service-name: 99f2107b03f8
   udp: true
-- name: 100 | 422ms | 备用 🇳🇱NL-108.181.124.226-5143 / 92.34MB
-  server: 108.181.124.226
+- name: 074 | 1045ms | 机房 P78 | 042 | 73ms | 机房 seed40
   port: 443
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: 6daLqV3AjUb3
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 075 | 1059ms | 机房 P78 | TH - zhuhai.uk 02
+  type: socks5
+  server: 82.47.152.44
+  port: 42000
+  username: userLjVB
+  password: Ks4Iab43
+  udp: true
+- name: 076 | 1069ms | 机房 P78 | 🇩🇪DE_11|2.4MB/s
+  port: 443
+  server: 63.180.250.201
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 077 | 1075ms | 机房 P78 | 053 | 160ms | 机房 seed94
+  port: 9002
+  server: 138.199.35.208
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 078 | 1096ms | 机房 P78 | 080 | 309ms | 纯净0 | 🇳🇱NL 个人 | 149.210.158.107:5001
+  type: http
+  server: 149.210.158.107
+  port: 5001
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 079 | 1106ms | 机房 P78 | 054 | 160ms | 机房 seed85
+  password: ''
+  port: 9002
+  server: 138.199.35.203
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+  udp: true
+- name: 080 | 1124ms | 机房 P78 | 051 | 159ms | 机房 seed97
+  type: http
+  server: 138.199.35.202
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 081 | 1149ms | 机房 P78 | 美国 1114
+  type: vless
+  network: xhttp
+  server: 196.240.5.25
+  port: 443
+  uuid: 96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50
+  servername: 96c7d0b7.ferrin.uk
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  name: '082 | 1204ms | 机房 P78 | 🇳🇱 荷兰 | NLD #2'
+  network: xhttp
+  port: 443
+  server: 196.240.4.22
+  servername: 4c922a45.ferrin.uk
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4c922a45-0f84-449e-8bc9-99d9e2b7cf06
+  xhttp-opts:
+    mode: auto
+    path: /
+- name: 083 | 1218ms | 机房 P78 | 🇷🇴RO_2|1.8MB/s
+  password: 'null'
+  port: 9002
+  server: 193.176.84.35
+  skip-cert-verify: true
+  sni: 193.176.84.35
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: 084 | 1235ms | 机房 P78 | 🇺🇸US_12|284KB/s|R002-260618 [b8a3c5c15c6f]
+  port: 443
+  server: 137.175.22.41
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 085 | 1240ms | 机房 P78 | 🇳🇱NL_7|98KB/s|R002-260618 [8befcd8cfe66]
+  port: 443
+  server: 185.246.153.42
+  skip-cert-verify: true
+  sni: 482c8436a1f7c908b48a1757abb5dd79-3791fb4df2db250b.apache-iv.com
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 086 | 1248ms | 机房 P78 | US - zhuhai.uk
+  type: http
+  server: 138.199.35.199
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 138.199.35.199
+  skip-cert-verify: true
+  udp: true
+- name: 087 | 1251ms | 机房 P78 | FR_speednode_0007
+  port: 6103
+  server: 87.98.174.157
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 088 | 1255ms | 机房 P78 | 🇷🇺 俄罗斯 | RUS
+  server: ru1.meowcat.me
+  port: 443
+  type: vless
+  uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
+  tls: true
+  servername: ru1.meowcat.me
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /3d1dff6cb6b2
+    host: ru1.meowcat.me
+  udp: true
+- name: 089 | 1262ms | 机房 P78 | 055 | 164ms | 机房 seed86
+  port: 9002
+  server: 138.199.35.212
+  skip-cert-verify: true
+  tls: true
+  type: http
+  x-toolall-mihomo: true
+  udp: true
+- name: 090 | 1274ms | 机房 P78 | 086 | 369ms | 纯净0 | 🇺🇸US 个人 | 73.97.247.195:443
+  type: http
+  server: 73.97.247.195
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 091 | 1276ms | 机房 P78 | 🇷🇴RO_5|3.1MB/s
+  port: 9002
+  server: 193.176.84.17
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: http
+  udp: true
+- name: 092 | 1283ms | 机房 P78 | 074 | 371ms | 纯净50 | 🇫🇷FR 机房 | 057 / 1113ms / 机房 P50
+  port: 443
+  server: 103.82.101.44
+  skip-cert-verify: true
+  sni: f3a61d8406d537345747f99f8a281007-3f754ed5da1bba09.apache-iv.com
+  tls: true
+  type: http
+  udp: true
+- name: 093 | 1284ms | 机房 P78 | JP - zhuhai.uk 02
+  type: http
+  server: fan.571589.xyz
+  port: 443
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: fan.571589.xyz
+  udp: true
+- name: 094 | 1285ms | 机房 P78 | 🇳🇱 荷兰 | NLD
+  server: 13.141.36.136
+  port: 443
+  type: vless
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: true
+  reality-opts:
+    public-key: dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw
+    short-id: 7b2b1a14a6e0630d
+  servername: fc82dfx.nl8.h1clayd.click
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /0616f2d729aa
+    host: fc82dfx.nl8.h1clayd.click
+    mode: auto
+  udp: true
+- name: 095 | 1299ms | 机房 P78 | US - zhuhai.uk 05
+  type: http
+  server: 137.175.22.96
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 096 | 1322ms | 机房 P78 | 🇳🇱NL_5|224KB/s|P002-260618 [e012a4e53a46]
+  password: 'null'
+  port: 443
+  server: 185.140.209.235
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: 097 | 1332ms | 机房 P78 | NL_speednode_0019
+  password: None
+  port: 9002
+  server: 84.17.47.149
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 098 | 1333ms | 机房 P78 | 076 | 373ms | 纯净50 | 🇫🇷FR 机房 | 059 / 1217ms / 机房 P50
+  port: 443
+  server: 103.82.101.43
+  skip-cert-verify: true
+  sni: 76d1d3ecadca44efa2339867d7dfc9a1-8e928736d0f8dbdc.apache-iv.com
+  tls: true
+  type: http
+  udp: true
+- name: 099 | 1345ms | 机房 P78 | 🇷🇴RO_3|1.9MB/s
+  password: 'null'
+  port: 9002
+  server: 193.176.84.31
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: 100 | 1347ms | 机房 P78 | 092 | 394ms | 纯净0 | 🇮🇹IT 个人 | 195.231.110.164:443
+  type: http
+  server: 195.231.110.164
+  port: 443
+  tls: true
+  skip-cert-verify: true
   udp: true
 proxy-groups:
-- name: AI-STUDIO
+- name: 低风险IP
   type: url-test
   proxies:
-  - 001 | 73ms | 个人 🇺🇸 美国 / USA 11
-  - 002 | 96ms | 个人 seed10
-  - 003 | 153ms | 个人 seed12
-  - 004 | 189ms | 个人 seed4
-  - 005 | 189ms | 个人 seed6
-  - 006 | 189ms | 个人 seed3
-  - 007 | 193ms | 个人 seed0
-  - 008 | 216ms | 个人 seed2
-  - 009 | 217ms | 个人 seed5
-  - 010 | 262ms | 个人 🪔3@oneclickvpnkeys
-  - 011 | 263ms | 个人 🪔2@oneclickvpnkeys
-  - 012 | 263ms | 个人 🪔7@oneclickvpnkeys
-  - 013 | 269ms | 个人 🪔5@oneclickvpnkeys
-  - 014 | 315ms | 个人 seed1
-  - 015 | 364ms | 个人 🇺🇸 美国 / USA 12
-  - 016 | 374ms | 个人 seed8
-  - 017 | 385ms | 个人 seed34
-  - 018 | 389ms | 个人 seed33
-  - 019 | 389ms | 个人 seed9
-  - 020 | 395ms | 个人 seed32
-  - 021 | 410ms | 个人 seed28
-  - 022 | 415ms | 个人 seed30
-  - 023 | 418ms | 个人 seed29
-  - 024 | 420ms | 个人 US - zhuhai.uk 02
-  - 025 | 445ms | 个人 seed31
-  - 026 | 446ms | 个人 seed37
-  - 027 | 451ms | 个人 seed11
-  - 028 | 461ms | 个人 seed13
-  - 029 | 491ms | 个人 🇦🇹[www.v2nodes.com] ss-AT-1614...
-  - '030 | 492ms | 个人 🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
-  - 031 | 493ms | 个人 seed14
-  - '032 | 495ms | 个人 🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
-  - '033 | 496ms | 个人 🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
-  - 034 | 501ms | 个人 🇫🇷[www.v2nodes.com] ss-FR-1615...
-  - 035 | 503ms | 个人 🇳🇱[www.v2nodes.com] ss-NL-1614...
-  - 036 | 509ms | 个人 🇫🇷[www.v2nodes.com] ss-FR-1616...
-  - '037 | 509ms | 个人 🇳🇱[www.v2nodes.com] ss-NL-1614... #1'
-  - 038 | 522ms | 个人 🇨🇭[www.v2nodes.com] ss-CH-1616...
-  - 039 | 545ms | 个人 JP日本(mibei77.com 米贝节点分享)
-  - 040 | 559ms | 个人 🇦🇹[www.v2nodes.com] ss-AT-1595...
-  - 041 | 64ms | 机房 seed39
-  - 042 | 73ms | 机房 seed40
-  - 043 | 78ms | 机房 seed78
-  - 044 | 112ms | 机房 🇺🇸 美国 / USA 6
-  - 045 | 125ms | 机房 seed77
-  - 046 | 125ms | 机房 seed73
-  - 047 | 136ms | 机房 seed60
-  - 048 | 136ms | 机房 seed74
-  - 049 | 138ms | 机房 seed76
-  - 050 | 154ms | 机房 seed81
-  - 051 | 159ms | 机房 seed97
-  - 052 | 160ms | 机房 US - zhuhai.uk 06
-  - 053 | 160ms | 机房 seed94
-  - 054 | 160ms | 机房 seed85
-  - 055 | 164ms | 机房 seed86
-  - 056 | 180ms | 机房 seed38
-  - 057 | 189ms | 机房 seed54
-  - 058 | 199ms | 机房 seed44
-  - 059 | 200ms | 机房 seed42
-  - 060 | 211ms | 机房 seed57
-  - 061 | 214ms | 机房 seed51
-  - 062 | 214ms | 机房 seed64
-  - 063 | 217ms | 机房 seed53
-  - 064 | 219ms | 机房 seed75
-  - 065 | 228ms | 机房 seed41
-  - 066 | 235ms | 机房 seed45
-  - 067 | 237ms | 机房 seed43
-  - 068 | 241ms | 机房 ❓Other_2/155KB/s/A004-260618 [a5ed26dec6c6]
-  - 069 | 243ms | 机房 seed46
-  - 070 | 244ms | 机房 🇺🇸US-15.204.246.132-0237 / 0.616MB
-  - 071 | 245ms | 机房 seed48
-  - 072 | 245ms | 机房 seed47
-  - 073 | 253ms | 机房 seed50
-  - 074 | 259ms | 机房 seed82
-  - 075 | 263ms | 机房 seed67
-  - 076 | 264ms | 机房 seed68
-  - 077 | 264ms | 机房 seed62
-  - 078 | 266ms | 机房 seed65
-  - 079 | 268ms | 机房 seed63
-  - 080 | 271ms | 机房 seed80
-  - 081 | 275ms | 机房 🇺🇸US_13/782KB/s/R002-260618 [247de453832c]
-  - 082 | 276ms | 机房 seed79
-  - 083 | 277ms | 机房 seed71
-  - 084 | 291ms | 机房 🆔ar14n24b 🔒 VL-TCP- ❔ XX 72ms
-  - '085 | 293ms | 机房 🇨🇦[www.v2nodes.com] ss-CA-1546... #1'
-  - 086 | 316ms | 机房 seed49
-  - 087 | 331ms | 机房 seed61
-  - 088 | 336ms | 机房 seed66
-  - 089 | 339ms | 机房 seed59
-  - 090 | 359ms | 机房 🆔ar14n24b 🔒 VL-TCP- ❔ XX 41ms
-  url: https://aistudio.google.com/
-  interval: 600
-  tolerance: 80
+  - 001 | 204ms | TW 个人 P8 | 🇹🇼 🇨🇳 台湾 | TWN
+  - 002 | 211ms | TW 个人 P8 | 🇹🇼 台湾3|@ripaojiedian
+  - 003 | 223ms | TW 个人 P8 | 🇹🇼 🇨🇳 台湾 | TWN
+  - 004 | 445ms | TW 个人 P8 | 🇹🇼 台湾|@ripaojiedian
+  - 005 | 501ms | 个人 P8 | 025 | 191ms | 纯净40 | 🇲🇾MY 个人 | 58.26.247.226:443
+  - 006 | 513ms | 个人 P8 | 094 | 288ms | 备用 seed88
+  - 007 | 618ms | 个人 P8 | 🇭🇰 香港2|@ripaojiedian
+  - '008 | 647ms | 个人 P8 | 002 | 194ms | 纯净3 | 🇻🇳VN 个人 | 005 / 679ms / 个人 P3 / '
+  - 009 | 650ms | 个人 P8 | FI - zhuhai.uk 01
+  - '010 | 688ms | 个人 P8 | 044 | 195ms | 纯净31 | 🇻🇳VN 机房 | 041 / 627ms / 机房 P32 '
+  - 011 | 798ms | 个人 P8 | 079 | 228ms | 纯净0 | 🇮🇳IN 个人 | 103.1.100.17:443
+  - 012 | 1022ms | 个人 P8 | 🇭🇰 香港 | HKG
+  - 013 | 1086ms | 个人 P8 | 024 | 247ms | 纯净38 | 🇮🇳IN 个人 | 161.248.65.133:443
+  - 014 | 1141ms | 个人 P8 | 020 | 395ms | 个人 seed32
+  - 015 | 1198ms | 个人 P8 | 025 | 445ms | 个人 seed31
+  - 016 | 1220ms | 个人 P8 | 017 | 385ms | 个人 seed34
+  - 017 | 1228ms | 个人 P8 | 018 | 389ms | 个人 seed33
+  - 018 | 1230ms | 个人 P8 | 055 | 284ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.121:443
+  - 019 | 1238ms | 个人 P8 | 023 | 418ms | 个人 seed29
+  - 020 | 1239ms | 个人 P8 | 056 | 286ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.113:443
+  - 021 | 1239ms | 个人 P8 | 022 | 415ms | 个人 seed30
+  - 022 | 1250ms | 个人 P8 | 🇳🇱 荷兰 | NLD 7
+  - 023 | 1262ms | 个人 P8 | 031 | 442ms | 纯净39 | 🇮🇹IT 个人 | 83.103.36.213:443
+  - 024 | 1284ms | 个人 P8 | 021 | 410ms | 个人 seed28
+  - 025 | 1370ms | 个人 P8 | 052 | 275ms | 纯净35 | 🇺🇸US 机房 | 142.0.133.178:443
+  - 026 | 1419ms | 个人 P8 | 020 | 1107ms | 纯净25 | 🇮🇹IT 机房 | 138.66.65.52:443
+  - 027 | 1471ms | 个人 P8 | 016 | 374ms | 个人 seed8
+  - 028 | 1530ms | 个人 P8 | 018 | 420ms | 纯净25 | 🇮🇹IT 机房 | 138.66.66.136:443
+  - 029 | 1562ms | 个人 P8 | 004 | 415ms | 纯净5 | 🇮🇹IT 个人 | 93.63.43.131:443
+  - 030 | 1604ms | 个人 P8 | 006 | 687ms | 纯净18 | 🇮🇱IL 个人 | 62.90.77.30:443
+  - 031 | 1610ms | 个人 P8 | 038 | 421ms | 纯净46 | 🇫🇷FR 个人 | 83.172.143.53:4443
+  - 032 | 1626ms | 个人 P8 | 022 | 379ms | 纯净30 | 🇮🇱IL 个人 | 006 / 1630ms / 个人 P31
+  - 033 | 1633ms | 个人 P8 | 015 | 367ms | 纯净20 | 🇫🇷FR 机房 | 147.210.214.60:443
+  - 034 | 1658ms | 个人 P8 | 019 | 427ms | 纯净25 | 🇮🇹IT 机房 | 138.66.66.229:443
+  - 035 | 1761ms | 个人 P8 | 🇬🇧 英国 | GBR
+  - 036 | 1785ms | 个人 P8 | 061 | 390ms | 纯净44 | 🇵🇹PT 机房 | 94.126.171.252:443
+  - 037 | 1796ms | 个人 P8 | 007 | 287ms | 纯净10 | 🇺🇸US 机房 | 138.108.28.48:443
+  - 038 | 1829ms | 个人 P8 | 095 | 296ms | 备用 seed90
+  - 039 | 1948ms | 个人 P8 | 030 | 372ms | 纯净41 | 🇨🇼CW 个人 | 190.112.224.179:443
+  - 040 | 1955ms | 个人 P8 | 028 | 387ms | 纯净38 | 🇮🇳IN 个人 | 161.248.64.25:443
+  - 041 | 1969ms | 个人 P8 | 021 | 343ms | 纯净28 | 🇺🇸US 个人 | 007 / 3025ms / 个人 P55
+  - 042 | 2056ms | 个人 P8 | 033 | 397ms | 纯净43 | 🇨🇱CL 个人 | 152.230.28.131:8081
+  - 043 | 2114ms | 个人 P8 | 058 | 212ms | 纯净41 | 🇺🇸US 机房 | 104.222.242.132:20025
+  - 044 | 2289ms | 个人 P8 | 027 | 374ms | 纯净37 | 🇨🇿CZ 个人 | 193.35.104.196:443
+  - 045 | 2448ms | 个人 P8 | 塞浦路斯(mibei77.com 米贝节点分享) (3)
+  - 046 | 2469ms | 个人 P8 | US - zhuhai.uk 07
+  - 047 | 2482ms | 个人 P8 | 034 | 347ms | 纯净44 | 🇸🇰SK 个人 | 195.80.165.154:443
+  - 048 | 2775ms | 个人 P8 | 🇭🇰 香港|@ripaojiedian
+  - 049 | 3097ms | 个人 P8 | 027 | 451ms | 个人 seed11
+  - 050 | 4230ms | 个人 P8 | 008 | 481ms | 纯净6 | 🇿🇦ZA 机房 | 196.21.187.115:443
+  - 051 | 2341ms | 个人 P16 | 037 | 359ms | 纯净48 | 🇺🇸US 个人 | 166.143.240.79:9443
+  - 052 | 3824ms | 个人 P16 | 005 | 673ms | 纯净4 | 🇺🇸US 个人 | 166.141.149.232:9443
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 60
   lazy: false
+- name: TW个人节点
+  type: select
+  proxies:
+  - 低风险IP
+  - 001 | 204ms | TW 个人 P8 | 🇹🇼 🇨🇳 台湾 | TWN
+  - 002 | 211ms | TW 个人 P8 | 🇹🇼 台湾3|@ripaojiedian
+  - 003 | 223ms | TW 个人 P8 | 🇹🇼 🇨🇳 台湾 | TWN
+  - 004 | 445ms | TW 个人 P8 | 🇹🇼 台湾|@ripaojiedian
 - name: 个人节点
   type: select
   proxies:
-  - AI-STUDIO
-  - 001 | 73ms | 个人 🇺🇸 美国 / USA 11
-  - 002 | 96ms | 个人 seed10
-  - 003 | 153ms | 个人 seed12
-  - 004 | 189ms | 个人 seed4
-  - 005 | 189ms | 个人 seed6
-  - 006 | 189ms | 个人 seed3
-  - 007 | 193ms | 个人 seed0
-  - 008 | 216ms | 个人 seed2
-  - 009 | 217ms | 个人 seed5
-  - 010 | 262ms | 个人 🪔3@oneclickvpnkeys
-  - 011 | 263ms | 个人 🪔2@oneclickvpnkeys
-  - 012 | 263ms | 个人 🪔7@oneclickvpnkeys
-  - 013 | 269ms | 个人 🪔5@oneclickvpnkeys
-  - 014 | 315ms | 个人 seed1
-  - 015 | 364ms | 个人 🇺🇸 美国 / USA 12
-  - 016 | 374ms | 个人 seed8
-  - 017 | 385ms | 个人 seed34
-  - 018 | 389ms | 个人 seed33
-  - 019 | 389ms | 个人 seed9
-  - 020 | 395ms | 个人 seed32
-  - 021 | 410ms | 个人 seed28
-  - 022 | 415ms | 个人 seed30
-  - 023 | 418ms | 个人 seed29
-  - 024 | 420ms | 个人 US - zhuhai.uk 02
-  - 025 | 445ms | 个人 seed31
-  - 026 | 446ms | 个人 seed37
-  - 027 | 451ms | 个人 seed11
-  - 028 | 461ms | 个人 seed13
-  - 029 | 491ms | 个人 🇦🇹[www.v2nodes.com] ss-AT-1614...
-  - '030 | 492ms | 个人 🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
-  - 031 | 493ms | 个人 seed14
-  - '032 | 495ms | 个人 🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
-  - '033 | 496ms | 个人 🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
-  - 034 | 501ms | 个人 🇫🇷[www.v2nodes.com] ss-FR-1615...
-  - 035 | 503ms | 个人 🇳🇱[www.v2nodes.com] ss-NL-1614...
-  - 036 | 509ms | 个人 🇫🇷[www.v2nodes.com] ss-FR-1616...
-  - '037 | 509ms | 个人 🇳🇱[www.v2nodes.com] ss-NL-1614... #1'
-  - 038 | 522ms | 个人 🇨🇭[www.v2nodes.com] ss-CH-1616...
-  - 039 | 545ms | 个人 JP日本(mibei77.com 米贝节点分享)
-  - 040 | 559ms | 个人 🇦🇹[www.v2nodes.com] ss-AT-1595...
+  - 低风险IP
+  - TW个人节点
+  - 001 | 204ms | TW 个人 P8 | 🇹🇼 🇨🇳 台湾 | TWN
+  - 002 | 211ms | TW 个人 P8 | 🇹🇼 台湾3|@ripaojiedian
+  - 003 | 223ms | TW 个人 P8 | 🇹🇼 🇨🇳 台湾 | TWN
+  - 004 | 445ms | TW 个人 P8 | 🇹🇼 台湾|@ripaojiedian
+  - 005 | 501ms | 个人 P8 | 025 | 191ms | 纯净40 | 🇲🇾MY 个人 | 58.26.247.226:443
+  - 006 | 513ms | 个人 P8 | 094 | 288ms | 备用 seed88
+  - 007 | 618ms | 个人 P8 | 🇭🇰 香港2|@ripaojiedian
+  - '008 | 647ms | 个人 P8 | 002 | 194ms | 纯净3 | 🇻🇳VN 个人 | 005 / 679ms / 个人 P3 / '
+  - 009 | 650ms | 个人 P8 | FI - zhuhai.uk 01
+  - '010 | 688ms | 个人 P8 | 044 | 195ms | 纯净31 | 🇻🇳VN 机房 | 041 / 627ms / 机房 P32 '
+  - 011 | 798ms | 个人 P8 | 079 | 228ms | 纯净0 | 🇮🇳IN 个人 | 103.1.100.17:443
+  - 012 | 1022ms | 个人 P8 | 🇭🇰 香港 | HKG
+  - 013 | 1086ms | 个人 P8 | 024 | 247ms | 纯净38 | 🇮🇳IN 个人 | 161.248.65.133:443
+  - 014 | 1141ms | 个人 P8 | 020 | 395ms | 个人 seed32
+  - 015 | 1198ms | 个人 P8 | 025 | 445ms | 个人 seed31
+  - 016 | 1220ms | 个人 P8 | 017 | 385ms | 个人 seed34
+  - 017 | 1228ms | 个人 P8 | 018 | 389ms | 个人 seed33
+  - 018 | 1230ms | 个人 P8 | 055 | 284ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.121:443
+  - 019 | 1238ms | 个人 P8 | 023 | 418ms | 个人 seed29
+  - 020 | 1239ms | 个人 P8 | 056 | 286ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.113:443
+  - 021 | 1239ms | 个人 P8 | 022 | 415ms | 个人 seed30
+  - 022 | 1250ms | 个人 P8 | 🇳🇱 荷兰 | NLD 7
+  - 023 | 1262ms | 个人 P8 | 031 | 442ms | 纯净39 | 🇮🇹IT 个人 | 83.103.36.213:443
+  - 024 | 1284ms | 个人 P8 | 021 | 410ms | 个人 seed28
+  - 025 | 1370ms | 个人 P8 | 052 | 275ms | 纯净35 | 🇺🇸US 机房 | 142.0.133.178:443
+  - 026 | 1419ms | 个人 P8 | 020 | 1107ms | 纯净25 | 🇮🇹IT 机房 | 138.66.65.52:443
+  - 027 | 1471ms | 个人 P8 | 016 | 374ms | 个人 seed8
+  - 028 | 1530ms | 个人 P8 | 018 | 420ms | 纯净25 | 🇮🇹IT 机房 | 138.66.66.136:443
+  - 029 | 1562ms | 个人 P8 | 004 | 415ms | 纯净5 | 🇮🇹IT 个人 | 93.63.43.131:443
+  - 030 | 1604ms | 个人 P8 | 006 | 687ms | 纯净18 | 🇮🇱IL 个人 | 62.90.77.30:443
+  - 031 | 1610ms | 个人 P8 | 038 | 421ms | 纯净46 | 🇫🇷FR 个人 | 83.172.143.53:4443
+  - 032 | 1626ms | 个人 P8 | 022 | 379ms | 纯净30 | 🇮🇱IL 个人 | 006 / 1630ms / 个人 P31
+  - 033 | 1633ms | 个人 P8 | 015 | 367ms | 纯净20 | 🇫🇷FR 机房 | 147.210.214.60:443
+  - 034 | 1658ms | 个人 P8 | 019 | 427ms | 纯净25 | 🇮🇹IT 机房 | 138.66.66.229:443
+  - 035 | 1761ms | 个人 P8 | 🇬🇧 英国 | GBR
+  - 036 | 1785ms | 个人 P8 | 061 | 390ms | 纯净44 | 🇵🇹PT 机房 | 94.126.171.252:443
+  - 037 | 1796ms | 个人 P8 | 007 | 287ms | 纯净10 | 🇺🇸US 机房 | 138.108.28.48:443
+  - 038 | 1829ms | 个人 P8 | 095 | 296ms | 备用 seed90
+  - 039 | 1948ms | 个人 P8 | 030 | 372ms | 纯净41 | 🇨🇼CW 个人 | 190.112.224.179:443
+  - 040 | 1955ms | 个人 P8 | 028 | 387ms | 纯净38 | 🇮🇳IN 个人 | 161.248.64.25:443
+  - 041 | 1969ms | 个人 P8 | 021 | 343ms | 纯净28 | 🇺🇸US 个人 | 007 / 3025ms / 个人 P55
+  - 042 | 2056ms | 个人 P8 | 033 | 397ms | 纯净43 | 🇨🇱CL 个人 | 152.230.28.131:8081
+  - 043 | 2114ms | 个人 P8 | 058 | 212ms | 纯净41 | 🇺🇸US 机房 | 104.222.242.132:20025
+  - 044 | 2289ms | 个人 P8 | 027 | 374ms | 纯净37 | 🇨🇿CZ 个人 | 193.35.104.196:443
+  - 045 | 2448ms | 个人 P8 | 塞浦路斯(mibei77.com 米贝节点分享) (3)
+  - 046 | 2469ms | 个人 P8 | US - zhuhai.uk 07
+  - 047 | 2482ms | 个人 P8 | 034 | 347ms | 纯净44 | 🇸🇰SK 个人 | 195.80.165.154:443
+  - 048 | 2775ms | 个人 P8 | 🇭🇰 香港|@ripaojiedian
+  - 049 | 3097ms | 个人 P8 | 027 | 451ms | 个人 seed11
+  - 050 | 4230ms | 个人 P8 | 008 | 481ms | 纯净6 | 🇿🇦ZA 机房 | 196.21.187.115:443
+  - 051 | 2341ms | 个人 P16 | 037 | 359ms | 纯净48 | 🇺🇸US 个人 | 166.143.240.79:9443
+  - 052 | 3824ms | 个人 P16 | 005 | 673ms | 纯净4 | 🇺🇸US 个人 | 166.141.149.232:9443
 - name: 机房节点
   type: select
   proxies:
-  - AI-STUDIO
-  - 041 | 64ms | 机房 seed39
-  - 042 | 73ms | 机房 seed40
-  - 043 | 78ms | 机房 seed78
-  - 044 | 112ms | 机房 🇺🇸 美国 / USA 6
-  - 045 | 125ms | 机房 seed77
-  - 046 | 125ms | 机房 seed73
-  - 047 | 136ms | 机房 seed60
-  - 048 | 136ms | 机房 seed74
-  - 049 | 138ms | 机房 seed76
-  - 050 | 154ms | 机房 seed81
-  - 051 | 159ms | 机房 seed97
-  - 052 | 160ms | 机房 US - zhuhai.uk 06
-  - 053 | 160ms | 机房 seed94
-  - 054 | 160ms | 机房 seed85
-  - 055 | 164ms | 机房 seed86
-  - 056 | 180ms | 机房 seed38
-  - 057 | 189ms | 机房 seed54
-  - 058 | 199ms | 机房 seed44
-  - 059 | 200ms | 机房 seed42
-  - 060 | 211ms | 机房 seed57
-  - 061 | 214ms | 机房 seed51
-  - 062 | 214ms | 机房 seed64
-  - 063 | 217ms | 机房 seed53
-  - 064 | 219ms | 机房 seed75
-  - 065 | 228ms | 机房 seed41
-  - 066 | 235ms | 机房 seed45
-  - 067 | 237ms | 机房 seed43
-  - 068 | 241ms | 机房 ❓Other_2/155KB/s/A004-260618 [a5ed26dec6c6]
-  - 069 | 243ms | 机房 seed46
-  - 070 | 244ms | 机房 🇺🇸US-15.204.246.132-0237 / 0.616MB
-  - 071 | 245ms | 机房 seed48
-  - 072 | 245ms | 机房 seed47
-  - 073 | 253ms | 机房 seed50
-  - 074 | 259ms | 机房 seed82
-  - 075 | 263ms | 机房 seed67
-  - 076 | 264ms | 机房 seed68
-  - 077 | 264ms | 机房 seed62
-  - 078 | 266ms | 机房 seed65
-  - 079 | 268ms | 机房 seed63
-  - 080 | 271ms | 机房 seed80
-  - 081 | 275ms | 机房 🇺🇸US_13/782KB/s/R002-260618 [247de453832c]
-  - 082 | 276ms | 机房 seed79
-  - 083 | 277ms | 机房 seed71
-  - 084 | 291ms | 机房 🆔ar14n24b 🔒 VL-TCP- ❔ XX 72ms
-  - '085 | 293ms | 机房 🇨🇦[www.v2nodes.com] ss-CA-1546... #1'
-  - 086 | 316ms | 机房 seed49
-  - 087 | 331ms | 机房 seed61
-  - 088 | 336ms | 机房 seed66
-  - 089 | 339ms | 机房 seed59
-  - 090 | 359ms | 机房 🆔ar14n24b 🔒 VL-TCP- ❔ XX 41ms
+  - 低风险IP
+  - 053 | 1207ms | 机房 P42 | 巴西 004
+  - 054 | 1394ms | 机房 P42 | 🇸🇪 瑞典 | SWE 3
+  - 055 | 1478ms | 机房 P42 | 🇪🇪 爱沙尼亚 | EST
+  - 056 | 1596ms | 机房 P42 | 巴西 004
+  - 057 | 1658ms | 机房 P42 | 026 | 353ms | 纯净36 | 🇬🇧GB 个人 | 152.71.251.13:443
+  - 058 | 1842ms | 机房 P42 | 012 | 187ms | 纯净22 | 🇹🇭TH 机房 | 028 / 1609ms / 机房 P22
+  - 059 | 3046ms | 机房 P42 | 🇳🇱 荷兰 | NLD 2
+  - 060 | 3094ms | 机房 P42 | 🇳🇱 荷兰 | NLD 5
+  - 061 | 434ms | 机房 P78 | HK - zhuhai.uk
+  - 062 | 490ms | 机房 P78 | 093 | 398ms | 纯净0 | 🇯🇵JP 个人 | 133.18.200.207:343
+  - 063 | 497ms | 机房 P78 | HK - zhuhai.uk
+  - 064 | 528ms | 机房 P78 | 🇺🇸 美国 | USA 22
+  - 065 | 556ms | 机房 P78 | JP - zhuhai.uk
+  - 066 | 566ms | 机房 P78 | KR - zhuhai.uk 02
+  - 067 | 583ms | 机房 P78 | 078 | 136ms | 纯净0 | 🇯🇵JP 个人 | 14.137.237.91:443
+  - 068 | 607ms | 机房 P78 | KR - zhuhai.uk
+  - 069 | 724ms | 机房 P78 | 🇹🇭TH_1|2.0MB/s
+  - 070 | 739ms | 机房 P78 | 🇲🇾 马来西亚|@ripaojiedian
+  - 071 | 901ms | 机房 P78 | TH - zhuhai.uk
+  - 072 | 1011ms | 机房 P78 | 041 | 64ms | 机房 seed39
+  - 073 | 1015ms | 机房 P78 | 🇺🇸 美国 | USA 10
+  - 074 | 1045ms | 机房 P78 | 042 | 73ms | 机房 seed40
+  - 075 | 1059ms | 机房 P78 | TH - zhuhai.uk 02
+  - 076 | 1069ms | 机房 P78 | 🇩🇪DE_11|2.4MB/s
+  - 077 | 1075ms | 机房 P78 | 053 | 160ms | 机房 seed94
+  - 078 | 1096ms | 机房 P78 | 080 | 309ms | 纯净0 | 🇳🇱NL 个人 | 149.210.158.107:5001
+  - 079 | 1106ms | 机房 P78 | 054 | 160ms | 机房 seed85
+  - 080 | 1124ms | 机房 P78 | 051 | 159ms | 机房 seed97
+  - 081 | 1149ms | 机房 P78 | 美国 1114
+  - '082 | 1204ms | 机房 P78 | 🇳🇱 荷兰 | NLD #2'
+  - 083 | 1218ms | 机房 P78 | 🇷🇴RO_2|1.8MB/s
+  - 084 | 1235ms | 机房 P78 | 🇺🇸US_12|284KB/s|R002-260618 [b8a3c5c15c6f]
+  - 085 | 1240ms | 机房 P78 | 🇳🇱NL_7|98KB/s|R002-260618 [8befcd8cfe66]
+  - 086 | 1248ms | 机房 P78 | US - zhuhai.uk
+  - 087 | 1251ms | 机房 P78 | FR_speednode_0007
+  - 088 | 1255ms | 机房 P78 | 🇷🇺 俄罗斯 | RUS
+  - 089 | 1262ms | 机房 P78 | 055 | 164ms | 机房 seed86
+  - 090 | 1274ms | 机房 P78 | 086 | 369ms | 纯净0 | 🇺🇸US 个人 | 73.97.247.195:443
+  - 091 | 1276ms | 机房 P78 | 🇷🇴RO_5|3.1MB/s
+  - 092 | 1283ms | 机房 P78 | 074 | 371ms | 纯净50 | 🇫🇷FR 机房 | 057 / 1113ms / 机房 P50
+  - 093 | 1284ms | 机房 P78 | JP - zhuhai.uk 02
+  - 094 | 1285ms | 机房 P78 | 🇳🇱 荷兰 | NLD
+  - 095 | 1299ms | 机房 P78 | US - zhuhai.uk 05
+  - 096 | 1322ms | 机房 P78 | 🇳🇱NL_5|224KB/s|P002-260618 [e012a4e53a46]
+  - 097 | 1332ms | 机房 P78 | NL_speednode_0019
+  - 098 | 1333ms | 机房 P78 | 076 | 373ms | 纯净50 | 🇫🇷FR 机房 | 059 / 1217ms / 机房 P50
+  - 099 | 1345ms | 机房 P78 | 🇷🇴RO_3|1.9MB/s
+  - 100 | 1347ms | 机房 P78 | 092 | 394ms | 纯净0 | 🇮🇹IT 个人 | 195.231.110.164:443
 - name: AUTO-FASTEST
   type: url-test
   proxies:
-  - 001 | 73ms | 个人 🇺🇸 美国 / USA 11
-  - 002 | 96ms | 个人 seed10
-  - 003 | 153ms | 个人 seed12
-  - 004 | 189ms | 个人 seed4
-  - 005 | 189ms | 个人 seed6
-  - 006 | 189ms | 个人 seed3
-  - 007 | 193ms | 个人 seed0
-  - 008 | 216ms | 个人 seed2
-  - 009 | 217ms | 个人 seed5
-  - 010 | 262ms | 个人 🪔3@oneclickvpnkeys
-  - 011 | 263ms | 个人 🪔2@oneclickvpnkeys
-  - 012 | 263ms | 个人 🪔7@oneclickvpnkeys
-  - 013 | 269ms | 个人 🪔5@oneclickvpnkeys
-  - 014 | 315ms | 个人 seed1
-  - 015 | 364ms | 个人 🇺🇸 美国 / USA 12
-  - 016 | 374ms | 个人 seed8
-  - 017 | 385ms | 个人 seed34
-  - 018 | 389ms | 个人 seed33
-  - 019 | 389ms | 个人 seed9
-  - 020 | 395ms | 个人 seed32
-  - 021 | 410ms | 个人 seed28
-  - 022 | 415ms | 个人 seed30
-  - 023 | 418ms | 个人 seed29
-  - 024 | 420ms | 个人 US - zhuhai.uk 02
-  - 025 | 445ms | 个人 seed31
-  - 026 | 446ms | 个人 seed37
-  - 027 | 451ms | 个人 seed11
-  - 028 | 461ms | 个人 seed13
-  - 029 | 491ms | 个人 🇦🇹[www.v2nodes.com] ss-AT-1614...
-  - '030 | 492ms | 个人 🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
-  - 031 | 493ms | 个人 seed14
-  - '032 | 495ms | 个人 🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
-  - '033 | 496ms | 个人 🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
-  - 034 | 501ms | 个人 🇫🇷[www.v2nodes.com] ss-FR-1615...
-  - 035 | 503ms | 个人 🇳🇱[www.v2nodes.com] ss-NL-1614...
-  - 036 | 509ms | 个人 🇫🇷[www.v2nodes.com] ss-FR-1616...
-  - '037 | 509ms | 个人 🇳🇱[www.v2nodes.com] ss-NL-1614... #1'
-  - 038 | 522ms | 个人 🇨🇭[www.v2nodes.com] ss-CH-1616...
-  - 039 | 545ms | 个人 JP日本(mibei77.com 米贝节点分享)
-  - 040 | 559ms | 个人 🇦🇹[www.v2nodes.com] ss-AT-1595...
-  - 041 | 64ms | 机房 seed39
-  - 042 | 73ms | 机房 seed40
-  - 043 | 78ms | 机房 seed78
-  - 044 | 112ms | 机房 🇺🇸 美国 / USA 6
-  - 045 | 125ms | 机房 seed77
-  - 046 | 125ms | 机房 seed73
-  - 047 | 136ms | 机房 seed60
-  - 048 | 136ms | 机房 seed74
-  - 049 | 138ms | 机房 seed76
-  - 050 | 154ms | 机房 seed81
-  - 051 | 159ms | 机房 seed97
-  - 052 | 160ms | 机房 US - zhuhai.uk 06
-  - 053 | 160ms | 机房 seed94
-  - 054 | 160ms | 机房 seed85
-  - 055 | 164ms | 机房 seed86
-  - 056 | 180ms | 机房 seed38
-  - 057 | 189ms | 机房 seed54
-  - 058 | 199ms | 机房 seed44
-  - 059 | 200ms | 机房 seed42
-  - 060 | 211ms | 机房 seed57
-  - 061 | 214ms | 机房 seed51
-  - 062 | 214ms | 机房 seed64
-  - 063 | 217ms | 机房 seed53
-  - 064 | 219ms | 机房 seed75
-  - 065 | 228ms | 机房 seed41
-  - 066 | 235ms | 机房 seed45
-  - 067 | 237ms | 机房 seed43
-  - 068 | 241ms | 机房 ❓Other_2/155KB/s/A004-260618 [a5ed26dec6c6]
-  - 069 | 243ms | 机房 seed46
-  - 070 | 244ms | 机房 🇺🇸US-15.204.246.132-0237 / 0.616MB
-  - 071 | 245ms | 机房 seed48
-  - 072 | 245ms | 机房 seed47
-  - 073 | 253ms | 机房 seed50
-  - 074 | 259ms | 机房 seed82
-  - 075 | 263ms | 机房 seed67
-  - 076 | 264ms | 机房 seed68
-  - 077 | 264ms | 机房 seed62
-  - 078 | 266ms | 机房 seed65
-  - 079 | 268ms | 机房 seed63
-  - 080 | 271ms | 机房 seed80
-  - 081 | 275ms | 机房 🇺🇸US_13/782KB/s/R002-260618 [247de453832c]
-  - 082 | 276ms | 机房 seed79
-  - 083 | 277ms | 机房 seed71
-  - 084 | 291ms | 机房 🆔ar14n24b 🔒 VL-TCP- ❔ XX 72ms
-  - '085 | 293ms | 机房 🇨🇦[www.v2nodes.com] ss-CA-1546... #1'
-  - 086 | 316ms | 机房 seed49
-  - 087 | 331ms | 机房 seed61
-  - 088 | 336ms | 机房 seed66
-  - 089 | 339ms | 机房 seed59
-  - 090 | 359ms | 机房 🆔ar14n24b 🔒 VL-TCP- ❔ XX 41ms
-  - 091 | 91ms | 备用 seed91
-  - 092 | 161ms | 备用 seed89
-  - '093 | 281ms | 备用 🏳[www.v2nodes.com] vless- #9'
-  - 094 | 288ms | 备用 seed88
-  - 095 | 296ms | 备用 seed90
-  - 096 | 333ms | 备用 🇩🇪 德国/@ripaojiedian
-  - 097 | 362ms | 备用 🇯🇵JP日本丨yoyapai.com (4)
-  - 098 | 380ms | 备用 🏳[openproxylist.com] vless-
-  - 099 | 399ms | 备用 🇯🇵[www.v2nodes.com] ss-JP-1624...
-  - 100 | 422ms | 备用 🇳🇱NL-108.181.124.226-5143 / 92.34MB
+  - 001 | 204ms | TW 个人 P8 | 🇹🇼 🇨🇳 台湾 | TWN
+  - 002 | 211ms | TW 个人 P8 | 🇹🇼 台湾3|@ripaojiedian
+  - 003 | 223ms | TW 个人 P8 | 🇹🇼 🇨🇳 台湾 | TWN
+  - 004 | 445ms | TW 个人 P8 | 🇹🇼 台湾|@ripaojiedian
+  - 005 | 501ms | 个人 P8 | 025 | 191ms | 纯净40 | 🇲🇾MY 个人 | 58.26.247.226:443
+  - 006 | 513ms | 个人 P8 | 094 | 288ms | 备用 seed88
+  - 007 | 618ms | 个人 P8 | 🇭🇰 香港2|@ripaojiedian
+  - '008 | 647ms | 个人 P8 | 002 | 194ms | 纯净3 | 🇻🇳VN 个人 | 005 / 679ms / 个人 P3 / '
+  - 009 | 650ms | 个人 P8 | FI - zhuhai.uk 01
+  - '010 | 688ms | 个人 P8 | 044 | 195ms | 纯净31 | 🇻🇳VN 机房 | 041 / 627ms / 机房 P32 '
+  - 011 | 798ms | 个人 P8 | 079 | 228ms | 纯净0 | 🇮🇳IN 个人 | 103.1.100.17:443
+  - 012 | 1022ms | 个人 P8 | 🇭🇰 香港 | HKG
+  - 013 | 1086ms | 个人 P8 | 024 | 247ms | 纯净38 | 🇮🇳IN 个人 | 161.248.65.133:443
+  - 014 | 1141ms | 个人 P8 | 020 | 395ms | 个人 seed32
+  - 015 | 1198ms | 个人 P8 | 025 | 445ms | 个人 seed31
+  - 016 | 1220ms | 个人 P8 | 017 | 385ms | 个人 seed34
+  - 017 | 1228ms | 个人 P8 | 018 | 389ms | 个人 seed33
+  - 018 | 1230ms | 个人 P8 | 055 | 284ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.121:443
+  - 019 | 1238ms | 个人 P8 | 023 | 418ms | 个人 seed29
+  - 020 | 1239ms | 个人 P8 | 056 | 286ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.113:443
+  - 021 | 1239ms | 个人 P8 | 022 | 415ms | 个人 seed30
+  - 022 | 1250ms | 个人 P8 | 🇳🇱 荷兰 | NLD 7
+  - 023 | 1262ms | 个人 P8 | 031 | 442ms | 纯净39 | 🇮🇹IT 个人 | 83.103.36.213:443
+  - 024 | 1284ms | 个人 P8 | 021 | 410ms | 个人 seed28
+  - 025 | 1370ms | 个人 P8 | 052 | 275ms | 纯净35 | 🇺🇸US 机房 | 142.0.133.178:443
+  - 026 | 1419ms | 个人 P8 | 020 | 1107ms | 纯净25 | 🇮🇹IT 机房 | 138.66.65.52:443
+  - 027 | 1471ms | 个人 P8 | 016 | 374ms | 个人 seed8
+  - 028 | 1530ms | 个人 P8 | 018 | 420ms | 纯净25 | 🇮🇹IT 机房 | 138.66.66.136:443
+  - 029 | 1562ms | 个人 P8 | 004 | 415ms | 纯净5 | 🇮🇹IT 个人 | 93.63.43.131:443
+  - 030 | 1604ms | 个人 P8 | 006 | 687ms | 纯净18 | 🇮🇱IL 个人 | 62.90.77.30:443
+  - 031 | 1610ms | 个人 P8 | 038 | 421ms | 纯净46 | 🇫🇷FR 个人 | 83.172.143.53:4443
+  - 032 | 1626ms | 个人 P8 | 022 | 379ms | 纯净30 | 🇮🇱IL 个人 | 006 / 1630ms / 个人 P31
+  - 033 | 1633ms | 个人 P8 | 015 | 367ms | 纯净20 | 🇫🇷FR 机房 | 147.210.214.60:443
+  - 034 | 1658ms | 个人 P8 | 019 | 427ms | 纯净25 | 🇮🇹IT 机房 | 138.66.66.229:443
+  - 035 | 1761ms | 个人 P8 | 🇬🇧 英国 | GBR
+  - 036 | 1785ms | 个人 P8 | 061 | 390ms | 纯净44 | 🇵🇹PT 机房 | 94.126.171.252:443
+  - 037 | 1796ms | 个人 P8 | 007 | 287ms | 纯净10 | 🇺🇸US 机房 | 138.108.28.48:443
+  - 038 | 1829ms | 个人 P8 | 095 | 296ms | 备用 seed90
+  - 039 | 1948ms | 个人 P8 | 030 | 372ms | 纯净41 | 🇨🇼CW 个人 | 190.112.224.179:443
+  - 040 | 1955ms | 个人 P8 | 028 | 387ms | 纯净38 | 🇮🇳IN 个人 | 161.248.64.25:443
+  - 041 | 1969ms | 个人 P8 | 021 | 343ms | 纯净28 | 🇺🇸US 个人 | 007 / 3025ms / 个人 P55
+  - 042 | 2056ms | 个人 P8 | 033 | 397ms | 纯净43 | 🇨🇱CL 个人 | 152.230.28.131:8081
+  - 043 | 2114ms | 个人 P8 | 058 | 212ms | 纯净41 | 🇺🇸US 机房 | 104.222.242.132:20025
+  - 044 | 2289ms | 个人 P8 | 027 | 374ms | 纯净37 | 🇨🇿CZ 个人 | 193.35.104.196:443
+  - 045 | 2448ms | 个人 P8 | 塞浦路斯(mibei77.com 米贝节点分享) (3)
+  - 046 | 2469ms | 个人 P8 | US - zhuhai.uk 07
+  - 047 | 2482ms | 个人 P8 | 034 | 347ms | 纯净44 | 🇸🇰SK 个人 | 195.80.165.154:443
+  - 048 | 2775ms | 个人 P8 | 🇭🇰 香港|@ripaojiedian
+  - 049 | 3097ms | 个人 P8 | 027 | 451ms | 个人 seed11
+  - 050 | 4230ms | 个人 P8 | 008 | 481ms | 纯净6 | 🇿🇦ZA 机房 | 196.21.187.115:443
+  - 051 | 2341ms | 个人 P16 | 037 | 359ms | 纯净48 | 🇺🇸US 个人 | 166.143.240.79:9443
+  - 052 | 3824ms | 个人 P16 | 005 | 673ms | 纯净4 | 🇺🇸US 个人 | 166.141.149.232:9443
+  - 053 | 1207ms | 机房 P42 | 巴西 004
+  - 054 | 1394ms | 机房 P42 | 🇸🇪 瑞典 | SWE 3
+  - 055 | 1478ms | 机房 P42 | 🇪🇪 爱沙尼亚 | EST
+  - 056 | 1596ms | 机房 P42 | 巴西 004
+  - 057 | 1658ms | 机房 P42 | 026 | 353ms | 纯净36 | 🇬🇧GB 个人 | 152.71.251.13:443
+  - 058 | 1842ms | 机房 P42 | 012 | 187ms | 纯净22 | 🇹🇭TH 机房 | 028 / 1609ms / 机房 P22
+  - 059 | 3046ms | 机房 P42 | 🇳🇱 荷兰 | NLD 2
+  - 060 | 3094ms | 机房 P42 | 🇳🇱 荷兰 | NLD 5
+  - 061 | 434ms | 机房 P78 | HK - zhuhai.uk
+  - 062 | 490ms | 机房 P78 | 093 | 398ms | 纯净0 | 🇯🇵JP 个人 | 133.18.200.207:343
+  - 063 | 497ms | 机房 P78 | HK - zhuhai.uk
+  - 064 | 528ms | 机房 P78 | 🇺🇸 美国 | USA 22
+  - 065 | 556ms | 机房 P78 | JP - zhuhai.uk
+  - 066 | 566ms | 机房 P78 | KR - zhuhai.uk 02
+  - 067 | 583ms | 机房 P78 | 078 | 136ms | 纯净0 | 🇯🇵JP 个人 | 14.137.237.91:443
+  - 068 | 607ms | 机房 P78 | KR - zhuhai.uk
+  - 069 | 724ms | 机房 P78 | 🇹🇭TH_1|2.0MB/s
+  - 070 | 739ms | 机房 P78 | 🇲🇾 马来西亚|@ripaojiedian
+  - 071 | 901ms | 机房 P78 | TH - zhuhai.uk
+  - 072 | 1011ms | 机房 P78 | 041 | 64ms | 机房 seed39
+  - 073 | 1015ms | 机房 P78 | 🇺🇸 美国 | USA 10
+  - 074 | 1045ms | 机房 P78 | 042 | 73ms | 机房 seed40
+  - 075 | 1059ms | 机房 P78 | TH - zhuhai.uk 02
+  - 076 | 1069ms | 机房 P78 | 🇩🇪DE_11|2.4MB/s
+  - 077 | 1075ms | 机房 P78 | 053 | 160ms | 机房 seed94
+  - 078 | 1096ms | 机房 P78 | 080 | 309ms | 纯净0 | 🇳🇱NL 个人 | 149.210.158.107:5001
+  - 079 | 1106ms | 机房 P78 | 054 | 160ms | 机房 seed85
+  - 080 | 1124ms | 机房 P78 | 051 | 159ms | 机房 seed97
+  - 081 | 1149ms | 机房 P78 | 美国 1114
+  - '082 | 1204ms | 机房 P78 | 🇳🇱 荷兰 | NLD #2'
+  - 083 | 1218ms | 机房 P78 | 🇷🇴RO_2|1.8MB/s
+  - 084 | 1235ms | 机房 P78 | 🇺🇸US_12|284KB/s|R002-260618 [b8a3c5c15c6f]
+  - 085 | 1240ms | 机房 P78 | 🇳🇱NL_7|98KB/s|R002-260618 [8befcd8cfe66]
+  - 086 | 1248ms | 机房 P78 | US - zhuhai.uk
+  - 087 | 1251ms | 机房 P78 | FR_speednode_0007
+  - 088 | 1255ms | 机房 P78 | 🇷🇺 俄罗斯 | RUS
+  - 089 | 1262ms | 机房 P78 | 055 | 164ms | 机房 seed86
+  - 090 | 1274ms | 机房 P78 | 086 | 369ms | 纯净0 | 🇺🇸US 个人 | 73.97.247.195:443
+  - 091 | 1276ms | 机房 P78 | 🇷🇴RO_5|3.1MB/s
+  - 092 | 1283ms | 机房 P78 | 074 | 371ms | 纯净50 | 🇫🇷FR 机房 | 057 / 1113ms / 机房 P50
+  - 093 | 1284ms | 机房 P78 | JP - zhuhai.uk 02
+  - 094 | 1285ms | 机房 P78 | 🇳🇱 荷兰 | NLD
+  - 095 | 1299ms | 机房 P78 | US - zhuhai.uk 05
+  - 096 | 1322ms | 机房 P78 | 🇳🇱NL_5|224KB/s|P002-260618 [e012a4e53a46]
+  - 097 | 1332ms | 机房 P78 | NL_speednode_0019
+  - 098 | 1333ms | 机房 P78 | 076 | 373ms | 纯净50 | 🇫🇷FR 机房 | 059 / 1217ms / 机房 P50
+  - 099 | 1345ms | 机房 P78 | 🇷🇴RO_3|1.9MB/s
+  - 100 | 1347ms | 机房 P78 | 092 | 394ms | 纯净0 | 🇮🇹IT 个人 | 195.231.110.164:443
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -1123,219 +1172,221 @@ proxy-groups:
 - name: PROXY
   type: select
   proxies:
-  - AI-STUDIO
+  - 低风险IP
+  - TW个人节点
   - 个人节点
   - 机房节点
   - AUTO-FASTEST
   - DIRECT
-  - 001 | 73ms | 个人 🇺🇸 美国 / USA 11
-  - 002 | 96ms | 个人 seed10
-  - 003 | 153ms | 个人 seed12
-  - 004 | 189ms | 个人 seed4
-  - 005 | 189ms | 个人 seed6
-  - 006 | 189ms | 个人 seed3
-  - 007 | 193ms | 个人 seed0
-  - 008 | 216ms | 个人 seed2
-  - 009 | 217ms | 个人 seed5
-  - 010 | 262ms | 个人 🪔3@oneclickvpnkeys
-  - 011 | 263ms | 个人 🪔2@oneclickvpnkeys
-  - 012 | 263ms | 个人 🪔7@oneclickvpnkeys
-  - 013 | 269ms | 个人 🪔5@oneclickvpnkeys
-  - 014 | 315ms | 个人 seed1
-  - 015 | 364ms | 个人 🇺🇸 美国 / USA 12
-  - 016 | 374ms | 个人 seed8
-  - 017 | 385ms | 个人 seed34
-  - 018 | 389ms | 个人 seed33
-  - 019 | 389ms | 个人 seed9
-  - 020 | 395ms | 个人 seed32
-  - 021 | 410ms | 个人 seed28
-  - 022 | 415ms | 个人 seed30
-  - 023 | 418ms | 个人 seed29
-  - 024 | 420ms | 个人 US - zhuhai.uk 02
-  - 025 | 445ms | 个人 seed31
-  - 026 | 446ms | 个人 seed37
-  - 027 | 451ms | 个人 seed11
-  - 028 | 461ms | 个人 seed13
-  - 029 | 491ms | 个人 🇦🇹[www.v2nodes.com] ss-AT-1614...
-  - '030 | 492ms | 个人 🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
-  - 031 | 493ms | 个人 seed14
-  - '032 | 495ms | 个人 🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
-  - '033 | 496ms | 个人 🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
-  - 034 | 501ms | 个人 🇫🇷[www.v2nodes.com] ss-FR-1615...
-  - 035 | 503ms | 个人 🇳🇱[www.v2nodes.com] ss-NL-1614...
-  - 036 | 509ms | 个人 🇫🇷[www.v2nodes.com] ss-FR-1616...
-  - '037 | 509ms | 个人 🇳🇱[www.v2nodes.com] ss-NL-1614... #1'
-  - 038 | 522ms | 个人 🇨🇭[www.v2nodes.com] ss-CH-1616...
-  - 039 | 545ms | 个人 JP日本(mibei77.com 米贝节点分享)
-  - 040 | 559ms | 个人 🇦🇹[www.v2nodes.com] ss-AT-1595...
-  - 041 | 64ms | 机房 seed39
-  - 042 | 73ms | 机房 seed40
-  - 043 | 78ms | 机房 seed78
-  - 044 | 112ms | 机房 🇺🇸 美国 / USA 6
-  - 045 | 125ms | 机房 seed77
-  - 046 | 125ms | 机房 seed73
-  - 047 | 136ms | 机房 seed60
-  - 048 | 136ms | 机房 seed74
-  - 049 | 138ms | 机房 seed76
-  - 050 | 154ms | 机房 seed81
-  - 051 | 159ms | 机房 seed97
-  - 052 | 160ms | 机房 US - zhuhai.uk 06
-  - 053 | 160ms | 机房 seed94
-  - 054 | 160ms | 机房 seed85
-  - 055 | 164ms | 机房 seed86
-  - 056 | 180ms | 机房 seed38
-  - 057 | 189ms | 机房 seed54
-  - 058 | 199ms | 机房 seed44
-  - 059 | 200ms | 机房 seed42
-  - 060 | 211ms | 机房 seed57
-  - 061 | 214ms | 机房 seed51
-  - 062 | 214ms | 机房 seed64
-  - 063 | 217ms | 机房 seed53
-  - 064 | 219ms | 机房 seed75
-  - 065 | 228ms | 机房 seed41
-  - 066 | 235ms | 机房 seed45
-  - 067 | 237ms | 机房 seed43
-  - 068 | 241ms | 机房 ❓Other_2/155KB/s/A004-260618 [a5ed26dec6c6]
-  - 069 | 243ms | 机房 seed46
-  - 070 | 244ms | 机房 🇺🇸US-15.204.246.132-0237 / 0.616MB
-  - 071 | 245ms | 机房 seed48
-  - 072 | 245ms | 机房 seed47
-  - 073 | 253ms | 机房 seed50
-  - 074 | 259ms | 机房 seed82
-  - 075 | 263ms | 机房 seed67
-  - 076 | 264ms | 机房 seed68
-  - 077 | 264ms | 机房 seed62
-  - 078 | 266ms | 机房 seed65
-  - 079 | 268ms | 机房 seed63
-  - 080 | 271ms | 机房 seed80
-  - 081 | 275ms | 机房 🇺🇸US_13/782KB/s/R002-260618 [247de453832c]
-  - 082 | 276ms | 机房 seed79
-  - 083 | 277ms | 机房 seed71
-  - 084 | 291ms | 机房 🆔ar14n24b 🔒 VL-TCP- ❔ XX 72ms
-  - '085 | 293ms | 机房 🇨🇦[www.v2nodes.com] ss-CA-1546... #1'
-  - 086 | 316ms | 机房 seed49
-  - 087 | 331ms | 机房 seed61
-  - 088 | 336ms | 机房 seed66
-  - 089 | 339ms | 机房 seed59
-  - 090 | 359ms | 机房 🆔ar14n24b 🔒 VL-TCP- ❔ XX 41ms
-  - 091 | 91ms | 备用 seed91
-  - 092 | 161ms | 备用 seed89
-  - '093 | 281ms | 备用 🏳[www.v2nodes.com] vless- #9'
-  - 094 | 288ms | 备用 seed88
-  - 095 | 296ms | 备用 seed90
-  - 096 | 333ms | 备用 🇩🇪 德国/@ripaojiedian
-  - 097 | 362ms | 备用 🇯🇵JP日本丨yoyapai.com (4)
-  - 098 | 380ms | 备用 🏳[openproxylist.com] vless-
-  - 099 | 399ms | 备用 🇯🇵[www.v2nodes.com] ss-JP-1624...
-  - 100 | 422ms | 备用 🇳🇱NL-108.181.124.226-5143 / 92.34MB
+  - 001 | 204ms | TW 个人 P8 | 🇹🇼 🇨🇳 台湾 | TWN
+  - 002 | 211ms | TW 个人 P8 | 🇹🇼 台湾3|@ripaojiedian
+  - 003 | 223ms | TW 个人 P8 | 🇹🇼 🇨🇳 台湾 | TWN
+  - 004 | 445ms | TW 个人 P8 | 🇹🇼 台湾|@ripaojiedian
+  - 005 | 501ms | 个人 P8 | 025 | 191ms | 纯净40 | 🇲🇾MY 个人 | 58.26.247.226:443
+  - 006 | 513ms | 个人 P8 | 094 | 288ms | 备用 seed88
+  - 007 | 618ms | 个人 P8 | 🇭🇰 香港2|@ripaojiedian
+  - '008 | 647ms | 个人 P8 | 002 | 194ms | 纯净3 | 🇻🇳VN 个人 | 005 / 679ms / 个人 P3 / '
+  - 009 | 650ms | 个人 P8 | FI - zhuhai.uk 01
+  - '010 | 688ms | 个人 P8 | 044 | 195ms | 纯净31 | 🇻🇳VN 机房 | 041 / 627ms / 机房 P32 '
+  - 011 | 798ms | 个人 P8 | 079 | 228ms | 纯净0 | 🇮🇳IN 个人 | 103.1.100.17:443
+  - 012 | 1022ms | 个人 P8 | 🇭🇰 香港 | HKG
+  - 013 | 1086ms | 个人 P8 | 024 | 247ms | 纯净38 | 🇮🇳IN 个人 | 161.248.65.133:443
+  - 014 | 1141ms | 个人 P8 | 020 | 395ms | 个人 seed32
+  - 015 | 1198ms | 个人 P8 | 025 | 445ms | 个人 seed31
+  - 016 | 1220ms | 个人 P8 | 017 | 385ms | 个人 seed34
+  - 017 | 1228ms | 个人 P8 | 018 | 389ms | 个人 seed33
+  - 018 | 1230ms | 个人 P8 | 055 | 284ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.121:443
+  - 019 | 1238ms | 个人 P8 | 023 | 418ms | 个人 seed29
+  - 020 | 1239ms | 个人 P8 | 056 | 286ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.113:443
+  - 021 | 1239ms | 个人 P8 | 022 | 415ms | 个人 seed30
+  - 022 | 1250ms | 个人 P8 | 🇳🇱 荷兰 | NLD 7
+  - 023 | 1262ms | 个人 P8 | 031 | 442ms | 纯净39 | 🇮🇹IT 个人 | 83.103.36.213:443
+  - 024 | 1284ms | 个人 P8 | 021 | 410ms | 个人 seed28
+  - 025 | 1370ms | 个人 P8 | 052 | 275ms | 纯净35 | 🇺🇸US 机房 | 142.0.133.178:443
+  - 026 | 1419ms | 个人 P8 | 020 | 1107ms | 纯净25 | 🇮🇹IT 机房 | 138.66.65.52:443
+  - 027 | 1471ms | 个人 P8 | 016 | 374ms | 个人 seed8
+  - 028 | 1530ms | 个人 P8 | 018 | 420ms | 纯净25 | 🇮🇹IT 机房 | 138.66.66.136:443
+  - 029 | 1562ms | 个人 P8 | 004 | 415ms | 纯净5 | 🇮🇹IT 个人 | 93.63.43.131:443
+  - 030 | 1604ms | 个人 P8 | 006 | 687ms | 纯净18 | 🇮🇱IL 个人 | 62.90.77.30:443
+  - 031 | 1610ms | 个人 P8 | 038 | 421ms | 纯净46 | 🇫🇷FR 个人 | 83.172.143.53:4443
+  - 032 | 1626ms | 个人 P8 | 022 | 379ms | 纯净30 | 🇮🇱IL 个人 | 006 / 1630ms / 个人 P31
+  - 033 | 1633ms | 个人 P8 | 015 | 367ms | 纯净20 | 🇫🇷FR 机房 | 147.210.214.60:443
+  - 034 | 1658ms | 个人 P8 | 019 | 427ms | 纯净25 | 🇮🇹IT 机房 | 138.66.66.229:443
+  - 035 | 1761ms | 个人 P8 | 🇬🇧 英国 | GBR
+  - 036 | 1785ms | 个人 P8 | 061 | 390ms | 纯净44 | 🇵🇹PT 机房 | 94.126.171.252:443
+  - 037 | 1796ms | 个人 P8 | 007 | 287ms | 纯净10 | 🇺🇸US 机房 | 138.108.28.48:443
+  - 038 | 1829ms | 个人 P8 | 095 | 296ms | 备用 seed90
+  - 039 | 1948ms | 个人 P8 | 030 | 372ms | 纯净41 | 🇨🇼CW 个人 | 190.112.224.179:443
+  - 040 | 1955ms | 个人 P8 | 028 | 387ms | 纯净38 | 🇮🇳IN 个人 | 161.248.64.25:443
+  - 041 | 1969ms | 个人 P8 | 021 | 343ms | 纯净28 | 🇺🇸US 个人 | 007 / 3025ms / 个人 P55
+  - 042 | 2056ms | 个人 P8 | 033 | 397ms | 纯净43 | 🇨🇱CL 个人 | 152.230.28.131:8081
+  - 043 | 2114ms | 个人 P8 | 058 | 212ms | 纯净41 | 🇺🇸US 机房 | 104.222.242.132:20025
+  - 044 | 2289ms | 个人 P8 | 027 | 374ms | 纯净37 | 🇨🇿CZ 个人 | 193.35.104.196:443
+  - 045 | 2448ms | 个人 P8 | 塞浦路斯(mibei77.com 米贝节点分享) (3)
+  - 046 | 2469ms | 个人 P8 | US - zhuhai.uk 07
+  - 047 | 2482ms | 个人 P8 | 034 | 347ms | 纯净44 | 🇸🇰SK 个人 | 195.80.165.154:443
+  - 048 | 2775ms | 个人 P8 | 🇭🇰 香港|@ripaojiedian
+  - 049 | 3097ms | 个人 P8 | 027 | 451ms | 个人 seed11
+  - 050 | 4230ms | 个人 P8 | 008 | 481ms | 纯净6 | 🇿🇦ZA 机房 | 196.21.187.115:443
+  - 051 | 2341ms | 个人 P16 | 037 | 359ms | 纯净48 | 🇺🇸US 个人 | 166.143.240.79:9443
+  - 052 | 3824ms | 个人 P16 | 005 | 673ms | 纯净4 | 🇺🇸US 个人 | 166.141.149.232:9443
+  - 053 | 1207ms | 机房 P42 | 巴西 004
+  - 054 | 1394ms | 机房 P42 | 🇸🇪 瑞典 | SWE 3
+  - 055 | 1478ms | 机房 P42 | 🇪🇪 爱沙尼亚 | EST
+  - 056 | 1596ms | 机房 P42 | 巴西 004
+  - 057 | 1658ms | 机房 P42 | 026 | 353ms | 纯净36 | 🇬🇧GB 个人 | 152.71.251.13:443
+  - 058 | 1842ms | 机房 P42 | 012 | 187ms | 纯净22 | 🇹🇭TH 机房 | 028 / 1609ms / 机房 P22
+  - 059 | 3046ms | 机房 P42 | 🇳🇱 荷兰 | NLD 2
+  - 060 | 3094ms | 机房 P42 | 🇳🇱 荷兰 | NLD 5
+  - 061 | 434ms | 机房 P78 | HK - zhuhai.uk
+  - 062 | 490ms | 机房 P78 | 093 | 398ms | 纯净0 | 🇯🇵JP 个人 | 133.18.200.207:343
+  - 063 | 497ms | 机房 P78 | HK - zhuhai.uk
+  - 064 | 528ms | 机房 P78 | 🇺🇸 美国 | USA 22
+  - 065 | 556ms | 机房 P78 | JP - zhuhai.uk
+  - 066 | 566ms | 机房 P78 | KR - zhuhai.uk 02
+  - 067 | 583ms | 机房 P78 | 078 | 136ms | 纯净0 | 🇯🇵JP 个人 | 14.137.237.91:443
+  - 068 | 607ms | 机房 P78 | KR - zhuhai.uk
+  - 069 | 724ms | 机房 P78 | 🇹🇭TH_1|2.0MB/s
+  - 070 | 739ms | 机房 P78 | 🇲🇾 马来西亚|@ripaojiedian
+  - 071 | 901ms | 机房 P78 | TH - zhuhai.uk
+  - 072 | 1011ms | 机房 P78 | 041 | 64ms | 机房 seed39
+  - 073 | 1015ms | 机房 P78 | 🇺🇸 美国 | USA 10
+  - 074 | 1045ms | 机房 P78 | 042 | 73ms | 机房 seed40
+  - 075 | 1059ms | 机房 P78 | TH - zhuhai.uk 02
+  - 076 | 1069ms | 机房 P78 | 🇩🇪DE_11|2.4MB/s
+  - 077 | 1075ms | 机房 P78 | 053 | 160ms | 机房 seed94
+  - 078 | 1096ms | 机房 P78 | 080 | 309ms | 纯净0 | 🇳🇱NL 个人 | 149.210.158.107:5001
+  - 079 | 1106ms | 机房 P78 | 054 | 160ms | 机房 seed85
+  - 080 | 1124ms | 机房 P78 | 051 | 159ms | 机房 seed97
+  - 081 | 1149ms | 机房 P78 | 美国 1114
+  - '082 | 1204ms | 机房 P78 | 🇳🇱 荷兰 | NLD #2'
+  - 083 | 1218ms | 机房 P78 | 🇷🇴RO_2|1.8MB/s
+  - 084 | 1235ms | 机房 P78 | 🇺🇸US_12|284KB/s|R002-260618 [b8a3c5c15c6f]
+  - 085 | 1240ms | 机房 P78 | 🇳🇱NL_7|98KB/s|R002-260618 [8befcd8cfe66]
+  - 086 | 1248ms | 机房 P78 | US - zhuhai.uk
+  - 087 | 1251ms | 机房 P78 | FR_speednode_0007
+  - 088 | 1255ms | 机房 P78 | 🇷🇺 俄罗斯 | RUS
+  - 089 | 1262ms | 机房 P78 | 055 | 164ms | 机房 seed86
+  - 090 | 1274ms | 机房 P78 | 086 | 369ms | 纯净0 | 🇺🇸US 个人 | 73.97.247.195:443
+  - 091 | 1276ms | 机房 P78 | 🇷🇴RO_5|3.1MB/s
+  - 092 | 1283ms | 机房 P78 | 074 | 371ms | 纯净50 | 🇫🇷FR 机房 | 057 / 1113ms / 机房 P50
+  - 093 | 1284ms | 机房 P78 | JP - zhuhai.uk 02
+  - 094 | 1285ms | 机房 P78 | 🇳🇱 荷兰 | NLD
+  - 095 | 1299ms | 机房 P78 | US - zhuhai.uk 05
+  - 096 | 1322ms | 机房 P78 | 🇳🇱NL_5|224KB/s|P002-260618 [e012a4e53a46]
+  - 097 | 1332ms | 机房 P78 | NL_speednode_0019
+  - 098 | 1333ms | 机房 P78 | 076 | 373ms | 纯净50 | 🇫🇷FR 机房 | 059 / 1217ms / 机房 P50
+  - 099 | 1345ms | 机房 P78 | 🇷🇴RO_3|1.9MB/s
+  - 100 | 1347ms | 机房 P78 | 092 | 394ms | 纯净0 | 🇮🇹IT 个人 | 195.231.110.164:443
 - name: GLOBAL
   type: select
   proxies:
-  - AI-STUDIO
+  - 低风险IP
+  - TW个人节点
   - 个人节点
   - 机房节点
   - AUTO-FASTEST
   - PROXY
   - DIRECT
-  - 001 | 73ms | 个人 🇺🇸 美国 / USA 11
-  - 002 | 96ms | 个人 seed10
-  - 003 | 153ms | 个人 seed12
-  - 004 | 189ms | 个人 seed4
-  - 005 | 189ms | 个人 seed6
-  - 006 | 189ms | 个人 seed3
-  - 007 | 193ms | 个人 seed0
-  - 008 | 216ms | 个人 seed2
-  - 009 | 217ms | 个人 seed5
-  - 010 | 262ms | 个人 🪔3@oneclickvpnkeys
-  - 011 | 263ms | 个人 🪔2@oneclickvpnkeys
-  - 012 | 263ms | 个人 🪔7@oneclickvpnkeys
-  - 013 | 269ms | 个人 🪔5@oneclickvpnkeys
-  - 014 | 315ms | 个人 seed1
-  - 015 | 364ms | 个人 🇺🇸 美国 / USA 12
-  - 016 | 374ms | 个人 seed8
-  - 017 | 385ms | 个人 seed34
-  - 018 | 389ms | 个人 seed33
-  - 019 | 389ms | 个人 seed9
-  - 020 | 395ms | 个人 seed32
-  - 021 | 410ms | 个人 seed28
-  - 022 | 415ms | 个人 seed30
-  - 023 | 418ms | 个人 seed29
-  - 024 | 420ms | 个人 US - zhuhai.uk 02
-  - 025 | 445ms | 个人 seed31
-  - 026 | 446ms | 个人 seed37
-  - 027 | 451ms | 个人 seed11
-  - 028 | 461ms | 个人 seed13
-  - 029 | 491ms | 个人 🇦🇹[www.v2nodes.com] ss-AT-1614...
-  - '030 | 492ms | 个人 🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
-  - 031 | 493ms | 个人 seed14
-  - '032 | 495ms | 个人 🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
-  - '033 | 496ms | 个人 🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
-  - 034 | 501ms | 个人 🇫🇷[www.v2nodes.com] ss-FR-1615...
-  - 035 | 503ms | 个人 🇳🇱[www.v2nodes.com] ss-NL-1614...
-  - 036 | 509ms | 个人 🇫🇷[www.v2nodes.com] ss-FR-1616...
-  - '037 | 509ms | 个人 🇳🇱[www.v2nodes.com] ss-NL-1614... #1'
-  - 038 | 522ms | 个人 🇨🇭[www.v2nodes.com] ss-CH-1616...
-  - 039 | 545ms | 个人 JP日本(mibei77.com 米贝节点分享)
-  - 040 | 559ms | 个人 🇦🇹[www.v2nodes.com] ss-AT-1595...
-  - 041 | 64ms | 机房 seed39
-  - 042 | 73ms | 机房 seed40
-  - 043 | 78ms | 机房 seed78
-  - 044 | 112ms | 机房 🇺🇸 美国 / USA 6
-  - 045 | 125ms | 机房 seed77
-  - 046 | 125ms | 机房 seed73
-  - 047 | 136ms | 机房 seed60
-  - 048 | 136ms | 机房 seed74
-  - 049 | 138ms | 机房 seed76
-  - 050 | 154ms | 机房 seed81
-  - 051 | 159ms | 机房 seed97
-  - 052 | 160ms | 机房 US - zhuhai.uk 06
-  - 053 | 160ms | 机房 seed94
-  - 054 | 160ms | 机房 seed85
-  - 055 | 164ms | 机房 seed86
-  - 056 | 180ms | 机房 seed38
-  - 057 | 189ms | 机房 seed54
-  - 058 | 199ms | 机房 seed44
-  - 059 | 200ms | 机房 seed42
-  - 060 | 211ms | 机房 seed57
-  - 061 | 214ms | 机房 seed51
-  - 062 | 214ms | 机房 seed64
-  - 063 | 217ms | 机房 seed53
-  - 064 | 219ms | 机房 seed75
-  - 065 | 228ms | 机房 seed41
-  - 066 | 235ms | 机房 seed45
-  - 067 | 237ms | 机房 seed43
-  - 068 | 241ms | 机房 ❓Other_2/155KB/s/A004-260618 [a5ed26dec6c6]
-  - 069 | 243ms | 机房 seed46
-  - 070 | 244ms | 机房 🇺🇸US-15.204.246.132-0237 / 0.616MB
-  - 071 | 245ms | 机房 seed48
-  - 072 | 245ms | 机房 seed47
-  - 073 | 253ms | 机房 seed50
-  - 074 | 259ms | 机房 seed82
-  - 075 | 263ms | 机房 seed67
-  - 076 | 264ms | 机房 seed68
-  - 077 | 264ms | 机房 seed62
-  - 078 | 266ms | 机房 seed65
-  - 079 | 268ms | 机房 seed63
-  - 080 | 271ms | 机房 seed80
-  - 081 | 275ms | 机房 🇺🇸US_13/782KB/s/R002-260618 [247de453832c]
-  - 082 | 276ms | 机房 seed79
-  - 083 | 277ms | 机房 seed71
-  - 084 | 291ms | 机房 🆔ar14n24b 🔒 VL-TCP- ❔ XX 72ms
-  - '085 | 293ms | 机房 🇨🇦[www.v2nodes.com] ss-CA-1546... #1'
-  - 086 | 316ms | 机房 seed49
-  - 087 | 331ms | 机房 seed61
-  - 088 | 336ms | 机房 seed66
-  - 089 | 339ms | 机房 seed59
-  - 090 | 359ms | 机房 🆔ar14n24b 🔒 VL-TCP- ❔ XX 41ms
-  - 091 | 91ms | 备用 seed91
-  - 092 | 161ms | 备用 seed89
-  - '093 | 281ms | 备用 🏳[www.v2nodes.com] vless- #9'
-  - 094 | 288ms | 备用 seed88
-  - 095 | 296ms | 备用 seed90
-  - 096 | 333ms | 备用 🇩🇪 德国/@ripaojiedian
-  - 097 | 362ms | 备用 🇯🇵JP日本丨yoyapai.com (4)
-  - 098 | 380ms | 备用 🏳[openproxylist.com] vless-
-  - 099 | 399ms | 备用 🇯🇵[www.v2nodes.com] ss-JP-1624...
-  - 100 | 422ms | 备用 🇳🇱NL-108.181.124.226-5143 / 92.34MB
+  - 001 | 204ms | TW 个人 P8 | 🇹🇼 🇨🇳 台湾 | TWN
+  - 002 | 211ms | TW 个人 P8 | 🇹🇼 台湾3|@ripaojiedian
+  - 003 | 223ms | TW 个人 P8 | 🇹🇼 🇨🇳 台湾 | TWN
+  - 004 | 445ms | TW 个人 P8 | 🇹🇼 台湾|@ripaojiedian
+  - 005 | 501ms | 个人 P8 | 025 | 191ms | 纯净40 | 🇲🇾MY 个人 | 58.26.247.226:443
+  - 006 | 513ms | 个人 P8 | 094 | 288ms | 备用 seed88
+  - 007 | 618ms | 个人 P8 | 🇭🇰 香港2|@ripaojiedian
+  - '008 | 647ms | 个人 P8 | 002 | 194ms | 纯净3 | 🇻🇳VN 个人 | 005 / 679ms / 个人 P3 / '
+  - 009 | 650ms | 个人 P8 | FI - zhuhai.uk 01
+  - '010 | 688ms | 个人 P8 | 044 | 195ms | 纯净31 | 🇻🇳VN 机房 | 041 / 627ms / 机房 P32 '
+  - 011 | 798ms | 个人 P8 | 079 | 228ms | 纯净0 | 🇮🇳IN 个人 | 103.1.100.17:443
+  - 012 | 1022ms | 个人 P8 | 🇭🇰 香港 | HKG
+  - 013 | 1086ms | 个人 P8 | 024 | 247ms | 纯净38 | 🇮🇳IN 个人 | 161.248.65.133:443
+  - 014 | 1141ms | 个人 P8 | 020 | 395ms | 个人 seed32
+  - 015 | 1198ms | 个人 P8 | 025 | 445ms | 个人 seed31
+  - 016 | 1220ms | 个人 P8 | 017 | 385ms | 个人 seed34
+  - 017 | 1228ms | 个人 P8 | 018 | 389ms | 个人 seed33
+  - 018 | 1230ms | 个人 P8 | 055 | 284ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.121:443
+  - 019 | 1238ms | 个人 P8 | 023 | 418ms | 个人 seed29
+  - 020 | 1239ms | 个人 P8 | 056 | 286ms | 纯净35 | 🇺🇸US 机房 | 142.0.139.113:443
+  - 021 | 1239ms | 个人 P8 | 022 | 415ms | 个人 seed30
+  - 022 | 1250ms | 个人 P8 | 🇳🇱 荷兰 | NLD 7
+  - 023 | 1262ms | 个人 P8 | 031 | 442ms | 纯净39 | 🇮🇹IT 个人 | 83.103.36.213:443
+  - 024 | 1284ms | 个人 P8 | 021 | 410ms | 个人 seed28
+  - 025 | 1370ms | 个人 P8 | 052 | 275ms | 纯净35 | 🇺🇸US 机房 | 142.0.133.178:443
+  - 026 | 1419ms | 个人 P8 | 020 | 1107ms | 纯净25 | 🇮🇹IT 机房 | 138.66.65.52:443
+  - 027 | 1471ms | 个人 P8 | 016 | 374ms | 个人 seed8
+  - 028 | 1530ms | 个人 P8 | 018 | 420ms | 纯净25 | 🇮🇹IT 机房 | 138.66.66.136:443
+  - 029 | 1562ms | 个人 P8 | 004 | 415ms | 纯净5 | 🇮🇹IT 个人 | 93.63.43.131:443
+  - 030 | 1604ms | 个人 P8 | 006 | 687ms | 纯净18 | 🇮🇱IL 个人 | 62.90.77.30:443
+  - 031 | 1610ms | 个人 P8 | 038 | 421ms | 纯净46 | 🇫🇷FR 个人 | 83.172.143.53:4443
+  - 032 | 1626ms | 个人 P8 | 022 | 379ms | 纯净30 | 🇮🇱IL 个人 | 006 / 1630ms / 个人 P31
+  - 033 | 1633ms | 个人 P8 | 015 | 367ms | 纯净20 | 🇫🇷FR 机房 | 147.210.214.60:443
+  - 034 | 1658ms | 个人 P8 | 019 | 427ms | 纯净25 | 🇮🇹IT 机房 | 138.66.66.229:443
+  - 035 | 1761ms | 个人 P8 | 🇬🇧 英国 | GBR
+  - 036 | 1785ms | 个人 P8 | 061 | 390ms | 纯净44 | 🇵🇹PT 机房 | 94.126.171.252:443
+  - 037 | 1796ms | 个人 P8 | 007 | 287ms | 纯净10 | 🇺🇸US 机房 | 138.108.28.48:443
+  - 038 | 1829ms | 个人 P8 | 095 | 296ms | 备用 seed90
+  - 039 | 1948ms | 个人 P8 | 030 | 372ms | 纯净41 | 🇨🇼CW 个人 | 190.112.224.179:443
+  - 040 | 1955ms | 个人 P8 | 028 | 387ms | 纯净38 | 🇮🇳IN 个人 | 161.248.64.25:443
+  - 041 | 1969ms | 个人 P8 | 021 | 343ms | 纯净28 | 🇺🇸US 个人 | 007 / 3025ms / 个人 P55
+  - 042 | 2056ms | 个人 P8 | 033 | 397ms | 纯净43 | 🇨🇱CL 个人 | 152.230.28.131:8081
+  - 043 | 2114ms | 个人 P8 | 058 | 212ms | 纯净41 | 🇺🇸US 机房 | 104.222.242.132:20025
+  - 044 | 2289ms | 个人 P8 | 027 | 374ms | 纯净37 | 🇨🇿CZ 个人 | 193.35.104.196:443
+  - 045 | 2448ms | 个人 P8 | 塞浦路斯(mibei77.com 米贝节点分享) (3)
+  - 046 | 2469ms | 个人 P8 | US - zhuhai.uk 07
+  - 047 | 2482ms | 个人 P8 | 034 | 347ms | 纯净44 | 🇸🇰SK 个人 | 195.80.165.154:443
+  - 048 | 2775ms | 个人 P8 | 🇭🇰 香港|@ripaojiedian
+  - 049 | 3097ms | 个人 P8 | 027 | 451ms | 个人 seed11
+  - 050 | 4230ms | 个人 P8 | 008 | 481ms | 纯净6 | 🇿🇦ZA 机房 | 196.21.187.115:443
+  - 051 | 2341ms | 个人 P16 | 037 | 359ms | 纯净48 | 🇺🇸US 个人 | 166.143.240.79:9443
+  - 052 | 3824ms | 个人 P16 | 005 | 673ms | 纯净4 | 🇺🇸US 个人 | 166.141.149.232:9443
+  - 053 | 1207ms | 机房 P42 | 巴西 004
+  - 054 | 1394ms | 机房 P42 | 🇸🇪 瑞典 | SWE 3
+  - 055 | 1478ms | 机房 P42 | 🇪🇪 爱沙尼亚 | EST
+  - 056 | 1596ms | 机房 P42 | 巴西 004
+  - 057 | 1658ms | 机房 P42 | 026 | 353ms | 纯净36 | 🇬🇧GB 个人 | 152.71.251.13:443
+  - 058 | 1842ms | 机房 P42 | 012 | 187ms | 纯净22 | 🇹🇭TH 机房 | 028 / 1609ms / 机房 P22
+  - 059 | 3046ms | 机房 P42 | 🇳🇱 荷兰 | NLD 2
+  - 060 | 3094ms | 机房 P42 | 🇳🇱 荷兰 | NLD 5
+  - 061 | 434ms | 机房 P78 | HK - zhuhai.uk
+  - 062 | 490ms | 机房 P78 | 093 | 398ms | 纯净0 | 🇯🇵JP 个人 | 133.18.200.207:343
+  - 063 | 497ms | 机房 P78 | HK - zhuhai.uk
+  - 064 | 528ms | 机房 P78 | 🇺🇸 美国 | USA 22
+  - 065 | 556ms | 机房 P78 | JP - zhuhai.uk
+  - 066 | 566ms | 机房 P78 | KR - zhuhai.uk 02
+  - 067 | 583ms | 机房 P78 | 078 | 136ms | 纯净0 | 🇯🇵JP 个人 | 14.137.237.91:443
+  - 068 | 607ms | 机房 P78 | KR - zhuhai.uk
+  - 069 | 724ms | 机房 P78 | 🇹🇭TH_1|2.0MB/s
+  - 070 | 739ms | 机房 P78 | 🇲🇾 马来西亚|@ripaojiedian
+  - 071 | 901ms | 机房 P78 | TH - zhuhai.uk
+  - 072 | 1011ms | 机房 P78 | 041 | 64ms | 机房 seed39
+  - 073 | 1015ms | 机房 P78 | 🇺🇸 美国 | USA 10
+  - 074 | 1045ms | 机房 P78 | 042 | 73ms | 机房 seed40
+  - 075 | 1059ms | 机房 P78 | TH - zhuhai.uk 02
+  - 076 | 1069ms | 机房 P78 | 🇩🇪DE_11|2.4MB/s
+  - 077 | 1075ms | 机房 P78 | 053 | 160ms | 机房 seed94
+  - 078 | 1096ms | 机房 P78 | 080 | 309ms | 纯净0 | 🇳🇱NL 个人 | 149.210.158.107:5001
+  - 079 | 1106ms | 机房 P78 | 054 | 160ms | 机房 seed85
+  - 080 | 1124ms | 机房 P78 | 051 | 159ms | 机房 seed97
+  - 081 | 1149ms | 机房 P78 | 美国 1114
+  - '082 | 1204ms | 机房 P78 | 🇳🇱 荷兰 | NLD #2'
+  - 083 | 1218ms | 机房 P78 | 🇷🇴RO_2|1.8MB/s
+  - 084 | 1235ms | 机房 P78 | 🇺🇸US_12|284KB/s|R002-260618 [b8a3c5c15c6f]
+  - 085 | 1240ms | 机房 P78 | 🇳🇱NL_7|98KB/s|R002-260618 [8befcd8cfe66]
+  - 086 | 1248ms | 机房 P78 | US - zhuhai.uk
+  - 087 | 1251ms | 机房 P78 | FR_speednode_0007
+  - 088 | 1255ms | 机房 P78 | 🇷🇺 俄罗斯 | RUS
+  - 089 | 1262ms | 机房 P78 | 055 | 164ms | 机房 seed86
+  - 090 | 1274ms | 机房 P78 | 086 | 369ms | 纯净0 | 🇺🇸US 个人 | 73.97.247.195:443
+  - 091 | 1276ms | 机房 P78 | 🇷🇴RO_5|3.1MB/s
+  - 092 | 1283ms | 机房 P78 | 074 | 371ms | 纯净50 | 🇫🇷FR 机房 | 057 / 1113ms / 机房 P50
+  - 093 | 1284ms | 机房 P78 | JP - zhuhai.uk 02
+  - 094 | 1285ms | 机房 P78 | 🇳🇱 荷兰 | NLD
+  - 095 | 1299ms | 机房 P78 | US - zhuhai.uk 05
+  - 096 | 1322ms | 机房 P78 | 🇳🇱NL_5|224KB/s|P002-260618 [e012a4e53a46]
+  - 097 | 1332ms | 机房 P78 | NL_speednode_0019
+  - 098 | 1333ms | 机房 P78 | 076 | 373ms | 纯净50 | 🇫🇷FR 机房 | 059 / 1217ms / 机房 P50
+  - 099 | 1345ms | 机房 P78 | 🇷🇴RO_3|1.9MB/s
+  - 100 | 1347ms | 机房 P78 | 092 | 394ms | 纯净0 | 🇮🇹IT 个人 | 195.231.110.164:443
 rules:
 - MATCH,PROXY
