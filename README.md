@@ -14,18 +14,18 @@ https://raw.githubusercontent.com/xifan001-lab/clash-sub/main/clash.yaml
 https://gh-proxy.com/https://raw.githubusercontent.com/xifan001-lab/clash-sub/main/clash.yaml
 ```
 
-## 节点构成（2026-12-10）
+## 节点构成（2026-12-16）
 
 | 分组 | 数量 | 说明 |
 | --- | --- | --- |
-| 个人节点 | 52 | 住宅 IP（ip-api hosting=false、proxy=false），其中 TW 4 个 |
-| 机房节点 | 48 | 数据中心 IP |
+| 个人节点 | 51 | 住宅 IP（ip-api hosting=false、proxy=false），其中 TW 5 个 |
+| 机房节点 | 99 | 数据中心 IP |
 
-- 节点总数：100（全部带真实纯净度评分，无缺失）
-- 低风险（纯净度 ≤25）：52 个，独立组成 `低风险IP` 组
+- 节点总数：150（全部带真实纯净度评分，无缺失）
+- 低风险（纯净度 ≤25）：51 个，独立组成 `低风险IP` 组
 - 纯净度范围：8 ~ 78（越低越干净）
-- 延迟范围：204 ~ 4230 ms（2 轮实测，2 轮全通过方可入选）
-- 协议：http×67, vless×17, socks5×9, anytls×7
+- 延迟范围：432 ~ 4295 ms（2 轮实测，2 轮全通过方可入选）
+- 协议：http×103, socks5×22, vless×13, anytls×7, ss×5
 
 ## 内置策略组
 
