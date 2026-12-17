@@ -1,8 +1,9 @@
 name: daily-update-subscription
 
+# 2026-12-17 起停用每日定时（schedule）触发：完整流程改在本地执行，
+# 结果由本地脚本 run_local.py 推送。此 workflow 仅保留手动触发能力，
+# 需要时可在 Actions 页面 workflow_dispatch，或本地 `python run_local.py --dispatch`。
 on:
-  schedule:
-    - cron: "30 1 * * *"
   workflow_dispatch: {}
 
 permissions:
