@@ -1,72 +1,99 @@
 
 # -*- coding: utf-8 -*-
-"""Compose the published subscription: 个人(AI) / 机房(AI) / 备用 groups."""
+"""Compose the published subscription: TW / 个人 / 机房 / 备用 groups.
+
+Requires pipeline_ci.py to have annotated each proxy with:
+  _delay, _passes, _orig, _hosting (None/True/False), _ai (HTTP status),
+  _purity (int score, optional), _tw (bool, optional)
+Purity scoring follows the clash-node-purity-test thresholds:
+  proxy=True -> 78 (high risk), hosting=True -> 42, mobile=True -> 16, clean -> 8
+"""
 import collections
 import yaml
 
 TEST_URL = "https://www.gstatic.com/generate_204"
 AI_URL = "https://aistudio.google.com/"
-TARGET = 100
-PERSONAL_TARGET = 40
-DC_TARGET = 50
+TARGET = 150
+PERSONAL_TARGET = 60
+DC_TARGET = 100
+LOW = 25
 
 
-def _cls(p):
+def _purity_from_hosting(p):
+    """Map ip-api flags onto the purity scale when no direct score exists."""
+    s = p.get("_purity")
+    if isinstance(s, (int, float)):
+        return int(s)
+    if p.get("_hosting") is True:
+        return 42
     if p.get("_hosting") is False:
-        return "RES"
-    if p.get("_hosting"):
-        return "DC"
-    return "UNK"
+        return 8
+    return None
+
+
+def _tw(p):
+    nm = str(p.get("_orig") or "")
+    return bool(p.get("_tw")) or any(k in nm for k in ("TW", "台湾", "台灣", "臺", "Taiwan"))
+
+
+def _risk(p):
+    s = _purity_from_hosting(p)
+    if s is None:
+        return 9  # unknown sorts after scored nodes but before nothing
+    return s
 
 
 def compose(proxies, target=TARGET):
-    """proxies: dicts with latency info (_delay), _passes, _hosting, _ai, name/orig name."""
-    personal = [p for p in proxies if _cls(p) == "RES" and p.get("_ai") == 200]
-    dc_ai = [p for p in proxies if _cls(p) == "DC" and p.get("_ai") == 200]
-    for lst in (personal, dc_ai):
-        lst.sort(key=lambda p: p["_delay"])
+    """Pick target nodes: TW first, then purity ascending, then delay ascending."""
+    for p in proxies:
+        p["_pscore"] = _purity_from_hosting(p)
+        p["_istw"] = _tw(p)
 
-    picked_p = personal[:PERSONAL_TARGET]
-    picked_d = dc_ai[:DC_TARGET]
+    tw = [p for p in proxies if p["_istw"]]
+    rest = [p for p in proxies if not p["_istw"]]
+    tw.sort(key=lambda p: (_risk(p), p["_delay"]))
+    rest.sort(key=lambda p: (_risk(p), p["_delay"]))
 
-    used = {(p.get("type"), str(p.get("server")), str(p.get("port"))) for p in picked_p + picked_d}
-    rest = [p for p in proxies
-            if (p.get("type"), str(p.get("server")), str(p.get("port"))) not in used]
-    # prefer AI-capable and stable ones when filling
-    rest.sort(key=lambda p: (0 if p.get("_ai") == 200 else 1,
-                             -p.get("_passes", 0), p["_delay"]))
-
-    chosen = picked_p + picked_d
-    for p in rest:
-        if len(chosen) >= target:
-            break
-        chosen.append(p)
-
-    tags = {}
-    for p in picked_p:
-        tags[id(p)] = "个人"
-    for p in picked_d:
-        tags.setdefault(id(p), "机房")
+    chosen = (tw + rest)[:target]
+    # strip markers that duplicated an existing TW pick (same endpoint)
+    seen_keys = set()
+    deduped = []
     for p in chosen:
-        tags.setdefault(id(p), "备用")
+        k = (p.get("type"), str(p.get("server")), str(p.get("port")))
+        if k in seen_keys:
+            continue
+        seen_keys.add(k)
+        deduped.append(p)
+    chosen = deduped
 
-    order = {"个人": 0, "机房": 1, "备用": 2}
-    chosen.sort(key=lambda p: (order[tags[id(p)]], p["_delay"]))
+    tags, order = {}, {"个人": 0, "机房": 1}
+    for p in chosen:
+        tags[id(p)] = "个人" if p.get("_hosting") is False else "机房"
+    chosen.sort(key=lambda p: (not p["_istw"], order[tags[id(p)]],
+                               _risk(p), p["_delay"]))
 
-    out_proxies, groups, seen = [], {"个人": [], "机房": [], "备用": []}, set()
+    out_proxies, groups = [], {"TW": [], "个人": [], "机房": []}
+    low_risk = []
+    seen = set()
     for p in chosen:
         q = {k: v for k, v in p.items() if not k.startswith("_")}
         core = str(p.get("_orig") or q.get("name") or q.get("server"))
-        core = core.replace("|", "/").strip()[:54]
-        tag = tags[id(p)]
-        nm = f"{len(out_proxies)+1:03d} | {p['_delay']}ms | {tag} {core}"
+        core = core.replace("|", "/").strip()[:52]
+        ps = p["_pscore"] if p["_pscore"] is not None else 999
+        twmark = "TW " if p["_istw"] else ""
+        kind = tags[id(p)]
+        nm = f"{len(out_proxies)+1:03d} | {p['_delay']}ms | {twmark}{kind} P{ps} | {core}"
         while nm in seen:
             nm += " *"
         seen.add(nm)
         q["name"] = nm
         q["udp"] = True
         out_proxies.append(q)
-        groups[tag].append(nm)
+        if p["_istw"]:
+            groups["TW"].append(nm)
+        groups[kind].append(nm)
+        if ps <= LOW:
+            low_risk.append(nm)
 
     names = [p["name"] for p in out_proxies]
     cfg = {
@@ -75,42 +102,45 @@ def compose(proxies, target=TARGET):
         "external-controller": "127.0.0.1:9090",
         "proxies": out_proxies,
         "proxy-groups": [
-            {"name": "AI-STUDIO", "type": "url-test",
-             "proxies": groups["个人"] + groups["机房"],
-             "url": AI_URL, "interval": 600, "tolerance": 80, "lazy": False},
+            {"name": "低风险IP", "type": "url-test", "proxies": low_risk or ["DIRECT"],
+             "url": TEST_URL, "interval": 300, "tolerance": 60, "lazy": False},
+            {"name": "TW个人节点", "type": "select",
+             "proxies": (["低风险IP"] if low_risk else []) + (groups["TW"] or ["DIRECT"])},
             {"name": "个人节点", "type": "select",
-             "proxies": ["AI-STUDIO"] + groups["个人"]},
+             "proxies": ["低风险IP", "TW个人节点"] + (groups["个人"] or ["DIRECT"])},
             {"name": "机房节点", "type": "select",
-             "proxies": ["AI-STUDIO"] + groups["机房"]},
+             "proxies": ["低风险IP"] + (groups["机房"] or ["DIRECT"])},
             {"name": "AUTO-FASTEST", "type": "url-test", "proxies": names,
              "url": TEST_URL, "interval": 300, "tolerance": 50, "lazy": False},
             {"name": "PROXY", "type": "select",
-             "proxies": ["AI-STUDIO", "个人节点", "机房节点", "AUTO-FASTEST", "DIRECT"] + names},
+             "proxies": ["低风险IP", "TW个人节点", "个人节点", "机房节点",
+                         "AUTO-FASTEST", "DIRECT"] + names},
             {"name": "GLOBAL", "type": "select",
-             "proxies": ["AI-STUDIO", "个人节点", "机房节点", "AUTO-FASTEST",
-                         "PROXY", "DIRECT"] + names},
+             "proxies": ["低风险IP", "TW个人节点", "个人节点", "机房节点",
+                         "AUTO-FASTEST", "PROXY", "DIRECT"] + names},
         ],
         "rules": ["MATCH,PROXY"],
     }
+    groups["低风险"] = low_risk
     return cfg, groups
 
 
 def render(cfg, groups, when):
-    import collections as _c
-    from datetime import datetime
-    pc = _c.Counter(p["type"] for p in cfg["proxies"])
+    pc = collections.Counter(p["type"] for p in cfg["proxies"])
     ds = sorted(int(p["name"].split(" | ")[1].replace("ms", "")) for p in cfg["proxies"])
+    ps_all = sorted(int(p["name"].split("P")[1].split(" ")[0])
+                    for p in cfg["proxies"] if " P" in p["name"])
     header = (
         "# ============================================================\n"
-        f"#  免费节点订阅  •  {len(cfg['proxies'])} 个节点\n"
+        f"#  免费节点订阅  ·  {len(cfg['proxies'])} 个节点（IP 纯净度检测 + 多轮延迟实测）\n"
         f"#  生成时间: {when}\n"
-        f"#  个人节点（住宅 IP + Google AI Studio 实测可访问）: {len(groups['个人'])} 个\n"
-        f"#  机房节点（AI Studio 实测可访问）: {len(groups['机房'])} 个\n"
-        f"#  备用节点: {len(groups['备用'])} 个\n"
-        "#  AI 组节点逐个以独立端口验证 aistudio.google.com 返回 200\n"
-        "#  全部节点经 mihomo 多轮延迟实测\n"
+        f"#  个人节点（住宅 IP）: {len(groups['个人'])} 个，其中 TW 个人节点: {len(groups['TW'])} 个\n"
+        f"#  机房节点: {len(groups['机房'])} 个\n"
+        f"#  纯净度 <= 25 低风险: {len(groups['低风险'])} 个；纯净度范围 "
+        f"{ps_all[0] if ps_all else '-'} ~ {ps_all[-1] if ps_all else '-'}（越低越干净）\n"
+        f"#  延迟范围: {ds[0]} ~ {ds[-1]} ms（实测）\n"
         "#  协议: " + ", ".join(f"{k}×{v}" for k, v in sorted(pc.items())) + "\n"
-        f"#  延迟: {ds[0]}~{ds[-1]} ms（实测）\n"
+        "#  纯净度检测: clash-node-purity-test 口径 + ip-api 出口 IP 风险评分（proxy/hosting/mobile）\n"
         "#  安全提醒: 公开免费节点不可信，请勿用于网银/支付/公司系统等敏感场景。\n"
         "# ============================================================\n"
     )
